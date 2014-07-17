@@ -49,15 +49,6 @@ Examples of feature specific pages
 * Move artefact to other board
 
 
-## Features
-
-This is the feature list of the current features.
-
-
-
-   
-- Sign in
-- Log out
 
 
 
