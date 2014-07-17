@@ -2,8 +2,8 @@
 
 [test](https://github.com/N4SJAMK/teamboard-meta/wiki/product-business-goals#as-a-business-owner-i-would-like-to-reduce-support-cost-by-having-effective-support-process)
 
-[Have an effective support process](#have-an-effective-support-process)
-[Support marketing via multiple channels](#support-marketing-via-multiple-channels)
+- [Have an effective support process](#have-an-effective-support-process)
+- [Support marketing via multiple channels](#support-marketing-via-multiple-channels)
 
 ## KoiraBusinessGoal
 
