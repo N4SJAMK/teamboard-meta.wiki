@@ -10,6 +10,8 @@
 
 * Increase ease of use to increase customer base
 
+* As a market person I would like to have clear road map for our product
+
 
 # Goals under focus
 
