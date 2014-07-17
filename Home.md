@@ -25,18 +25,17 @@
 
 ## DUMP
 
-Investigate modification possibilities for User Voice integration
-NeedSpeed	 NeedSpeed	Major	 Done	 Done	10/Jul/14	10/Jul/14
-	  
-Design outlook for User Voice integration
-NeedSpeed	 NeedSpeed	Major	 Review	Unresolved	10/Jul/14	10/Jul/14	  
+Tasks: 
 
-As a developer I would like to enhance scalabilty by separting service components
-NeedSpeed	 NeedSpeed	Major	 Review	Unresolved	10/Jul/14	10/Jul/14	  
+* As a developer I would like to enhance scalabilty by separting service components
+* Design outlook for User Voice integration
+* Desing teamboard marketing pages
 
-Desing teamboard marketing pages
-NeedSpeed	 NeedSpeed	Major	 In Progress	Unresolved	10/Jul/14	10/Jul/14	  
-	
+Done Tasks:
+
+* Investigate modification possibilities for User Voice integration
+
+
 Production environment setup
 NeedSpeed	 NeedSpeed	Major	 In Progress	Unresolved	10/Jul/14	10/Jul/14	  
 
