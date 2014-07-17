@@ -25,34 +25,6 @@ Examples of feature specific pages
 * Workspace Manager for user
 
 
-## Common Use
-
-* Create new worspace
-* Create new board 
-* Delete existing board
-* Change board theme
-* Create artefact
-* Move artefact
-* Modify artefact
-* Remove artefact
-* Select [artefact](artefact)
-
-* Rename workspace
-* Remove workspace
-* Remove silent workspace
-
-* Select multiple artefacts
-* Move multiple artefacts
-
-* Move board
-* Zoom out board
-* Zoom in board
-* Move artefact to other board
-
-
-
-
-
 
 
 
