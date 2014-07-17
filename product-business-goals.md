@@ -21,7 +21,7 @@ This is impotant because.
 
 # Goals under focus
 
-- [KoiraBusiness Goal](#KoiraBusinessGoal)
+- [KoiraBusiness Goal](#koirabusinessgoal)
 
 
  * New user interface flow for working on selected board
