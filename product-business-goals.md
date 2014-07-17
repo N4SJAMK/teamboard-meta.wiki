@@ -5,16 +5,6 @@
 - [Have an effective support process](#have-an-effective-support-process)
 - [Support marketing via multiple channels](#support-marketing-via-multiple-channels)
 
-## Support marketing via multiple channels
-
-As a marketing director I wish to handle all marketing actions via the same service, because we need multichannel marketing to help us reach the user base goal.
-
-## Support marketing via multiple channels
-
-As a marketing director I wish to handle all marketing actions via the same service, because we need multichannel marketing to help us reach the user base goal.
-
-
-
 # Goals under focus
 
  * New user interface flow for working on selected board
@@ -25,8 +15,6 @@ As a marketing director I wish to handle all marketing actions via the same serv
  * Have a marketing portal for the product
  * Increase customer base by having localization for 15 countries
 [Epic localisation support 27](../issues/27)
-
-
 
 ## Have an effective support process
 
