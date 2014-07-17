@@ -1,8 +1,6 @@
-Welcome to the meta wiki!
+# Product Management
 
 
-
-### Product Management
 
 ## Business Goals
 
