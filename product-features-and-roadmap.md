@@ -20,10 +20,7 @@ Domains
 * Workspace Manager for user
 
 
-
-
-/Common Use
-
+Common Use
 
 * Create new worspace
 * Create new board 
@@ -48,12 +45,10 @@ Domains
 * Move artefact to other board
 
 
-
-
-
 ## Features
 
 This is the feature list of the current features.
+
 
 ### User account
 
@@ -90,6 +85,7 @@ This is the feature list of the current features.
 - Share Board
 - Disable Board
 
+
 ### Board
 
 - Add ticket
@@ -104,6 +100,7 @@ This is the feature list of the current features.
 - Move tickets
 - Snap to grid
 
+
 ### Board Data export / import
 
 - Picture download
@@ -117,16 +114,14 @@ This is the feature list of the current features.
 - Give Feedback
 - Anonymous Feedback
 - Read Feedback
-- Link Feedback with gitlab issue
+- Link Feedback with github issue
 - Comment Feedback
 - Assign Task according feedback
 
+
 ### Teamboard Service Integrations
 
-- Gitlab integration
-
-
-
+- Github integration
 - Generic Integration
 
 
