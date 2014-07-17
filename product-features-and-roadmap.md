@@ -1,6 +1,6 @@
 # Use cases (Drafts for user storys)
 
-tanelih/phonegap-bluetooth-plugin#13
+#4 
 
 Examples of feature specific pages
 
