@@ -1,10 +1,10 @@
 Feature Roadmap 
 
 
-(feature-board-editor)
-(feature-login-service)
-(feature-feedback-system)
-(feature-workspace-manager)
+* Edit mode [Board Editor](feature-board-editor)
+* (feature-login-service)
+* (feature-feedback-system)
+* (feature-workspace-manager)
 
 
 
