@@ -5,8 +5,8 @@ Domains
 
 * User Management
 * Administration
-* Board Manager for administrator
-* Board Manager for user
+* Workspace Manager for administrator
+* Workspace Manager for user
 
 
 
