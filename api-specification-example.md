@@ -1,6 +1,6 @@
 # API Specification
 
-This page specifies the API provided by the `teamboard` service.
+This page specifies the API provided by the `teamboar` service.
 
 ## API V1
 
