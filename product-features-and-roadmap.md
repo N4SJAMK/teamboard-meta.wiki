@@ -58,15 +58,7 @@ This is the feature list of the current features.
 - Sign in
 - Log out
 
-### User Role Manager
 
-- assing role 
-- modify role
-- remove role
-- create role
-- create group
-- assign group
-- remove group
 
 
 ### Workspace manager
