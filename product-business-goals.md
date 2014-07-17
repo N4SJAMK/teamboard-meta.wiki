@@ -1,8 +1,7 @@
-
 # Goals under focus
 
  * New user interface flow for working on selected board
- * Feedback system [epic](../issues/28)
+ * Feedback system [epic 28](../issues/28)
  * Fast user invitation process 
  * Scalability >10 000 simultaneous users
  * Have a marketing portal for the product
