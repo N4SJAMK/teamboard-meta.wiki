@@ -3,7 +3,7 @@
  * New user interface flow for working on selected board
  * Feedback system [epic 28](../issues/28)
  * Fast user invitation process [epic 30](../issues/30)
- * Scalability >10 000 simultaneous users
+ * Scalability >10 000 simultaneous users [epic 29](../issues/29)
  * Have a marketing portal for the product
 
 # Business Goal Backlog
