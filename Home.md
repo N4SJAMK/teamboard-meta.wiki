@@ -2,10 +2,10 @@
 
 ## Product Use Cases & Concepts 
 
-[Product concepts as a one list](product-concepts)
-[Product Business Goals](product-business-goals)
-[Product Stakeholder Map](product-stakeholder-map)
-[Product Use Cases](product-use-case-scenarios)
+ * [Product concepts as a one list](product-concepts)
+ * [Product Business Goals](product-business-goals)
+ * [Product Stakeholder Map](product-stakeholder-map)
+ * [Product Use Cases](product-use-case-scenarios)
 
 ## Product Desing Documentation
 
