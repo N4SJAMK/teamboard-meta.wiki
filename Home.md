@@ -10,7 +10,7 @@
 
 [Product Stakeholder Map](product-stakeholder-map)
 
-## Features & Roadmapping
+## Use Cases & Features & Roadmapping
 
 [Product features & roadmap](product-features-and-roadmap)
 
