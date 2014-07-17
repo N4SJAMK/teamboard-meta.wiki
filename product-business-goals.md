@@ -50,6 +50,11 @@ When you are doing sales work possible customer are interested our product visio
 
  - As a product owner I would like get user feedback without extra costs
 
+## Easy user invitation
+
+ - We would like to get users access our product in a easy without extra hustle with registration process?
+ 
+
 
 ## Stakeholder Map
 
