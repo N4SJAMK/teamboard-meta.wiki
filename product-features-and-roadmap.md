@@ -15,7 +15,7 @@ Examples of feature specific pages
 * [Feedback system](feature-feedback-system)
 * [User Role & Group Management](feature-role-manager)
 * [Data Export & Import](feature-board-data-export-and-import)
-
+* [Generic Service Integration](feature-generic-service-integration)
 
 ## Domains
 
