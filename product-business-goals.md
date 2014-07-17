@@ -24,6 +24,8 @@ This is impotant because.
 
 # Goals under focus
 
+https://github.com/N4SJAMK/teamboard-meta/wiki/product-business-goals#as-a-business-owner-i-would-like-to-reduce-support-cost-by-having-effective-support-process
+
 - [KoiraBusiness Goal](#koirabusinessgoal)
 
 
