@@ -38,3 +38,7 @@ This is a collection of all domains and domain specific features
 ## Data Export & Import 
 
 * [Data Export & Import](feature-board-data-export-and-import)
+
+## Data encryption
+
+
