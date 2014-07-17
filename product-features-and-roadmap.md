@@ -1,7 +1,7 @@
 Feature Roadmap 
 
 
-* Edit mode [Board Editor](feature-board-editor)
+* Edit mode, move, delete, color select, [Board Editor](feature-board-editor)
 * (feature-login-service)
 * (feature-feedback-system)
 * (feature-workspace-manager)
