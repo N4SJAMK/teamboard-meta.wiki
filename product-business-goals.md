@@ -4,7 +4,7 @@
  * Feedback system [epic 28](../issues/28)
  * Fast user invitation process [epic 30](../issues/30)
  * Scalability >10 000 simultaneous users [epic 29](../issues/29)
- * Have a marketing portal for the product
+ * Have a marketing portal for the product [epic 32](../issues/32)
 
 # Business Goal Backlog
 
