@@ -2,7 +2,9 @@
 
 This is a collection of several stakeholder which are connected to our product
 
-## Closest Circle
+
+
+## Who are the closest ones?
 
 * Research Program Member
 * Student Member
@@ -25,8 +27,12 @@ This is a collection of several stakeholder which are connected to our product
 
 ## Product as a service from customer point of view
 
-* Common User
-* * TEst
+### Common User
+
+* User of competitor product
+* User in the team
+* Individual User
+* Old User
 * Advanced User
 * Developer User
 * Bad Behaving User
