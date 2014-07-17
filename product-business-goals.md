@@ -1,5 +1,8 @@
 # Business Goal Backlog
 
+[Goal 1](#As a business owner I would like to reduce support cost by having effective support process)
+
+
 ## KoiraBusinessGoal
 
 This is impotant because.
@@ -35,6 +38,8 @@ This is impotant because.
 * Increase customer base by having localization for 15 countries
 [Epic localisation support 27](../issues/27)
 
+
+# As a business owner I would like to reduce support cost by having effective support process
 
 
 
