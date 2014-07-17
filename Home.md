@@ -5,7 +5,7 @@ Kanban table at: [https://waffle.io/n4sjamk/teamboard-meta](https://waffle.io/n4
 
 # Latest status
 
-[Product Current State](product-current-progress)
+ * [Product Current State](product-current-progress)
 
 
 
