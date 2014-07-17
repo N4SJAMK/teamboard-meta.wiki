@@ -18,31 +18,13 @@
 # Business Goal Backlog
 
 
-- [Have an effective support process](#have-an-effective-support-process)
-- [Support marketing via multiple channels](#support-marketing-via-multiple-channels)
-
-# testing testing testing
-
-[test](https://github.com/N4SJAMK/teamboard-meta/wiki/product-business-goals#as-a-business-owner-i-would-like-to-reduce-support-cost-by-having-effective-support-process)
-
-
-
-
-
 ## Have an effective support process
 
 As a business owner I would like to reduce support cost by having effective support process
-
-## As a business owner I would like to reduce support cost by having effective support process
-
-As a business owner I would like to get effective support service, which is not using too much man power.
 Which are the choices?
 
-
 ## Have competitive authentication integration
-
 As a business owner I see several ecosystem which are feasible to integrate our product with.
-
 
 ## Reach 10% market share from market of teamboard kind of products
 
