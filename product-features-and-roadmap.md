@@ -24,6 +24,19 @@ Domains
 * Remove artefact
 * Select [artefact](artefact)
 
+* Rename workspace
+* Remove workspace
+* Remove silent workspace
+
+* Select multiple artefacts
+* Move multiple artefacts
+
+* Move board
+* Zoom out board
+* Zoom in board
+* Move artefact to other board
+
+
 
 
 
