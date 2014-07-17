@@ -1,22 +1,15 @@
 # Product Management
 
-
-
-## Product Concepts 
+## Product Use Cases & Concepts 
 
 [Product concepts as a one list](product-concepts)
-
-## Business Goals
-
 [Product Business Goals](product-business-goals)
-
-## Focus Groups & domain
-
 [Product Stakeholder Map](product-stakeholder-map)
-
-## Product General Use Cases
-
 [Product Use Cases](product-use-case-scenarios)
+
+## Product Desing Documentation
+
+[Product API](api-specification-example)
 
 ## Features & Roadmapping
 
