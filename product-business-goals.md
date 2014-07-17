@@ -57,7 +57,9 @@ As a marketing director I wish to handle all marketing actions via the same serv
 
  - As a product owner I wish to have the capacity for 10 000 simultaneous users, because the possible sharks are only interested in user bases this large.
 
+## Easy feedback system
 
+ - As a product owner I would like get user feedback without extra costs
 
 
 
