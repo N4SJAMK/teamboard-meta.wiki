@@ -4,7 +4,7 @@
  * [New user interface flow for working on selected board](#increase-ease-of-use-to-increase-customer-base) : [Epic 31](../issues/31)
  * [Feedback system](#easy-feedback-system) : [Epic 28](../issues/28)
  * Fast user invitation process : [epic 30](../issues/30)
- * [Scalability >10 000 simultaneous users](#scalability-10-000-simultaneous-users) : [Epic 29](../issues/29)
+ * [Scalability >10 000 simultaneous users](#scalability) : [Epic 29](../issues/29)
  * Have a marketing portal for the product [Epic 32](../issues/32)
  * [Localization support](#increase-ease-of-use-to-increase-customer-base) : [Epic 33](../issues/33)
 
