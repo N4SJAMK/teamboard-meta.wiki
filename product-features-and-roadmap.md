@@ -59,12 +59,6 @@ Examples of feature specific pages
 
 
 
-### Board Data export / import
-
-- Picture download
-- CSV export
-- Notepad export
-- CSV import
 
 
 ### Feedback Process
