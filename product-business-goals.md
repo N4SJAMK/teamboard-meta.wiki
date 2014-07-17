@@ -6,6 +6,7 @@
 * Reach 10% market share
 * As a research program member we would like to be able to use pre-built canvases so I don't need to do them myself
 * Support marketing via multiple channels
+* Increase ease of use to increase customer base
 
 
 # Goals under focus
