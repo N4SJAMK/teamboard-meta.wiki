@@ -42,6 +42,7 @@ This is a collection of several stakeholder which are connected to our product
 ### User with disability
 
 * User with color blindness
+* Blind user (using audio-monitoring software)
 * User who cannot read
 
 
