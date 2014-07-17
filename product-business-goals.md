@@ -55,6 +55,9 @@ When you are doing sales work possible customer are interested our product visio
  - We would like to get users access our product in a easy without extra hustle with registration process?
  
 
+## Easy Information sharing
+
+ - As a business owner I would like to enhance easy information sharing from board to outside world. 
 
 ## Stakeholder Map
 
