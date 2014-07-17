@@ -123,6 +123,3 @@ This is the feature list of the current features.
 
 - Github integration
 - Generic Integration
-
-
-
