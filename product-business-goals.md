@@ -1,6 +1,6 @@
 # Business Goal Backlog
 
-[Goal 1](#ankkuri1)
+https://github.com/N4SJAMK/teamboard-meta/wiki/product-business-goals#as-a-business-owner-i-would-like-to-reduce-support-cost-by-having-effective-support-process
 
 
 
