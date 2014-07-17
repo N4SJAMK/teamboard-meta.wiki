@@ -8,7 +8,7 @@
 
 ## Focus Groups & domain
 
-[Product focus group](product-focus-groups)
+[Product stakeholder map](product-stakeholder-map)
 
 ## Features & Roadmapping
 
