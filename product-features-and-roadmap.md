@@ -1,5 +1,6 @@
 # Use cases (Drafts for user storys)
 
+tanelih/phonegap-bluetooth-plugin#13
 
 Examples of feature specific pages
 
@@ -9,6 +10,8 @@ feature-user-manager
 feature-board-edit-mode
 feature-board-zoom
 feature-background-select
+
+
 
 
 
