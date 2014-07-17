@@ -11,11 +11,11 @@ Kanban table at: [https://waffle.io/n4sjamk/teamboard-meta](https://waffle.io/n4
 
 ## Features & Roadmapping
 
-[Product features & roadmap](product-features-and-roadmap)
+ * [Product features & roadmap](product-features-and-roadmap)
 
 ## User Storys / Epic Drafts Backlog
 
-[Product Epics & User Storys](product-epics-and-user-storys)
+ * [Product Epics & User Storys](product-epics-and-user-storys)
 
 ## Product Desing Documentation
 
