@@ -47,8 +47,8 @@ This is a collection of several stakeholder which are connected to our product
 ## Community user
 
 [Advanced User](concept-advance-user)
-Common User (User who is using product in a short periods as a tool for common work) 
-Developer User (User w
+[Common User](concept-common-user) 
+[Community-Developer-User](concept-community-developer-user)
 
 
 # Stakeholder map
