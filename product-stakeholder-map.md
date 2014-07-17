@@ -1,39 +1,40 @@
-
 # Stakeholder list
 
-## Inner Circle
+This is a collection of several stakeholder which are connected to our product
 
-Research Program Member
-Challenge Factory Member
-Interested Company
-Not Interested Company
-Investor
+## Closest Circle
 
+* Research Program Member
+* Student Member
+* Interested Company
+* Not Interested Company
+* Investor
+* Competitor
 
 ## Product as a service from provider point of view
 
-Customer Care
-Salesman 
-Admin
-Developer
-Tester
-Trainer
-Hosting Provider
-IAAS Provider
-Hired Guns
-
+* Customer Care
+* Salesman 
+* Admin
+* Developer
+* Tester
+* Trainer
+* Hosting Provider
+* IAAS Provider
+* Hired Guns/Ronins
 
 ## Product as a service from customer point of view
 
-Common User
-Advanced User
-Developer User
-Bad Behaving User
+* Common User
+* Advanced User
+* Developer User
+* Bad Behaving User
 
 ## Crowd Source
 
-Developer
-Ronins
+* Developer
+* Bug reporter
+* Feedback provider
 
 
 ## Community user
