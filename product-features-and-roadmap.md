@@ -1,6 +1,6 @@
 # Use cases (Drafts for user storys)
 
-[[#5]](tanelih/phonegap-bluetooth-plugin#5)
+[#5](../../../tanelih/phonegap-bluetooth-plugin#5)
 
 Examples of feature specific pages
 
