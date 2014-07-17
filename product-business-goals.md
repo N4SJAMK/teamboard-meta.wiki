@@ -1,5 +1,11 @@
 # Business Goal Backlog
 
+## KoiraBusinessGoal
+
+This is impotant because.
+
+- [EPIC: Asd](http://google.com)
+- [asd](...)
 
 * As a business owner I would like to reduce support cost by having effective support process
 * Have competitive authentication integration
@@ -14,6 +20,8 @@
 
 
 # Goals under focus
+
+- [KoiraBusiness Goal](#KoiraBusinessGoal)
 
 
  * New user interface flow for working on selected board
