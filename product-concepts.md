@@ -7,6 +7,6 @@
 * Common User
 * Advanced User
 * Ticket
-* Edit Mode
+* Selection Mode
 * 
 
