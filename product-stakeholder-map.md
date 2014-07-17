@@ -39,20 +39,16 @@ This is a collection of several stakeholder which are connected to our product
 
 ## Crowd Source
 
-* Developer
-* Bug reporter
-* Feedback provider
+* [Developer]
+* [Bug reporter]
+* [Feedback provider]
 
 
 ## Community user
 
-Advanced User
-Common User
-Developer User
-
-
-
-
+Advanced User (User who know product quite well and is interested of new features and power user practices. Advanced User is interested to development of product better)
+Common User (User who is using product in a short periods as a tool for common work) 
+Developer User (User w
 
 
 # Stakeholder map
