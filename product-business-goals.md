@@ -27,7 +27,7 @@ https://github.com/N4SJAMK/teamboard-meta/wiki/product-business-goals#as-a-busin
 
 
 
-## Have an effective process
+## Have an effective support process
 
 As a business owner I would like to reduce support cost by having effective support process
 
