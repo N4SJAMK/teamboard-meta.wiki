@@ -2,7 +2,7 @@
 
  * New user interface flow for working on selected board
  * Feedback system [epic 28](../issues/28)
- * Fast user invitation process 
+ * Fast user invitation process [epic 30](../issues/30)
  * Scalability >10 000 simultaneous users
  * Have a marketing portal for the product
 
