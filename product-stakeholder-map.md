@@ -6,11 +6,10 @@ This is a collection of several stakeholder which are connected to our product
 
 ## Who are the closest ones?
 
-* Research Program Member
-* Student Member
-* Interested Company
-* Not Interested Company
-* Investor
+* Member of the research program 
+* Member of company who is interested
+* Member of company who has no interest
+* Possible investor
 * Competitor
 
 ## Product as a service from provider point of view
