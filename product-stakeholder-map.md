@@ -26,6 +26,7 @@ This is a collection of several stakeholder which are connected to our product
 ## Product as a service from customer point of view
 
 * Common User
+* * TEst
 * Advanced User
 * Developer User
 * Bad Behaving User
