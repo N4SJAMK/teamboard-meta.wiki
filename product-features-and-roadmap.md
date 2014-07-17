@@ -11,11 +11,7 @@ feature-board-edit-mode
 feature-board-zoom
 feature-background-select
 
-
-
-
-
-Domains
+# Domains
 
 * User Management
 * Administration
@@ -23,7 +19,7 @@ Domains
 * Workspace Manager for user
 
 
-Common Use
+# Common Use
 
 * Create new worspace
 * Create new board 
