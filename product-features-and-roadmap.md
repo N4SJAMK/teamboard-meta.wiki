@@ -1,6 +1,17 @@
 # Use cases (Drafts for user storys)
 
 
+Examples of feature specific pages
+
+feature-workspace-manager
+feature-administration
+feature-user-manager
+feature-board-edit-mode
+feature-board-zoom
+feature-background-select
+
+
+
 Domains
 
 * User Management
