@@ -25,9 +25,6 @@
 
 ## DUMP
 
-IPad order sended to Ville Kaipiainen
-NeedSpeed	 NeedSpeed	Major	 Done	 Done	10/Jul/14	14/Jul/14	  
-
 Investigate modification possibilities for User Voice integration
 NeedSpeed	 NeedSpeed	Major	 Done	 Done	10/Jul/14	10/Jul/14
 	  
@@ -39,14 +36,8 @@ NeedSpeed	 NeedSpeed	Major	 Review	Unresolved	10/Jul/14	10/Jul/14
 
 Desing teamboard marketing pages
 NeedSpeed	 NeedSpeed	Major	 In Progress	Unresolved	10/Jul/14	10/Jul/14	  
-
-As a potential customer for Teamboard I would like get information from web page at n4sjamk.org
-NeedSpeed	 NeedSpeed	Major	 In Progress	Unresolved	10/Jul/14	14/Jul/14	  
 	
 Production environment setup
-NeedSpeed	 NeedSpeed	Major	 In Progress	Unresolved	10/Jul/14	10/Jul/14	  
-	
-Study Specification by Example book
 NeedSpeed	 NeedSpeed	Major	 In Progress	Unresolved	10/Jul/14	10/Jul/14	  
 
 Research about edit-views.
@@ -175,11 +166,6 @@ NeedSpeed	 NeedSpeed	Major	 Backlog	Unresolved	10/Jul/14	10/Jul/14
 As a teamboard user I would like to invite easily guests to my board
 NeedSpeed	 NeedSpeed	Major	 Backlog	Unresolved	10/Jul/14	10/Jul/14	  
 	
-Have support for localization
-NeedSpeed	 marko rintamäki	Major	 Backlog	Unresolved	10/Jul/14	10/Jul/14	  
-	
-Have a marketing portal for the product
-NeedSpeed	 marko rintamäki	Major	 Backlog	Unresolved	10/Jul/14	10/Jul/14	  
 	
 Scalability >10 000 simultaneous users
 NeedSpeed	 marko rintamäki	Major	 Backlog	Unresolved	10/Jul/14	10/Jul/14	  
@@ -193,17 +179,10 @@ NeedSpeed	 marko rintamäki	Major	 Backlog	Unresolved	10/Jul/14	10/Jul/14
 New user interface flow for working on selected board
 NeedSpeed	 marko rintamäki	Major	 Backlog	Unresolved	10/Jul/14	10/Jul/14	  
 
-Have a stakeholder map
-NeedSpeed	 marko rintamäki	Major	 Backlog	Unresolved	10/Jul/14	10/Jul/14	  
-
-As a business owner I would like to raise maintainability of product by refactoring
-NeedSpeed	 marko rintamäki	Major	 Backlog	Unresolved	10/Jul/14	10/Jul/14	  
 	
 As a N4S member we would like to be able to use pre-built canvases so I don't need to do them myself (HUT canvases)
 NeedSpeed	 marko rintamäki	Major	 Backlog	Unresolved	10/Jul/14	10/Jul/14	  
 
-As a market person I would like to have clear road map for our product
-NeedSpeed	 marko rintamäki	Major	 Backlog	Unresolved	10/Jul/14	10/Jul/14	  
 
 Help & introduction system
 NeedSpeed	 marko rintamäki	Major	 Backlog	Unresolved	10/Jul/14	10/Jul/14	  
@@ -221,4 +200,4 @@ Increase ease of use to increase customer base
 NeedSpeed	 marko rintamäki	Major	 Backlog	Unresolved	10/Jul/14	10/Jul/14	  
 
 Have competitive authentication integrations
-NeedSpeed	 marko rintamäki	Major	 Backlog	Unresolved	10/Jul/14	10/Jul/14	  
+NeedSpeed	 marko rintamäki	Major	 Backlog	Unresolved	10/Jul/14	
