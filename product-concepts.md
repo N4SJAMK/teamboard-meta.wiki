@@ -1,7 +1,7 @@
 # Concepts in misc order (Later in alphabetical order)
 
 
-* Artefact
+* [Artefact](concept-artefact)
 * Workspace
 * User
 * Common User
