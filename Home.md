@@ -1,20 +1,22 @@
 Welcome to the meta wiki!
 
 
-Focus Groups
+
+### Product Management
+
+## Business Goals
 
 
+## Focus Groups
 
+## Features
 
+## User Storys / Epic Drafts Backlog
 
-Business Epics Backlog
+## Epic Draft Backlog
 
+## User Storys Drafts Backlog
 
+# In Progress
 
-
-User Storys Backlog
-
-
-
-
-User Storys In Progress
+## User Storys In Progress
