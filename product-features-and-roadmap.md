@@ -1,7 +1,17 @@
 # Use cases (Drafts for user storys)
 
 
-Domin/Common Use
+Domains
+
+* User Management
+* Administration
+* Board Manager for administrator
+* Board Manager for user
+
+
+
+
+/Common Use
 
 
 * Create new worspace
@@ -13,6 +23,8 @@ Domin/Common Use
 * Modify artefact
 * Remove artefact
 * Select [artefact](artefact)
+
+
 
 
 ## Features
