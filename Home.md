@@ -199,69 +199,33 @@ NeedSpeed	 marko rintamäki	Major	 Backlog	Unresolved	10/Jul/14	10/Jul/14
 	
 New user interface flow for working on selected board
 NeedSpeed	 marko rintamäki	Major	 Backlog	Unresolved	10/Jul/14	10/Jul/14	  
- Business Goal	TB-12	
+
 Have a stakeholder map
 NeedSpeed	 marko rintamäki	Major	 Backlog	Unresolved	10/Jul/14	10/Jul/14	  
- Business Goal	TB-11	
+
 As a business owner I would like to raise maintainability of product by refactoring
 NeedSpeed	 marko rintamäki	Major	 Backlog	Unresolved	10/Jul/14	10/Jul/14	  
- Business Goal	TB-10	
+	
 As a N4S member we would like to be able to use pre-built canvases so I don't need to do them myself (HUT canvases)
 NeedSpeed	 marko rintamäki	Major	 Backlog	Unresolved	10/Jul/14	10/Jul/14	  
- Business Goal	TB-9	
+
 As a market person I would like to have clear road map for our product
 NeedSpeed	 marko rintamäki	Major	 Backlog	Unresolved	10/Jul/14	10/Jul/14	  
- Epic	TB-7	
+
 Help & introduction system
 NeedSpeed	 marko rintamäki	Major	 Backlog	Unresolved	10/Jul/14	10/Jul/14	  
- Epic	TB-6	
+	
 Teamboard information share
 NeedSpeed	 marko rintamäki	Major	 Backlog	Unresolved	10/Jul/14	10/Jul/14	  
- Business Goal	TB-5	
+	
 Reach 10% market share
 NeedSpeed	 marko rintamäki	Major	 Backlog	Unresolved	10/Jul/14	10/Jul/14	  
- Business Goal	TB-4	
+	
 As a business owner I would like to reduce support cost by having effective support process
 NeedSpeed	 marko rintamäki	Major	 Backlog	Unresolved	10/Jul/14	10/Jul/14	  
- Business Goal	TB-3	
+
 Increase ease of use to increase customer base
 NeedSpeed	 marko rintamäki	Major	 Backlog	Unresolved	10/Jul/14	10/Jul/14	  
- Business Goal	TB-2	
+
 Have competitive authentication integrations
 NeedSpeed	 marko rintamäki	Major	 Backlog	Unresolved	10/Jul/14	10/Jul/14	  
- Task	KOIR-4	
-Ole koira
-NeedSpeed	 NeedSpeed	Major	 Done	 Done	10/Jul/14	10/Jul/14	  
- Story	KOIR-3	
-Koirana haluan että minulla on koppi etten kastu kun sataa vettä
-NeedSpeed	 NeedSpeed	Major	 Selected for Development	Unresolved	10/Jul/14	10/Jul/14	  
- Task	KOIR-2	
-Osta 100 koirankoppia
-NeedSpeed	 NeedSpeed	Major	 Selected for Development	Unresolved	10/Jul/14	10/Jul/14	  
- Epic	KOIR-1	
-Rakenna kenneli koirille
-NeedSpeed	 NeedSpeed	Major	 Selected for Development	Unresolved	10/Jul/14	10/Jul/14	  
- Epic	NK-8	
-tests
-NeedSpeed	 marko rintamäki	Major	 Open	Unresolved	10/Jul/14	10/Jul/14	  
- Bug	NK-7	
-Muumin testi
-marko rintamäki	 NeedSpeed	Major	 In Progress	Unresolved	10/Jul/14	10/Jul/14	  
- New Feature	NK-6	
-Muumin testi
-marko rintamäki	 NeedSpeed	Major	 In Progress	Unresolved	10/Jul/14	10/Jul/14	  
- Task	NK-5	
-task 3
-NeedSpeed	 NeedSpeed	Major	 In Progress	Unresolved	10/Jul/14	10/Jul/14	  
- Task	NK-4	
-task 5
-Unassigned	 NeedSpeed	Major	 Open	Unresolved	10/Jul/14	10/Jul/14	  
- Task	NK-3	
-task 4
-Unassigned	 NeedSpeed	Major	 Open	Unresolved	10/Jul/14	10/Jul/14	  
- Task	NK-2	
-task 2
-Unassigned	 NeedSpeed	Major	 Closed	 Fixed	10/Jul/14	10/Jul/14	  
- Task	NK-1	
-Taski 1
-NeedSpeed	 NeedSpeed	Major	 Open	Unresolved	10/Jul/14	10/Jul/14	 10/Jul/14
