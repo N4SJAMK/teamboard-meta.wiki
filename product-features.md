@@ -1,5 +1,4 @@
 
-
 # Feature Domains
 
 This is a collection of all domains and domain specific features
@@ -31,6 +30,11 @@ This is a collection of all domains and domain specific features
 
 * [Feedback system](feature-feedback-system)
 * [Login Service](feature-login-service)
+
+## Domain - Localization support
+
+* [Language selector](feature-language-selector)
+* [Country selector](feature-country-selector)
 
 ## Domain - Data Export & Import 
 
