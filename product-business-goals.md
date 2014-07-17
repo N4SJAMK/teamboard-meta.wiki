@@ -5,6 +5,7 @@
  * Fast user invitation process [epic 30](../issues/30)
  * Scalability >10 000 simultaneous users [epic 29](../issues/29)
  * Have a marketing portal for the product [epic 32](../issues/32)
+ * Localizatin support [epic 33](../issues/33)
 
 # Business Goal Backlog
 
