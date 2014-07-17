@@ -10,6 +10,7 @@
 
 # Achieved Goals
 
+ * Stakeholder map [Goal 17](../issues/17) 
  * re-factory work for frontend 
  * re-factory work for backend
 
@@ -68,5 +69,8 @@ When you are doing sales work possible customer are interested our product visio
  - As a product owner I would like get user feedback without extra costs
 
 
+## Stakeholder Map
+
+ - As a business owner I would like to know who are our stakeholders, because this will clear out misunderstanding in marketing.
 
 
