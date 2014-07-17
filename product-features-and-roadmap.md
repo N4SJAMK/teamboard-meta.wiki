@@ -64,8 +64,3 @@ Examples of feature specific pages
 
 
 
-
-### Teamboard Service Integrations
-
-- Github integration
-- Generic Integration
