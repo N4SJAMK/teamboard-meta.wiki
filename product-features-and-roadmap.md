@@ -4,12 +4,16 @@
 
 Examples of feature specific pages
 
-feature-workspace-manager
-feature-administration
-feature-user-manager
-feature-board-edit-mode
-feature-board-zoom
-feature-background-select
+* [Workspace Manager](feature-workspace-manager)
+* [Administration](feature-administration)
+* [User Manager](feature-user-manager)
+* [Board Editor](feature-board-editor)
+* [Board Zoom](feature-board-zoom)
+* [Board Background](feature-board-background)
+* [Login Service](feature-login-service)
+* [User account manager](feature-user-account-manager)
+* [Feedback system](feature-feedback-system)
+* [User Role Management](feature-role-manager)
 
 ## Domains
 
