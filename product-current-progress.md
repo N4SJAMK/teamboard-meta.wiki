@@ -4,3 +4,4 @@ Business Goals in progress:
 * Have a marketing portal for the product
 * Provide support for localization
 * As a market person I would like to have clear road map for our product
+* As Operator I would like to have excellent scalability, because we would like to serve >10000 users
