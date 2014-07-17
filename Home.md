@@ -32,55 +32,48 @@
 
 ## DUMP
 
-	PROJ-2	
-Vaikea juttu
-NeedSpeed	 NeedSpeed	Major	 To Do	Unresolved	14/Jul/14	14/Jul/14	  
- Epic	PROJ-1	
-Narsu
-NeedSpeed	 NeedSpeed	Major	 To Do	Unresolved	14/Jul/14	14/Jul/14	  
- Task	TB-69	
 IPad order sended to Ville Kaipiainen
 NeedSpeed	 NeedSpeed	Major	 Done	 Done	10/Jul/14	14/Jul/14	  
- Task	TB-68	
+
 Investigate modification possibilities for User Voice integration
-NeedSpeed	 NeedSpeed	Major	 Done	 Done	10/Jul/14	10/Jul/14	  
- Task	TB-67	
+NeedSpeed	 NeedSpeed	Major	 Done	 Done	10/Jul/14	10/Jul/14
+	  
 Design outlook for User Voice integration
 NeedSpeed	 NeedSpeed	Major	 Review	Unresolved	10/Jul/14	10/Jul/14	  
- Story	TB-66	
+
 As a developer I would like to enhance scalabilty by separting service components
 NeedSpeed	 NeedSpeed	Major	 Review	Unresolved	10/Jul/14	10/Jul/14	  
- Task	TB-65	
+
 Desing teamboard marketing pages
 NeedSpeed	 NeedSpeed	Major	 In Progress	Unresolved	10/Jul/14	10/Jul/14	  
- Story	TB-64	
+
 As a potential customer for Teamboard I would like get information from web page at n4sjamk.org
 NeedSpeed	 NeedSpeed	Major	 In Progress	Unresolved	10/Jul/14	14/Jul/14	  
- Epic	TB-63	
+	
 Production environment setup
 NeedSpeed	 NeedSpeed	Major	 In Progress	Unresolved	10/Jul/14	10/Jul/14	  
- Task	TB-62	
+	
 Study Specification by Example book
 NeedSpeed	 NeedSpeed	Major	 In Progress	Unresolved	10/Jul/14	10/Jul/14	  
- Task	TB-61	
+
 Research about edit-views.
 NeedSpeed	 NeedSpeed	Major	 In Progress	Unresolved	10/Jul/14	10/Jul/14	  
- Task	TB-60	
+
 Research about edit-views.
 NeedSpeed	 NeedSpeed	Major	 In Progress	Unresolved	10/Jul/14	10/Jul/14	  
- Story	TB-59	
+	
 As Teamboard user I would like to have edit mode, because it makes things more convinient
 NeedSpeed	 NeedSpeed	Major	 In Progress	Unresolved	10/Jul/14	10/Jul/14	  
- Epic	TB-58	
+
 New user interface flow for working on selected board
 NeedSpeed	 NeedSpeed	Major	 In Progress	Unresolved	10/Jul/14	10/Jul/14	  
- Task	TB-57	
+	
 HAProxy evaluation
 NeedSpeed	 NeedSpeed	Major	 In Progress	Unresolved	10/Jul/14	10/Jul/14	  
- Task	TB-56	
+	
 Ota selvää millaisia sopimuksia Amazon tarjoaa kouluille?
 NeedSpeed	 NeedSpeed	Major	 In Progress	Unresolved	10/Jul/14	14/Jul/14	  
- Story	TB-55	
+
 As Operator I would like to have excellent scalabiltity, because we would like to serve >10000 users
 NeedSpeed	 NeedSpeed	Major	 In Progress	Unresolved	10/Jul/14	10/Jul/14	  
  Task	TB-54	
