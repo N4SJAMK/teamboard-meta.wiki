@@ -46,7 +46,7 @@ This is a collection of several stakeholder which are connected to our product
 
 ## Community user
 
-Advanced User (User who know product quite well and is interested of new features and power user practices. Advanced User is interested to development of product better)
+[Advanced User](concept-advance-user)
 Common User (User who is using product in a short periods as a tool for common work) 
 Developer User (User w
 
