@@ -1,9 +1,4 @@
-# Use cases (Drafts for user storys)
-
-[#5](../../../tanelih/phonegap-bluetooth-plugin/issues/5)
-
-Examples of feature specific pages
-
+# Feature Domains
 
 
 
