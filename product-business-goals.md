@@ -60,4 +60,9 @@ When you are doing sales work possible customer are interested our product visio
 
  - As a business owner I would like to know who are our stakeholders, because this will clear out misunderstanding in marketing.
 
+## Product Marketing portal
+
+ - As a marketing person I would like to have place to share information for possible customers.
+
+
 
