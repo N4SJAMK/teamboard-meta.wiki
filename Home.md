@@ -53,15 +53,7 @@ NeedSpeed	 NeedSpeed	Major	 In Progress	Unresolved	10/Jul/14	10/Jul/14
 	
 HAProxy evaluation
 NeedSpeed	 NeedSpeed	Major	 In Progress	Unresolved	10/Jul/14	10/Jul/14	  
-	
-Ota selvää millaisia sopimuksia Amazon tarjoaa kouluille?
-NeedSpeed	 NeedSpeed	Major	 In Progress	Unresolved	10/Jul/14	14/Jul/14	  
 
-As Operator I would like to have excellent scalabiltity, because we would like to serve >10000 users
-NeedSpeed	 NeedSpeed	Major	 In Progress	Unresolved	10/Jul/14	10/Jul/14	  
-	
-Define focus groups
-NeedSpeed	 NeedSpeed	Major	 In Progress	Unresolved	10/Jul/14	10/Jul/14	  
 	
 Investigate User Voice client functionality
 NeedSpeed	 NeedSpeed	Major	 In Progress	Unresolved	10/Jul/14	10/Jul/14	  
@@ -79,9 +71,6 @@ Development roadmap
 NeedSpeed	 NeedSpeed	Major	 In Progress	Unresolved	10/Jul/14	10/Jul/14	  
 	
 Refactor client structure
-NeedSpeed	 NeedSpeed	Major	 In Progress	Unresolved	10/Jul/14	10/Jul/14	  
-	
-Study Jira
 NeedSpeed	 NeedSpeed	Major	 In Progress	Unresolved	10/Jul/14	10/Jul/14	  
 	
 As a teamboard user I would like to get informed if my device doesn't support teamboard, so I don't get confused.
