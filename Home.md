@@ -2,6 +2,13 @@
 
 Kanban table at: [https://waffle.io/n4sjamk/teamboard-meta](https://waffle.io/n4sjamk/teamboard-meta)
 
+
+# Latest status
+
+[Product Current State](product-current-progress)
+
+
+
 ## Product Use Cases & Concepts 
 
  * [Product concepts as a one list](product-concepts)
@@ -21,10 +28,4 @@ Kanban table at: [https://waffle.io/n4sjamk/teamboard-meta](https://waffle.io/n4
 ## Product Desing Documentation
 
  * [Product API](api-specification-example)
-
-
-
-# In Progress
-
-[Product Current State](product-current-progress)
 
