@@ -1,1 +1,50 @@
-<div style="width: 480px; height: 360px; margin: 10px; position: relative;"><iframe allowfullscreen frameborder="0" style="width:480px; height:360px" src="https://www.lucidchart.com/documents/embeddedchart/3b4e0b43-810b-4571-900b-b32961b6aad2"></iframe><a href="https://www.lucidchart.com/pages/examples/mind_mapping_software" style="margin: 0; padding: 0; border: none; display: inline-block; position: absolute; bottom: 5px; left: 5px;"><img alt="mind mapping software"title="Lucidchart online diagrams"style="width: 100px; height: 30px; margin: 0; padding: 0; border-image: none; border: none; display: block"src="https://www.lucidchart.com/img/diagrams-lucidchart.png"/></a></div>
+
+# Stakeholder list
+
+## Inner Circle
+
+Research Program Member
+Challenge Factory Member
+Interested Company
+Not Interested Company
+Investor
+
+
+## Product as a service from provider point of view
+
+Customer Care
+Salesman 
+Admin
+Developer
+Tester
+Trainer
+Hosting Provider
+IAAS Provider
+Hired Guns
+
+
+## Product as a service from customer point of view
+
+Common User
+Advanced User
+Developer User
+Bad Behaving User
+
+## Crowd Source
+
+Developer
+Ronins
+
+
+## Community user
+
+Advanced User
+Common User
+Developer User
+
+
+
+
+
+
+# Stakeholder map
