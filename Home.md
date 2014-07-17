@@ -4,7 +4,7 @@
 
 ## Product Concepts 
 
-[Product concepts as a one list][product-concepts]
+[Product concepts as a one list](product-concepts)
 
 ## Business Goals
 
