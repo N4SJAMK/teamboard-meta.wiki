@@ -1,8 +1,4 @@
-# Business Goal Backlog
 
-
-- [Have an effective support process](#have-an-effective-support-process)
-- [Support marketing via multiple channels](#support-marketing-via-multiple-channels)
 
 # Goals under focus
 
@@ -12,7 +8,11 @@
  * Scalability >10 000 simultaneous users
  * Have a marketing portal for the product
 
+# Business Goal Backlog
 
+
+- [Have an effective support process](#have-an-effective-support-process)
+- [Support marketing via multiple channels](#support-marketing-via-multiple-channels)
 
 # testing testing testing
 
