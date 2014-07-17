@@ -12,7 +12,7 @@
 
 ## Product General Use Cases
 
-[Product Use Case](product-use-case-scenarios)
+[Product Use Cases](product-use-case-scenarios)
 
 ## Features & Roadmapping
 
