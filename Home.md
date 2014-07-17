@@ -76,127 +76,127 @@ NeedSpeed	 NeedSpeed	Major	 In Progress	Unresolved	10/Jul/14	14/Jul/14
 
 As Operator I would like to have excellent scalabiltity, because we would like to serve >10000 users
 NeedSpeed	 NeedSpeed	Major	 In Progress	Unresolved	10/Jul/14	10/Jul/14	  
- Task	TB-54	
+	
 Define focus groups
 NeedSpeed	 NeedSpeed	Major	 In Progress	Unresolved	10/Jul/14	10/Jul/14	  
- Task	TB-53	
+	
 Investigate User Voice client functionality
 NeedSpeed	 NeedSpeed	Major	 In Progress	Unresolved	10/Jul/14	10/Jul/14	  
- Story	TB-52	
+	
 As a teamboard developer I would like get feedback about current product
 NeedSpeed	 NeedSpeed	Major	 In Progress	Unresolved	10/Jul/14	10/Jul/14	  
- Epic	TB-51	
+	
 Feedback system
 NeedSpeed	 NeedSpeed	Major	 In Progress	Unresolved	10/Jul/14	10/Jul/14	  
- Story	TB-50	
+	
 As Developer I would like to enhance client code base
 NeedSpeed	 NeedSpeed	Major	 In Progress	Unresolved	10/Jul/14	10/Jul/14	  
- Task	TB-49	
+	
 Development roadmap
 NeedSpeed	 NeedSpeed	Major	 In Progress	Unresolved	10/Jul/14	10/Jul/14	  
- Task	TB-48	
+	
 Refactor client structure
 NeedSpeed	 NeedSpeed	Major	 In Progress	Unresolved	10/Jul/14	10/Jul/14	  
- Task	TB-47	
+	
 Study Jira
 NeedSpeed	 NeedSpeed	Major	 In Progress	Unresolved	10/Jul/14	10/Jul/14	  
- Story	TB-46	
+	
 As a teamboard user I would like to get informed if my device doesn't support teamboard, so I don't get confused.
 NeedSpeed	 NeedSpeed	Major	 Selected for Development	Unresolved	10/Jul/14	10/Jul/14	  
- Story	TB-45	
+	
 As a teamboard user I would like to have collapsing sidebar, because of I need more space on screen
 NeedSpeed	 NeedSpeed	Major	 Selected for Development	Unresolved	10/Jul/14	10/Jul/14	  
- Story	TB-44	
+	
 As product owner I would like to have process diagram about feedback system, because It will be easier to train other team members.
 NeedSpeed	 NeedSpeed	Major	 Selected for Development	Unresolved	10/Jul/14	10/Jul/14	  
- Task	TB-43	
+	
 Setup internal test for feedback process
 NeedSpeed	 NeedSpeed	Major	 Selected for Development	Unresolved	10/Jul/14	10/Jul/14	  
- Story	TB-42	
+	
 As product owner I would like to test feedback flow in real life so we know how it works
 NeedSpeed	 NeedSpeed	Major	 Selected for Development	Unresolved	10/Jul/14	10/Jul/14	  
- Epic	TB-41	
+	
 As a user I want to have a consistent user experience
 NeedSpeed	 NeedSpeed	Major	 Backlog	Unresolved	10/Jul/14	10/Jul/14	  
- Task	TB-40	
+	
 Design edit view outlook for edit tickets
 NeedSpeed	 NeedSpeed	Major	 Backlog	Unresolved	10/Jul/14	10/Jul/14	  
- Task	TB-39	
+	
 Design edit view outlook for edit boards
 NeedSpeed	 NeedSpeed	Major	 Backlog	Unresolved	10/Jul/14	10/Jul/14	  
- Task	TB-38	
+	
 Planning session about edit views (edit boards, edit tickets)
 NeedSpeed	 NeedSpeed	Major	 Backlog	Unresolved	10/Jul/14	10/Jul/14	  
- Task	TB-37	
+	
 Implement edit view for edit boards
 NeedSpeed	 NeedSpeed	Major	 Backlog	Unresolved	10/Jul/14	10/Jul/14	  
- Task	TB-36	
+	
 Implement edit view for edit tickets
 NeedSpeed	 NeedSpeed	Major	 Backlog	Unresolved	10/Jul/14	10/Jul/14	  
- Task	TB-35	
+	
 Draft user stories
 NeedSpeed	 NeedSpeed	Major	 Backlog	Unresolved	10/Jul/14	10/Jul/14	  
- Task	TB-34	
+	
 Refactor screenshot generation to a separate process
 NeedSpeed	 NeedSpeed	Major	 Backlog	Unresolved	10/Jul/14	10/Jul/14	  
- Task	TB-33	
+	
 Create a mock API for client
 NeedSpeed	 NeedSpeed	Major	 Backlog	Unresolved	10/Jul/14	10/Jul/14	  
- Task	TB-32	
+	
 Create API method for upgrading a guest account to a full account.
 NeedSpeed	 NeedSpeed	Major	 Backlog	Unresolved	10/Jul/14	10/Jul/14	  
- Task	TB-31	
+	
 Research mandrill for sending email to clients.
 NeedSpeed	 NeedSpeed	Major	 Backlog	Unresolved	10/Jul/14	10/Jul/14	  
- Task	TB-30	
+	
 Implement sending email to guests and new users
 NeedSpeed	 NeedSpeed	Major	 Backlog	Unresolved	10/Jul/14	10/Jul/14	  
- Task	TB-29	
+	
 Add support for client configuration
 NeedSpeed	 NeedSpeed	Major	 Backlog	Unresolved	10/Jul/14	10/Jul/14	  
- Task	TB-28	
+	
 Add basic localization support
 NeedSpeed	 NeedSpeed	Major	 Backlog	Unresolved	10/Jul/14	10/Jul/14	  
- Story	TB-27	
+	
 As a mobile device user I would like to get a notification if my device is unsupported so I don't think the Teamboard is broken.
 NeedSpeed	 NeedSpeed	Major	 Backlog	Unresolved	10/Jul/14	10/Jul/14	  
- Story	TB-26	
+	
 I want to be able to view the members of my board.
 NeedSpeed	 NeedSpeed	Major	 Backlog	Unresolved	10/Jul/14	10/Jul/14	  
- Story	TB-25	
+	
 As a tablet user I want to be able to push buttons easily so that I don't need to focus on using the UI (mobile ux)
 NeedSpeed	 NeedSpeed	Major	 Backlog	Unresolved	10/Jul/14	10/Jul/14	  
- Story	TB-24	
+	
 As a teamboard user I want to be able to download current tickets as csv.
 NeedSpeed	 NeedSpeed	Major	 Backlog	Unresolved	10/Jul/14	10/Jul/14	  
- Story	TB-23	
+	
 As a teamboard user I want to be able to download current board as png.
 NeedSpeed	 NeedSpeed	Major	 Backlog	Unresolved	10/Jul/14	10/Jul/14	  
- Story	TB-22	
+	
 As a teamboard user I would like to export selected tickets as notepad document
 NeedSpeed	 NeedSpeed	Major	 Backlog	Unresolved	10/Jul/14	10/Jul/14	  
- Story	TB-21	
+	
 As a project manager I want to be sure that the summer trainee won't delete any important boards or tickets so I don't have to write them again (user privileges)
 NeedSpeed	 NeedSpeed	Major	 Backlog	Unresolved	10/Jul/14	10/Jul/14	  
- Story	TB-19	
+	
 As a teamboard user I would like to invite easily guests to my board
 NeedSpeed	 NeedSpeed	Major	 Backlog	Unresolved	10/Jul/14	10/Jul/14	  
- Business Goal	TB-18	
+	
 Have support for localization
 NeedSpeed	 marko rintamäki	Major	 Backlog	Unresolved	10/Jul/14	10/Jul/14	  
- Epic	TB-17	
+	
 Have a marketing portal for the product
 NeedSpeed	 marko rintamäki	Major	 Backlog	Unresolved	10/Jul/14	10/Jul/14	  
- Business Goal	TB-16	
+	
 Scalability >10 000 simultaneous users
 NeedSpeed	 marko rintamäki	Major	 Backlog	Unresolved	10/Jul/14	10/Jul/14	  
- Epic	TB-15	
+	
 Fast user invitation process
 NeedSpeed	 marko rintamäki	Major	 Backlog	Unresolved	10/Jul/14	10/Jul/14	  
- Epic	TB-14	
+	
 Feedback system
 NeedSpeed	 marko rintamäki	Major	 Backlog	Unresolved	10/Jul/14	10/Jul/14	  
- Epic	TB-13	
+	
 New user interface flow for working on selected board
 NeedSpeed	 marko rintamäki	Major	 Backlog	Unresolved	10/Jul/14	10/Jul/14	  
  Business Goal	TB-12	
