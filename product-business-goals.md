@@ -1,6 +1,6 @@
 # Goals under focus
 
- * New user interface flow for working on selected board
+ * New user interface flow for working on selected board [epic 31](../issues/31)
  * Feedback system [epic 28](../issues/28)
  * Fast user invitation process [epic 30](../issues/30)
  * Scalability >10 000 simultaneous users [epic 29](../issues/29)
