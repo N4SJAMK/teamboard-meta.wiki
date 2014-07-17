@@ -12,4 +12,4 @@ Doamin/Common Use
 * Move artefact
 * Modify artefact
 * Remove artefact
-* Select (artefact)
+* Select [artefact](artefact)
