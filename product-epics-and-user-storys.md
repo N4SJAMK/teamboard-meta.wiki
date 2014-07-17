@@ -1,4 +1,4 @@
-# Backlog
+# Backlog for ideas
  
 
 * As a teamboard user I would like to get informed if my device doesn't support teamboard, so I don't get confused.
@@ -42,11 +42,3 @@ In Progress:
 * New user interface flow for working on selected board
 * HAProxy evaluation
 
-
-Done:
-
-* Refactor client structure
-* As Developer I would like to enhance client code base
-* Feedback system
-* As a teamboard developer I would like get feedback about current product
-* Investigate User Voice client functionality
