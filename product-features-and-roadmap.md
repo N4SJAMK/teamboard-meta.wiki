@@ -13,7 +13,8 @@ Examples of feature specific pages
 * [Login Service](feature-login-service)
 * [User account manager](feature-user-account-manager)
 * [Feedback system](feature-feedback-system)
-* [User Role Management](feature-role-manager)
+* [User Role & Group Management](feature-role-manager)
+
 
 ## Domains
 
