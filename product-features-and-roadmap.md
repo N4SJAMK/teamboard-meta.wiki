@@ -1,7 +1,7 @@
 # Use cases (Drafts for user storys)
 
 
-Doamin/Common Use
+Domin/Common Use
 
 
 * Create new worspace
