@@ -6,20 +6,22 @@ Welcome to the meta wiki!
 
 ## Business Goals
 
-(product-business-goals)
+[Product Business Goals](product-business-goals)
 
-## Focus Groups
+## Focus Groups & domain
 
-## Features
+[Product focus group](product-focus-groups)
+
+## Features & Roadmapping
 
 [Product features & roadmap](product-features-and-roadmap)
 
 ## User Storys / Epic Drafts Backlog
 
-(product-epics-and-user-storys)
+[Product Epics & User Storys](product-epics-and-user-storys)
 
 # In Progress
 
-(product-current-progress)
+[Product Current State](product-current-progress)
 
 
