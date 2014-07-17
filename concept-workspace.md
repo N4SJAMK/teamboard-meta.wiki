@@ -1,0 +1,1 @@
+Workspace = every user has own personal workspace view which is used to manage boards[concept-board]
