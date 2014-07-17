@@ -18,7 +18,7 @@
 * Research mandrill for sending email to clients.
 * Implement sending email to guests and new users
 * Add support for client configuration
-* Add basic localization support
+
 * As a mobile device user I would like to get a notification if my device is unsupported so I don't think the Teamboard is broken.
 *  want to be able to view the members of my board.
 * As a tablet user I want to be able to push buttons easily so that I don't need to focus on using the UI (mobile ux)
