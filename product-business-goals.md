@@ -20,6 +20,7 @@
  * Feedback system
  * Fast user invitation process 
  * Scalability >10 000 simultaneous users
+ - As a product owner I wish to have the capacity for 10 000 simultaneous users, because the possible sharks are only interested in user bases this large.
  * Have a marketing portal for the product
 
 
