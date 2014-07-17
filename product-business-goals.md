@@ -1,12 +1,12 @@
 # Business Goals under focus
  
- * [Crete product road map](#as-a-market-person-i-would-like-to-have-clear-road-map-for-our-product) [epic 34](../issues/34)
+ * [Crete product road map](#as-a-market-person-i-would-like-to-have-clear-road-map-for-our-product) : [epic 34](../issues/34)
  * New user interface flow for working on selected board [epic 31](../issues/31)
  * Feedback system [epic 28](../issues/28)
  * Fast user invitation process [epic 30](../issues/30)
- * [Scalability >10 000 simultaneous users](#scalability-10-000-simultaneous-users), [epic 29](../issues/29)
+ * [Scalability >10 000 simultaneous users](#scalability-10-000-simultaneous-users) : [epic 29](../issues/29)
  * Have a marketing portal for the product [epic 32](../issues/32)
- * [Localization support](#increase-ease-of-use-to-increase-customer-base), [epic 33](../issues/33)
+ * [Localization support](#increase-ease-of-use-to-increase-customer-base) : [epic 33](../issues/33)
 
 # Achieved Goals
 
