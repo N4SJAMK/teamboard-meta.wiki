@@ -28,21 +28,24 @@
 
 
 
-
-
-
-
 ## Have an effective support process
 
 As a business owner I would like to reduce support cost by having effective support process
 
 ## As a business owner I would like to reduce support cost by having effective support process
 
+As a business owner I would like to get effective support service, which is not using too much man power.
+Which are the choices?
+
+
 ## Have competitive authentication integration
 
-## Reach 10% market share
+As a business owner I see several ecosystem which are feasible to integrate our product with.
 
-## As a research program member we would like to be able to use pre-built canvases so I don't need to do them myself
+
+## Reach 10% market share from market of teamboard kind of products
+
+TBD
 
 ## Support marketing via multiple channels
 
@@ -50,10 +53,13 @@ As a marketing director I wish to handle all marketing actions via the same serv
 
 ## Increase ease of use to increase customer base
 
+We should enhance usability from common user point of view
+
 ## As a market person I would like to have clear road map for our product
 
+When you are doing sales work possible customer are interested our product vision
 
-## Scalability >10 000 simultaneous users
+## Scalability 
 
  - As a product owner I wish to have the capacity for 10 000 simultaneous users, because the possible sharks are only interested in user bases this large.
 
