@@ -12,8 +12,6 @@ Tasks:
 * Design outlook for User Voice integration
 * Desing teamboard marketing pages
 
-[Tasks under work](#22)  
-
 Done Tasks:
 
 
