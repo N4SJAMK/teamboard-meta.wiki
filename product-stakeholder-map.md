@@ -29,13 +29,16 @@ This is a collection of several stakeholder which are connected to our product
 
 ### Common User
 
-* [User of competitor product]
+* [User of competitor product](concept-competitors-product-user)
 * [User who is working in the team]
 * [Individual User]
 * [Old User]
+* [Young User]
 * [Advanced User]
 * [Developer User]
-* [Bad Behaving User]
+* [Bad Behaving Person]
+* [Hacker User]
+* [Cracker User]
 
 ### User with disability
 
@@ -52,7 +55,7 @@ This is a collection of several stakeholder which are connected to our product
 * [Bug Reporter](concept-bug-reporter)
 * [Feedback Provider](concept-feedback-provider)
 
-
-
-
 # Stakeholder map
+
+
+
