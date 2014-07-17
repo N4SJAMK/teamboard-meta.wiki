@@ -12,7 +12,7 @@ Welcome to the meta wiki!
 
 ## Features
 
-(product-features)
+[Product Features](product-features)
 
 ## User Storys / Epic Drafts Backlog
 
