@@ -1,7 +1,5 @@
 # Product Management
 
-[asd](/tanelih/phonegap-bluetooth-plugin/issues/5)
-
 ## Product Use Cases & Concepts 
 
  * [Product concepts as a one list](product-concepts)
