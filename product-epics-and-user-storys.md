@@ -35,7 +35,6 @@
 
 In Progress:
 
-* Development roadmap
 * Production environment setup
 * Research about edit-views.
 * As Teamboard user I would like to have edit mode, because it makes work flow more simple
