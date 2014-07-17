@@ -53,13 +53,7 @@ Examples of feature specific pages
 This is the feature list of the current features.
 
 
-### User account
 
-- Create account
-   - Password mailing
-   - confirmation process
-- Password change
-   - Confirmation 
    
 - Sign in
 - Log out
