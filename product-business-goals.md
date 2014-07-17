@@ -5,16 +5,17 @@
 - [Have an effective support process](#have-an-effective-support-process)
 - [Support marketing via multiple channels](#support-marketing-via-multiple-channels)
 
-## KoiraBusinessGoal
+## Support marketing via multiple channels
 
-This is impotant because.
+As a marketing director I wish to handle all marketing actions via the same service, because we need multichannel marketing to help us reach the user base goal.
 
-- [EPIC: Asd](http://google.com)
-- [asd](...)
+## Support marketing via multiple channels
+
+As a marketing director I wish to handle all marketing actions via the same service, because we need multichannel marketing to help us reach the user base goal.
+
+
 
 # Goals under focus
-
-https://github.com/N4SJAMK/teamboard-meta/wiki/product-business-goals#as-a-business-owner-i-would-like-to-reduce-support-cost-by-having-effective-support-process
 
  * New user interface flow for working on selected board
  * Feedback system
