@@ -29,26 +29,30 @@ This is a collection of several stakeholder which are connected to our product
 
 ### Common User
 
-* User of competitor product
-* User in the team
-* Individual User
-* Old User
-* Advanced User
-* Developer User
-* Bad Behaving User
+* [User of competitor product]
+* [User who is working in the team]
+* [Individual User]
+* [Old User]
+* [Advanced User]
+* [Developer User]
+* [Bad Behaving User]
 
-## Crowd Source
+### User with disability
 
-* [Developer]
-* [Bug reporter]
-* [Feedback provider]
+* User with color blindness
+* User who cannot read
+
 
 
 ## Community user
 
-[Advanced User](concept-advance-user)
-[Common User](concept-common-user) 
-[Community-Developer-User](concept-community-developer-user)
+* [Advanced User](concept-advance-user)
+* [Common User](concept-common-user) 
+* [Community-Developer-User](concept-community-developer-user)
+* [Bug Reporter](concept-bug-reporter)
+* [Feedback Provider](concept-feedback-provider)
+
+
 
 
 # Stakeholder map
