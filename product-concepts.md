@@ -2,7 +2,7 @@
 
 
 * [Artefact](concept-artefact)
-* Workspace
+* [Workspace](concept-workspace)
 * User
 * Common User
 * Advanced User
