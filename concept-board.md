@@ -1,0 +1,1 @@
+Board is the context which is used as container for selected [artefact](concept-artefact)'s
