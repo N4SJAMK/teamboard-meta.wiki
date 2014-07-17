@@ -1,6 +1,6 @@
 # Product Management
 
-[https://waffle.io/n4sjamk/teamboard-meta](https://waffle.io/n4sjamk/teamboard-meta)
+Kanban table at: [https://waffle.io/n4sjamk/teamboard-meta](https://waffle.io/n4sjamk/teamboard-meta)
 
 ## Product Use Cases & Concepts 
 
