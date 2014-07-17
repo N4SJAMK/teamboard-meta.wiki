@@ -1,6 +1,6 @@
 # Business Goals under focus
  
- * [Crete product road map](#as-a-market-person-i-would-like-to-have-clear-road-map-for-our-product) : [Epic 34](../issues/34)
+ * [Define product road map](#as-a-market-person-i-would-like-to-have-clear-road-map-for-our-product) : [Epic 34](../issues/34)
  * [New user interface flow for working on selected board](#increase-ease-of-use-to-increase-customer-base) : [Epic 31](../issues/31)
  * [Feedback system](#easy-feedback-system) : [Epic 28](../issues/28)
  * [Fast user invitation process](#easy-user-invitation) : [Epic 30](../issues/30)
