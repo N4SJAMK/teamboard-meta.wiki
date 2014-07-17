@@ -1,18 +1,15 @@
 # Feature Domains
 
-
+This is a collection of all domains and domain specific features
 
 ## Domain - Administration
 
 * [Administration](feature-administration)
 * [User Role & Group Management](feature-role-manager)
 
-
 ## Domain - User Management
 
 * [User account manager](feature-user-account-manager)
-
-
 
 ## Domain - Workspace Management 
 
@@ -36,18 +33,3 @@
 ## Domain - Data Export & Import 
 
 * [Data Export & Import](feature-board-data-export-and-import)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
