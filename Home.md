@@ -1,29 +1,20 @@
 # Teamboard
 
-- [About the product](about/product)
-- [About the technologies used](about/technologies)
+- [About the product](about-product)
+- [About the technologies used](about-technologies)
 
+## General concepts
 
- * [About Product](about/product)
- * [Product Current State](product-current-progress)
- * [demo - soon]
+- [User](concept-user)
+- [Guest](concept-guest)
+- [Board](concept-board)
+- [Workspace](concept-workspace)
 
+## Features
 
-## Product Management
-
-Kanban table at: [https://waffle.io/n4sjamk/teamboard-meta](https://waffle.io/n4sjamk/teamboard-meta)
-
- * [Generic customer journey map](generic-customer-journey-map)
- * [Main Use Cases](product-use-case-scenarios)
- * [Product Business Goals](product-business-goals)
- * [Product Stakeholder Map](product-stakeholder-map)
- * [Product features](product-features)
- * [Product Roadmap](product-roadmap)
- * [Product Epic/User Story drafting](product-epics-and-user-storys)
- * [Product concepts as a one list](product-concepts)
-
-## Product Design Documentation
-
- * About [Technology Stack](about-technology-stack)
- * [Product API](api-specification-example)
- * [User Interface Design](user-interface-design)
+- [Board](feature-board)
+- [Feedback](feature-feedback)
+- [Workspace](feature-workspace)
+- [Authentication](feature-authentication)
+- [Administration](feature-administration)
+- [Export & Import](feature-export-import)
