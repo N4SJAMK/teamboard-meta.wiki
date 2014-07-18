@@ -5,12 +5,8 @@ Kanban table at: [https://waffle.io/n4sjamk/teamboard-meta](https://waffle.io/n4
 # About
 
  * [About Product](product-history-and-vision)
-
-# Latest status
-
  * [Product Current State](product-current-progress)
-
-
+ * [demo - soon]
 
 ## Product Use Cases & Concepts 
 
