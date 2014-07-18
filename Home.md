@@ -8,6 +8,8 @@ Kanban table at: [https://waffle.io/n4sjamk/teamboard-meta](https://waffle.io/n4
  * [Product Current State](product-current-progress)
  * [demo - soon]
 
+
+
 ## Product Use Cases & Concepts 
 
  * [Product concepts as a one list](product-concepts)
@@ -19,10 +21,7 @@ Kanban table at: [https://waffle.io/n4sjamk/teamboard-meta](https://waffle.io/n4
 
  * [Product features](product-features)
  * [Product Roadmap](product-roadmap)
-
-## User Storys / Epic Drafts Backlog
-
- * [Product Epics & User Storys](product-epics-and-user-storys)
+ * [Product Epic/User Story drafting](product-epics-and-user-storys)
 
 ## Product Desing Documentation
 
