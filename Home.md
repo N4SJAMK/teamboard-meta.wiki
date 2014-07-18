@@ -4,7 +4,7 @@
 - [About the technologies used](about/technologies)
 
 
- * [About Product](product-history-and-vision)
+ * [About Product](about/product)
  * [Product Current State](product-current-progress)
  * [demo - soon]
 
