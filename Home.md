@@ -2,6 +2,9 @@
 
 Kanban table at: [https://waffle.io/n4sjamk/teamboard-meta](https://waffle.io/n4sjamk/teamboard-meta)
 
+# About
+
+ * [About Product](product-history-and-vision)
 
 # Latest status
 
