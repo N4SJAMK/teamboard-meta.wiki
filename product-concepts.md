@@ -1,9 +1,9 @@
 # Concepts in misc order (Later in alphabetical order)
 
 
-* [Artifact](concept-artefact)
+* [Artifact](concept-artifact)
 * [Workspace](concept-workspace)
-* User
+* [User](User)
 * Common User
 * Advanced User
 * Ticket
