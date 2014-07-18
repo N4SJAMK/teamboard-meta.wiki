@@ -6,4 +6,4 @@ This document is about the reference product that is developed through our refer
 
 Teamboard is a component of the FreeNest Product Platform 1.4 developed during CSW program 2011-2013. It was built on the need to have a ticket board, which could perform in different environments such as kanban and service design. Teamboard allowed users to freely move around their tickets and other elements, it made (supposedly) infinite scrolling and zooming possible. It did however lack any proper structure which would allow tickets to have proper state stored in them. It also featured a war-room mode to view the changes made in real time.
 
-![](https://www.dropbox.com/s/f04dax5b8q63858/TeamBoard1dot0.png)
+![](https://www.dropbox.com/s/f04dax5b8q63858/TeamBoard1dot0.png?dl=1)
