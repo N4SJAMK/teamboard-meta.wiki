@@ -1,8 +1,8 @@
-# Product Management
+## Product Management
 
 Kanban table at: [https://waffle.io/n4sjamk/teamboard-meta](https://waffle.io/n4sjamk/teamboard-meta)
 
-# About
+## About
 
  * [About Product](product-history-and-vision)
  * [Product Current State](product-current-progress)
