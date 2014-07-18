@@ -11,4 +11,4 @@
 * Select multiple artifacts
 * Move multiple artifacts
 
-What means [artifact](artifact) ?
+What means [artifact](concept-artifact) ?
