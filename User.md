@@ -1,0 +1,1 @@
+User = a person who has registered in service 
