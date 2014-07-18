@@ -1,1 +1,0 @@
-User = a person who has registered in service  (using community/commercial service)

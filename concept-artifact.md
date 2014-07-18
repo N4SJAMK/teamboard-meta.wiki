@@ -1,1 +1,0 @@
-Artifact = ticket, element, component which is possible to create/modify/delete on the board

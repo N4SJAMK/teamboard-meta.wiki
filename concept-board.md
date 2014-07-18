@@ -1,1 +1,4 @@
-Board is the context which is used as container for selected [artefact](concept-artefact)'s
+# Concept: Board
+
+Board is the context for tickets and other various artefacts. Board is always
+owned by a registered user, and can have guests and members.

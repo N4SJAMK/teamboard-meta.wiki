@@ -1,1 +1,0 @@
-We had first workshop day to start to build common vision around "Teamboar" as a product
