@@ -4,7 +4,7 @@
  * [Product Current State](product-current-progress)
  * [demo - soon]
 
- * [Customer Journey Map](generic-customer-journey-map)
+ * [Generic customer journey map](generic-customer-journey-map)
 
 ## Product Management
 
