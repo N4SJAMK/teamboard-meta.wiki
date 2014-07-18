@@ -1,6 +1,8 @@
 ##About
 
-This document is about the reference product that is developed through our reference environment in order to evaluate our workflow and tool choices. The product in question is based on the original Teamboard from FreeNest Product Platform 1.4 developed during CSW program 2011-2013. This document touches briefly on the history of this product and the need for an updated version: Teamboard 2. 
+This document is about the reference product that is developed through our reference environment in order to evaluate our workflow and tool choices. The product in question is based on the original Teamboard from FreeNest Product Platform 1.4 developed during CSW program 2011-2013. This document touches briefly on the history of this product and the need for an updated version: "Teamboar".
+
+Read about [FreeNest](http://freenest.org) 
 
 ##History
 
