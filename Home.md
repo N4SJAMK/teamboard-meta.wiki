@@ -4,6 +4,8 @@
  * [Product Current State](product-current-progress)
  * [demo - soon]
 
+ * [Customer Journey Map](generic-customer-journey-map)
+
 ## Product Management
 
 Kanban table at: [https://waffle.io/n4sjamk/teamboard-meta](https://waffle.io/n4sjamk/teamboard-meta)
