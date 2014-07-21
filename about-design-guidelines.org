@@ -5,12 +5,17 @@ Design guidelines for Teamboard.
 ** Login/ Register/ Welcome-page
 
 ** Workspace
+View opens after registering or signing in.
+[[www.dropbox.com/s/no883tim5qe4qo0/boards_view_21072014.png]]
+*** Adding a board
+
 
 ** Board
 
-*** Tickets
-Creating a ticket:
-Moving ticket:
-Editing ticket:
+*** Creating a ticket
+
+*** Moving ticket
+
+*** Editing ticket
 
 
