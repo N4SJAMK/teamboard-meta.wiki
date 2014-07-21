@@ -23,7 +23,7 @@ font Lato (regular),
 font-color #ffffff,
 icon: font-awesome, fa-plus
 
-hover: background #5c98b4
+hover: background #5c98b4,
 active: background #4f819a
 
 ** Board
