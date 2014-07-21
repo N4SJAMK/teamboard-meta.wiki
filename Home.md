@@ -2,6 +2,7 @@
 
 - [About the product](about-product)
 - [About the technologies used](about-technologies)
+- [About the UI-designs](about-designs)
 
 ## General concepts
 
