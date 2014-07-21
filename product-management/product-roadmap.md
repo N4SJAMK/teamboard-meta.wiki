@@ -21,8 +21,6 @@ Version 0.3 (name ?)
 * Workspace delete: (feature-workspace-manager)
 * Background selector: [Board Background](feature-board-background)
 
-Mitä vittua nämä on
-
 Version 0.4 (for Q3)
 
 * New interface solutions for selecting, moving and deleting tickets
