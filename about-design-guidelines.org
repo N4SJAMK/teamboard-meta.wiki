@@ -4,8 +4,21 @@ Design guidelines for Teamboard.
 
 ** Login/ Register/ Welcome-page
 
+**Icons
+[[http://fortawesome.github.io/Font-Awesome/icons/][Font Awesome]]
+
+** Sidebar
+Includes Teamboard logo, the navigation on boards and log out-button.
+
+background #221A26
+
+Buttons: font and icon color #ffffff,font Lato (regular), background #72bdbb,
+
+off #ei taustaa/sama väri kuin sidebar tausta
+
 ** Workspace
 View opens after registering or signing in.
+
 [[https://www.dropbox.com/s/no883tim5qe4qo0/boards_view_21072014.png]]
 
 *** Adding a board
@@ -21,7 +34,7 @@ background #72bdbb,
 
 font Lato (regular),
 font-color #ffffff,
-icon: font-awesome, fa-plus
+icon: fa-plus
 
 hover: background #5c98b4,
 active: background #4f819a
