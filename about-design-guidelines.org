@@ -9,7 +9,8 @@ View opens after registering or signing in.
 [[https://www.dropbox.com/s/no883tim5qe4qo0/boards_view_21072014.png]]
 
 *** Adding a board
-Add board-button:
+By pushing "Add board"-button.
+**** Add board-button
 border color #5c98b4,
 border-bottom 2px,
 border-top 0px,
@@ -19,7 +20,8 @@ border-radius 5px,
 background #72bdbb,
 
 font Lato (regular),
-font-color #ffffff
+font-color #ffffff,
+icon: font-awesome, fa-plus
 
 hover: background #5c98b4
 active: background #4f819a
