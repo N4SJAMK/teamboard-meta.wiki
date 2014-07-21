@@ -4,7 +4,7 @@ Design guidelines for Teamboard.
 
 ** Login/ Register/ Welcome-page
 
-**Icons
+** Icons
 [[http://fortawesome.github.io/Font-Awesome/icons/][Font Awesome]]
 
 ** Sidebar
