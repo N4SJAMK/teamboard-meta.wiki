@@ -12,9 +12,14 @@ Includes Teamboard logo, the navigation on boards and log out-button.
 
 background #221A26
 
-Buttons: font and icon color #ffffff,font Lato (regular), background #72bdbb,
+buttons: font and icon color #ffffff,font Lato (regular), background when hover and pushed #72bdbb, Log out icon fa-sign-out, font can be almost same height as the icon beside it.
 
-off #ei taustaa/sama väri kuin sidebar tausta
+** Toolbar (on top)
+Includes workspace/board name where the user is, "Add board"/"Add ticket"-button, possibly other tools which comes visible when making selection.
+
+background #EDEDED
+line/border #B2B2B2
+
 
 ** Workspace
 View opens after registering or signing in.
