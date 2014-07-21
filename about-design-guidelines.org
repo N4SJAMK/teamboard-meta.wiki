@@ -9,5 +9,8 @@ Design guidelines for Teamboard.
 ** Board
 
 *** Tickets
+Creating a ticket:
+Moving ticket:
+Editing ticket:
 
 
