@@ -24,7 +24,7 @@ Version 0.3 (name ?)
 Version 0.4 (for Q3)
 
 * New interface solutions for selecting, moving and deleting tickets
-* Feedback integration
+* [Feedback integration](feature-feedback)
 * Fast invitation process
 * Background image selector and example image
 * Scalability for more than 10,000 users
