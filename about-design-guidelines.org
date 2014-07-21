@@ -7,6 +7,7 @@ Design guidelines for Teamboard.
 ** Workspace
 View opens after registering or signing in.
 [[https://www.dropbox.com/s/no883tim5qe4qo0/boards_view_21072014.png]]
+
 *** Adding a board
 
 
