@@ -1,0 +1,13 @@
+* About the design guidelines
+
+Design guidelines for Teamboard.
+
+** Login/ Register/ Welcome-page
+
+** Workspace
+
+** Board
+
+*** Tickets
+
+
