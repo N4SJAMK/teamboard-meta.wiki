@@ -9,6 +9,8 @@ This document is about the feedback system and what it does.
 - When enough feedback is given on a certain issue, it should be posted to
   an issue tracker where the development team can interface with it
 
-[Feedback process](feedback-process) as it is now.
+## Current feedback solution
 
-![](https://docs.google.com/drawings/d/1hEtgYKqaTL65qe92xEswypDDJXRkjqx61qM9A9he4E0/pub?w=803&h=877)
+Currently we are using UserVoice as our feedback service. We can create "widgets" in the teamboard which are small forms to give us a feedback or create a bug report. UserVoice is integrated with our Github repository, see the [feedback process as it is now.](feedback-process)
+
+
