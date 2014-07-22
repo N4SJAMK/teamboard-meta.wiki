@@ -13,8 +13,6 @@
 
 ## Features
 
-[Domain list](product-domains)
-
 - [Board](feature-board)
 - [Feedback](feature-feedback)
 - [Workspace](feature-workspace)
