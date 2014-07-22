@@ -51,7 +51,7 @@ active: background #4f819a
 
 [[https://www.dropbox.com/s/kvt2puas480kzzf/testboard_view_empty_2072014.png]]
 
-** Ticket
+*** Ticket
 
 **** Creating a ticket
 
