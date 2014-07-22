@@ -1,47 +1,43 @@
-# Features
+# Domains
 
-## To be implemented
-
-### Administration
+## Administration
 
 * [Administration](feature-administration)
 * [User Role & Group Management](feature-role-manager)
 
-### User Management
+## User Management
 
 * [User account manager](feature-user-account-manager)
 
-### Workspace Management 
+## Workspace Management 
 
 * [Workspace Manager](feature-workspace-manager)
 
-### Service integration
+## Service integration
 
 * [Generic Service Integration](feature-generic-service-integration)
 
-### Board Edit
+## Board Edit
 
 * Board Editor
 * Board Zoom
 * Board Background
 
-### Feedback gathering and analyze
+## Feedback gathering and analyze
 
 * Feedback system
 * Login Service
 
-### Localization support
+## Localization support
 
 * Language selector
 * Country selector
 
-### Data Export & Import 
+## Data Export & Import 
 
 * Data Export & Import
 
-### Data encryption
-
-## Excisting features
+## Data encryption
 
 
 
