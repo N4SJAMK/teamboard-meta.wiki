@@ -14,6 +14,8 @@ background #221A26
 
 buttons: font and icon color #ffffff,font Lato (regular), background when hover and pushed #72bdbb, Log out icon fa-sign-out, font can be almost same height as the icon beside it.
 
+/There could be navigation between boards on the left (raw design shown under header "Board"). Still need to figure out how to design the navigation./
+
 ** Toolbar (on top)
 Includes workspace/board name where the user is, "Add board"/"Add ticket"-button, possibly other tools which comes visible when making selection.
 
