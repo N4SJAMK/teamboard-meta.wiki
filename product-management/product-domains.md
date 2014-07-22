@@ -1,5 +1,7 @@
 # Domains
 
+Is there any need for this page? We have the domains listed in the 'home' already.
+
 ## Administration
 
 * [Administration](feature-administration)
