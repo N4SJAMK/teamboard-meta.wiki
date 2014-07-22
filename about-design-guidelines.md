@@ -9,7 +9,7 @@ Design guidelines for Teamboard.
 
 
 ## Fonts
-Lato ("Summer" in Polish) is a sanserif typeface family. It is used everywhere in the Teamboard because we love Poland and we love summer! It also is easy-to-read font, serious with a hint of funny roundness.
+Lato ("Summer" in Polish) is a sanserif typeface family. It is used everywhere in the Teamboard because we love Poland and we love summer! It is also easy-to-read font, serious with a hint of funny roundness.
 
 [Fontsquirrel: Lato](http://www.fontsquirrel.com/fonts/lato)
 
