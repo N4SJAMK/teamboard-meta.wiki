@@ -2,6 +2,10 @@
 
 This document is about the workflows in Teamboard.
 
+## Temporary solution
+
+We're going to use background images as our temporary solution to represent the workflow features we're going to implement later.
+
 ## Workflows
 
 - User should be able to create a new workflow
