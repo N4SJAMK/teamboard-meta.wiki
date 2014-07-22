@@ -21,4 +21,4 @@
 - [Administration](feature-administration)
 - [Export & Import](feature-export-import)
 - [Localization](feature-localization)
-- Creating workflows (TBD)
+- Workflows (TBD)
