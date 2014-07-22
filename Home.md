@@ -10,7 +10,7 @@
 - [Guest](concept-guest)
 - [Board](concept-board)
 - [Workspace](concept-workspace)
-- Workflow (TBD)
+- [Workflow](concept-workflow)
 
 ## Features
 
@@ -21,4 +21,4 @@
 - [Administration](feature-administration)
 - [Export & Import](feature-export-import)
 - [Localization](feature-localization)
-- Workflows (TBD)
+- [Workflows](feature-workflow)
