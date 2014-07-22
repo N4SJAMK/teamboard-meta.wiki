@@ -46,11 +46,16 @@ hover: background #5c98b4,
 active: background #4f819a
 
 ** Board
+
 /Picture of an empty board called Testboard./
 
 [[https://www.dropbox.com/s/kvt2puas480kzzf/testboard_view_empty_2072014.png]]
 
 *** Creating a ticket
+
+/Picture of a Testboard after creating a first ticket. Ticket is selected./
+
+[[https://www.dropbox.com/s/d1zc4rciz4t20d1/testboard_ticket_added_22072014.png]]
 
 *** Moving ticket
 
