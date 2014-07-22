@@ -19,3 +19,4 @@ Obviously owners can also perform these actions!
 - User can remove tickets
 - User should be able to remove multiple tickets at the same time
 - User should be able to move multiple tickets as a group
+- User should be able to use different backgrounds in my board
