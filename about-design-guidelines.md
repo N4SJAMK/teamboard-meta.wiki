@@ -10,7 +10,7 @@ Design guidelines for Teamboard.
 ## Fonts
 
 ## Icons
-[[http://fortawesome.github.io/Font-Awesome/icons/][Font Awesome]]
+[Font Awesome](http://fortawesome.github.io/Font-Awesome/icons/)
 
 ## Login/ Register/ Welcome-page
 There could be something more than just a registration.
@@ -30,7 +30,7 @@ Includes workspace/board name where the user is, "Add board"/"Add ticket"-button
 background #EDEDED
 line/border #B2B2B2
 
-
+![Jotain](https://www.dropbox.com/s/no883tim5qe4qo0/boards_view_21072014.png?dl=1)
 ## Workspace
 
 /Picture of a view that opens after registering or signing in./
