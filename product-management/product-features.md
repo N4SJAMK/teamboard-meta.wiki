@@ -1,44 +1,47 @@
-# Feature Domains
+# Features
 
-This is a collection of all domains and domain specific features
+## To be implemented
 
-## Administration
+### Administration
 
 * [Administration](feature-administration)
 * [User Role & Group Management](feature-role-manager)
 
-## User Management
+### User Management
 
 * [User account manager](feature-user-account-manager)
 
-## Workspace Management 
+### Workspace Management 
 
 * [Workspace Manager](feature-workspace-manager)
 
-## Service integration
+### Service integration
 
 * [Generic Service Integration](feature-generic-service-integration)
 
-## Board Edit
+### Board Edit
 
-* [Board Editor](feature-board-editor)
-* [Board Zoom](feature-board-zoom)
-* [Board Background](feature-board-background)
+* Board Editor
+* Board Zoom
+* Board Background
 
-## Feedback gathering and analyze
+### Feedback gathering and analyze
 
-* [Feedback system](feature-feedback-system)
-* [Login Service](feature-login-service)
+* Feedback system
+* Login Service
 
-## Localization support
+### Localization support
 
-* [Language selector](feature-language-selector)
-* [Country selector](feature-country-selector)
+* Language selector
+* Country selector
 
-## Data Export & Import 
+### Data Export & Import 
 
-* [Data Export & Import](feature-board-data-export-and-import)
+* Data Export & Import
 
-## Data encryption
+### Data encryption
+
+## Excisting features
+
 
 
