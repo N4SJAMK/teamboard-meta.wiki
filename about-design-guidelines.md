@@ -9,6 +9,11 @@ Design guidelines for Teamboard.
 
 
 ## Fonts
+Lato ("Summer" in Polish) is a sanserif typeface family. It is used everywhere in the Teamboard because we love Poland and we love summer! It also is easy-to-read font, serious with a hint of funny roundness.
+
+[Fontsquirrel: Lato](http://www.fontsquirrel.com/fonts/lato)
+
+Lato regular, dark texts #221a26, light texts #ffffff
 
 ## Icons
 [Font Awesome](http://fortawesome.github.io/Font-Awesome/icons/)
@@ -23,7 +28,16 @@ background #221A26
 
 buttons: font and icon color #ffffff,font Lato (regular), background when hover and pushed #72bdbb, Log out icon fa-sign-out, font can be almost same height as the icon beside it.
 
-_There could be navigation between boards on the left (raw design shown under header "Board"). Still need to figure out how to design the navigation._
+### Future design and development
+
+#### Collapsing sidebar
+Button to hide the sidebar when user needs more space with the tickets on the board.
+
+#### Profile picture/ avatar
+Users picture to sidebar.
+
+#### Navigation between boards
+There could be navigation between boards (raw design shown under header "Board").
 
 ## Toolbar (on top)
 
