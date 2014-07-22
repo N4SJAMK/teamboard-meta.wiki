@@ -2,11 +2,18 @@
 
 Design guidelines for Teamboard.
 
-** Login/ Register/ Welcome-page
-There could be something more than just a registration.
+** Logo
+
+
+** Main colors
+
+** Fonts
 
 ** Icons
 [[http://fortawesome.github.io/Font-Awesome/icons/][Font Awesome]]
+
+** Login/ Register/ Welcome-page
+There could be something more than just a registration.
 
 ** Sidebar
 Includes Teamboard logo, the navigation on boards and log out-button.
@@ -64,7 +71,7 @@ active: background #4f819a
 
 /Picture of a Testboard after creating a first ticket. Ticket is selected./
 
-[[https://www.dropbox.com/s/d1zc4rciz4t20d1/testboard_ticket_added_22072014.png]]
+![](https://www.dropbox.com/s/d1zc4rciz4t20d1/testboard_ticket_added_22072014.png)
 
 Snap to grid is on in the picture. Grey areas next to new added ticket are just there to show how close the tickets should be to each other. There should be a small space between the tickets.
 
