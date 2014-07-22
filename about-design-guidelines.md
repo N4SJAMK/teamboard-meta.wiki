@@ -1,21 +1,21 @@
-* About the design guidelines
+# About the design guidelines
 
 Design guidelines for Teamboard.
 
-** Logo
+## Logo
 
 
-** Main colors
+## Main colors
 
-** Fonts
+## Fonts
 
-** Icons
+## Icons
 [[http://fortawesome.github.io/Font-Awesome/icons/][Font Awesome]]
 
-** Login/ Register/ Welcome-page
+## Login/ Register/ Welcome-page
 There could be something more than just a registration.
 
-** Sidebar
+## Sidebar
 Includes Teamboard logo, the navigation on boards and log out-button.
 
 background #221A26
@@ -24,26 +24,26 @@ buttons: font and icon color #ffffff,font Lato (regular), background when hover 
 
 /There could be navigation between boards on the left (raw design shown under header "Board"). Still need to figure out how to design the navigation./
 
-** Toolbar (on top)
+# Toolbar (on top)
 Includes workspace/board name where the user is, "Add board"/"Add ticket"-button, possibly other tools which comes visible when making selection.
 
 background #EDEDED
 line/border #B2B2B2
 
 
-** Workspace
+## Workspace
 
 /Picture of a view that opens after registering or signing in./
 
-[[https://www.dropbox.com/s/no883tim5qe4qo0/boards_view_21072014.png]]
+![](https://www.dropbox.com/s/no883tim5qe4qo0/boards_view_21072014.png?dl=1)
 
-*** Get started -introduction
+### Get started -introduction
 
 After registration user could need guidance how Teamboard works.
 
-*** Adding a board
+### Adding a board
 By pushing "Add board"-button.
-**** Add board-button
+#### Add board-button
 border color #5c98b4,
 border-bottom 2px,
 border-top 0px,
@@ -59,15 +59,15 @@ icon: fa-plus
 hover: background #5c98b4,
 active: background #4f819a
 
-** Board
+## Board
 
 /Picture of an empty board called Testboard./
 
-[[https://www.dropbox.com/s/kvt2puas480kzzf/testboard_view_empty_2072014.png]]
+![](https://www.dropbox.com/s/kvt2puas480kzzf/testboard_view_empty_2072014.png)
 
-*** Ticket
+### Ticket
 
-**** Creating a ticket
+#### Creating a ticket
 
 /Picture of a Testboard after creating a first ticket. Ticket is selected./
 
