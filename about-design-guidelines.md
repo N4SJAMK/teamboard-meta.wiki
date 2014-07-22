@@ -41,13 +41,13 @@ _Picture of a boards toolbar. Board is called Testboard and it is private (only 
 
 ![Workspace](https://www.dropbox.com/s/no883tim5qe4qo0/boards_view_21072014.png?dl=1)
 
-_Picture of a view that opens after registering or signing in._
+_Picture of a view that opens after registering or signing in. Workspace is empty._
 
 ### Get started -introduction
 
 After registration user could need guidance how Teamboard works.
 
-### Adding a board
+### Add board
 By pushing "Add board"-button.
 
 #### Add board-button
@@ -66,6 +66,30 @@ icon: fa-plus
 hover: background #5c98b4,
 active: background #4f819a
 
+### Board added
+
+background #EDEDED, box #FFFFFF,box border: #B2B2B2, drop shadow Y offset 1px, X offset 1px, blur 1px black 20%,
+ 
+Private-background #656565,
+Public-background #221A26
+
+fonts Lato, dark texts #221A26, light texts #FFFFFF
+
+### Selecting board
+
+![Multiple boards](https://www.dropbox.com/s/9ly6gmwsuj5mymy/board_selected_22072014.png?dl=1)
+
+_Workspace including multiple boards, board called "Things to remember" is selected._
+
+Select -buttons colors ![select-button colors](https://www.dropbox.com/s/yju7243w37c8ujn/select.png?dl=1)
+
+icon: fa-check-circle #ffffff,
+background #b2b2b2,
+hover: background #656565,
+active: background #72bdbb
+
+### Delete board
+
 ## Board
 
 ![Testboard](https://www.dropbox.com/s/kvt2puas480kzzf/testboard_view_empty_2072014.png?dl=1)
@@ -74,7 +98,7 @@ _Picture of an empty board called Testboard._
 
 ### Ticket
 
-#### Creating a ticket
+#### Adding ticket
 
 ![Ticket added](https://www.dropbox.com/s/d1zc4rciz4t20d1/testboard_ticket_added_22072014.png?dl=1)
 
