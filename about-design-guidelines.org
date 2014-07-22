@@ -3,6 +3,7 @@
 Design guidelines for Teamboard.
 
 ** Login/ Register/ Welcome-page
+There could be something more than just a registration.
 
 ** Icons
 [[http://fortawesome.github.io/Font-Awesome/icons/][Font Awesome]]
@@ -28,6 +29,10 @@ line/border #B2B2B2
 /Picture of a view that opens after registering or signing in./
 
 [[https://www.dropbox.com/s/no883tim5qe4qo0/boards_view_21072014.png]]
+
+*** Get started -introduction
+
+After registration user could need guidance how Teamboard works.
 
 *** Adding a board
 By pushing "Add board"-button.
