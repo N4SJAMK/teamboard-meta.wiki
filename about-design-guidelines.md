@@ -5,7 +5,8 @@ Design guidelines for Teamboard.
 ## Logo
 
 
-## Main colors
+## All colors
+
 
 ## Fonts
 
@@ -26,8 +27,8 @@ _There could be navigation between boards on the left (raw design shown under he
 
 ## Toolbar (on top)
 
-background #EDEDED
-line/border #B2B2B2
+background #ededed
+line/border #b2b2b2
 
 Workspace view: Includes workspace name where the user is _(it could include a number of boards there is as well)_, "Add board"-button and hidden tools (edit board, delete board) which come visible when making selection.
 
@@ -51,35 +52,39 @@ After registration user could need guidance how Teamboard works.
 By pushing "Add board"-button.
 
 #### Add board-button
-border color #5c98b4,
+![button example](https://www.dropbox.com/s/ax1in2vsxpg42sv/add_board_btn_example.png?dl=1)
+_Example button_
+
+border color #619b98,
 border-bottom 2px,
 border-top 0px,
 border-left 0px,
 border-right 2px,
 border-radius 5px,
 background #72bdbb,
+hover: background #619b98
 
 font Lato (regular),
 font-color #ffffff,
 icon: fa-plus
 
-hover: background #5c98b4,
-active: background #4f819a
 
 ### Board added
 
-background #EDEDED, box #FFFFFF,box border: #B2B2B2, drop shadow Y offset 1px, X offset 1px, blur 1px black 20%,
+background #ededed (changes when selected #72bdbb), box #ffffff,box border: #b2b2b2, drop shadow Y offset 1px, X offset 1px, blur 1px black 20%,
  
 Private-background #656565,
-Public-background #221A26
+Public-background #221a26
 
-fonts Lato, dark texts #221A26, light texts #FFFFFF
+fonts Lato, dark texts #221a26, light texts #ffffff
 
 ### Selecting board
 
 ![Multiple boards](https://www.dropbox.com/s/9ly6gmwsuj5mymy/board_selected_22072014.png?dl=1)
 
 _Workspace including multiple boards, board called "Things to remember" is selected._
+
+Selected board has turquoise color background #72bdbb.
 
 Select -buttons colors ![select-button colors](https://www.dropbox.com/s/yju7243w37c8ujn/select.png?dl=1)
 
