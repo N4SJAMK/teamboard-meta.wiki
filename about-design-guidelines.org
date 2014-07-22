@@ -24,7 +24,7 @@ line/border #B2B2B2
 ** Workspace
 View opens after registering or signing in.
 
-![](https://www.dropbox.com/s/no883tim5qe4qo0/boards_view_21072014.png?dl=1)
+![](https://dl-web.dropbox.com/get/n4s_root_folder/TeamBoard2dot0/boards_view_21072014.png?_subject_uid=82691028&w=AAAfs1Fx5DWvUZQLc8fXYpz46d-2nDBHCQ4xurzs0yiHhg)
 
 *** Adding a board
 By pushing "Add board"-button.
