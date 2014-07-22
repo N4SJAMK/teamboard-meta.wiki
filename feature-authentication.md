@@ -11,6 +11,7 @@ This document is about authentication in Teamboard.
 - User can edit his or her account information
 - User can change his or her password
 - User can logout when signed in
+- User should be able to delete/unactivate his or her account
 
 ## Guest access
 
