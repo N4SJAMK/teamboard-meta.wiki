@@ -86,14 +86,22 @@ _Workspace including multiple boards, board called "Things to remember" is selec
 
 Selected board has turquoise color background #72bdbb.
 
-Select -buttons colors ![select-button colors](https://www.dropbox.com/s/yju7243w37c8ujn/select.png?dl=1)
-
+#### Select -button
 icon: fa-check-circle #ffffff,
 background #b2b2b2,
-hover: background #656565,
-active: background #72bdbb
+hover: background #72bdbb
 
-### Delete board
+### Edit or Delete board
+Delete board by selecting board and pushing edit- of trash-icon (see picture under header "Selecting board").
+
+#### Icons
+
+background #b2b2b2,
+hover: background #72bdbb
+
+Delete icon: fa-trash-o
+
+Edit icon: fa-edit
 
 ## Board
 
