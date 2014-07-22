@@ -24,13 +24,18 @@ buttons: font and icon color #ffffff,font Lato (regular), background when hover 
 
 _There could be navigation between boards on the left (raw design shown under header "Board"). Still need to figure out how to design the navigation._
 
-# Toolbar (on top)
-Includes workspace/board name where the user is, "Add board"/"Add ticket"-button, possibly other tools which comes visible when making selection.
+## Toolbar (on top)
 
 background #EDEDED
 line/border #B2B2B2
 
-![Jotain](https://www.dropbox.com/s/no883tim5qe4qo0/boards_view_21072014.png?dl=1)
+Workspace view: Includes workspace name where the user is _(it could include a number of boards there is as well)_, "Add board"-button and hidden tools (edit board, delete board) which come visible when making selection.
+
+Board view: Includes board name where the user is _(it could include info about if the board is private or public as well)_, "Add ticket"-button, "Snap to grid" -button and hidden tools (edit ticket, delete ticket) which come visible when making selection.
+
+![Testboard toolbar](https://www.dropbox.com/s/3p5xtuy68bed95j/testboard_toolbar.png?dl=1)
+
+_Picture of a boards toolbar. Board is called Testboard and it is private (only visible to user who made the board). "Snap to grid" is on. Edit and delete buttons are visible which means that there is at least one ticket selected on the board._
 
 ## Workspace
 
@@ -77,10 +82,10 @@ _Picture of a Testboard after creating a first ticket. Ticket is selected._
 
 Snap to grid is on in the picture. Grey areas next to new added ticket are just there to show how close the tickets should be to each other. There should be a small space between the tickets.
 
-**** Moving ticket
+#### Moving ticket
 
 When snap to grid is on: When the user is moving a ticket there should be a grey area (same size as the ticket) #ededed that shows where the ticket is snapping next.
 
 User can move the ticket even when the ticket is not selected.
 
-**** Editing ticket
+#### Editing ticket
