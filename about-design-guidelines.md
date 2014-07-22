@@ -35,7 +35,7 @@ line/border #B2B2B2
 
 /Picture of a view that opens after registering or signing in./
 
-![](https://www.dropbox.com/s/no883tim5qe4qo0/boards_view_21072014.png?dl=1)
+![](https://www.dropbox.com/s/no883tim5qe4qo0/boards_view_21072014.png)
 
 ### Get started -introduction
 
