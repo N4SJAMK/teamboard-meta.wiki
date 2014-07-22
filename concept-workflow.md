@@ -1,6 +1,6 @@
 # Concept: Workflow
 
-This document is about the workflow concept
+This document is about the workflow concept. See the [workflow feature](feature-workflow) also.
 
 ## Workflow
 
