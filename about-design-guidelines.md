@@ -22,7 +22,7 @@ background #221A26
 
 buttons: font and icon color #ffffff,font Lato (regular), background when hover and pushed #72bdbb, Log out icon fa-sign-out, font can be almost same height as the icon beside it.
 
-/There could be navigation between boards on the left (raw design shown under header "Board"). Still need to figure out how to design the navigation./
+_There could be navigation between boards on the left (raw design shown under header "Board"). Still need to figure out how to design the navigation._
 
 # Toolbar (on top)
 Includes workspace/board name where the user is, "Add board"/"Add ticket"-button, possibly other tools which comes visible when making selection.
@@ -31,11 +31,12 @@ background #EDEDED
 line/border #B2B2B2
 
 ![Jotain](https://www.dropbox.com/s/no883tim5qe4qo0/boards_view_21072014.png?dl=1)
+
 ## Workspace
 
-/Picture of a view that opens after registering or signing in./
-
 ![Workspace](https://www.dropbox.com/s/no883tim5qe4qo0/boards_view_21072014.png?dl=1)
+
+_Picture of a view that opens after registering or signing in._
 
 ### Get started -introduction
 
@@ -43,6 +44,7 @@ After registration user could need guidance how Teamboard works.
 
 ### Adding a board
 By pushing "Add board"-button.
+
 #### Add board-button
 border color #5c98b4,
 border-bottom 2px,
@@ -61,21 +63,17 @@ active: background #4f819a
 
 ## Board
 
-/Picture of an empty board called Testboard./
+![Testboard](https://www.dropbox.com/s/kvt2puas480kzzf/testboard_view_empty_2072014.png?dl=1)
 
-![](https://www.dropbox.com/s/kvt2puas480kzzf/testboard_view_empty_2072014.png)
+_Picture of an empty board called Testboard._
 
 ### Ticket
 
 #### Creating a ticket
 
-/Picture of a Testboard after creating a first ticket. Ticket is selected./
+![Ticket added](https://www.dropbox.com/s/d1zc4rciz4t20d1/testboard_ticket_added_22072014.png?dl=1)
 
-![](https://www.dropbox.com/s/d1zc4rciz4t20d1/testboard_ticket_added_22072014.png)
-
-[[https://www.dropbox.com/s/d1zc4rciz4t20d1/testboard_ticket_added_22072014.png]]
-
-https://www.dropbox.com/s/d1zc4rciz4t20d1/testboard_ticket_added_22072014.png
+_Picture of a Testboard after creating a first ticket. Ticket is selected._
 
 Snap to grid is on in the picture. Grey areas next to new added ticket are just there to show how close the tickets should be to each other. There should be a small space between the tickets.
 
