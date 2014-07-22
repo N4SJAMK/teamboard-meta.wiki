@@ -19,3 +19,4 @@
 - [Authentication](feature-authentication)
 - [Administration](feature-administration)
 - [Export & Import](feature-export-import)
+- [Localization](feature-localization)
