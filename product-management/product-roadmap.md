@@ -6,7 +6,7 @@ Done'd
 
 ## Version 0.2 (for Q3)
 
-* New interface solutions for selecting, moving and deleting tickets
+* [New interface solutions for selecting, moving and deleting tickets](about-design-guidelines)
 * [Feedback integration](feature-feedback)
 * Background image selector and example image
 * Scalability for more than 10,000 users
