@@ -58,7 +58,8 @@ active: background #4f819a
 /Picture of a Testboard after creating a first ticket. Ticket is selected./
 
 [[https://www.dropbox.com/s/d1zc4rciz4t20d1/testboard_ticket_added_22072014.png]]
-[[https://dl-web.dropbox.com/get/n4s_root_folder/TeamBoard2dot0/workspace_view_designs_16072014.png?_subject_uid=82691028&w=AAD0nIJcsy-yyFyarOhjLneji69UgV6eR_Ifj-4l8xueZg]]
+
+[[http://dl-web.dropbox.com/get/n4s_root_folder/TeamBoard2dot0/workspace_view_designs_16072014.png?_subject_uid=82691028&w=AAD0nIJcsy-yyFyarOhjLneji69UgV6eR_Ifj-4l8xueZg]]
 
 Snap to grid is on in the picture. Grey areas next to new added ticket are just there to show how close the tickets should be to each other. There should be a small space between the tickets.
 
