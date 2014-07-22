@@ -73,6 +73,10 @@ active: background #4f819a
 
 ![](https://www.dropbox.com/s/d1zc4rciz4t20d1/testboard_ticket_added_22072014.png)
 
+[[https://www.dropbox.com/s/d1zc4rciz4t20d1/testboard_ticket_added_22072014.png]]
+
+https://www.dropbox.com/s/d1zc4rciz4t20d1/testboard_ticket_added_22072014.png
+
 Snap to grid is on in the picture. Grey areas next to new added ticket are just there to show how close the tickets should be to each other. There should be a small space between the tickets.
 
 **** Moving ticket
@@ -82,4 +86,3 @@ When snap to grid is on: When the user is moving a ticket there should be a grey
 User can move the ticket even when the ticket is not selected.
 
 **** Editing ticket
-
