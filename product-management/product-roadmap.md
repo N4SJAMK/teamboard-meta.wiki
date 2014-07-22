@@ -13,7 +13,7 @@ Done'd
 
 ## Version 0.3 (after Q3)
 
-* [Workflows](feature-workflows)
+* [Workflows](feature-workflow)
 * Fast invitation process
 
 
