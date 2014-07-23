@@ -15,6 +15,7 @@ Done'd
 ## Version 0.3 (after Q3)
 
 * [Workflows](feature-workflow)
+* Beginner tutorial
 * Fast invitation process
 * Notification for unsupported device
 
