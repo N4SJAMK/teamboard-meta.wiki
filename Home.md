@@ -30,3 +30,4 @@
 - [Export & Import](feature-export-import)
 - [Localization](feature-localization)
 - [Workflows](feature-workflow)
+- [Beginner tutorial](feature-tutorial)
