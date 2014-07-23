@@ -18,4 +18,5 @@ Done'd
 * Beginner tutorial
 * Fast invitation process
 * Notification for unsupported device
+* Localization?
 
