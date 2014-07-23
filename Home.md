@@ -3,6 +3,7 @@
 - [About the product](about-product)
 - [About the technologies used](about-technologies)
 - [About the design guidelines](about-design-guidelines)
+- [Teamboard Roadmap](roadmap)
 
 ## General concepts
 
