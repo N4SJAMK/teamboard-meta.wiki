@@ -1,5 +1,7 @@
 # Teamboard
 
+![](https://dl.dropboxusercontent.com/s/8rncjz28o2k5d54/product_logo_black.png)
+
 - [About the product](about-product)
 - [About the technologies used](about-technologies)
 - [About the design guidelines](about-design-guidelines)
