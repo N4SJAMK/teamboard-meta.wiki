@@ -47,12 +47,16 @@ Font making appearance at the logo is Lobster Regular. Font has a long body with
 
 ## Icons
 
-TEamboard is using Font Awesome that supplies scalable vector icons which can be customized easily.
+Teamboard is using Font Awesome that supplies scalable vector icons which can be customized easily.
 
 [Font Awesome](http://fortawesome.github.io/Font-Awesome/icons/)
 
 ## Login/ Register/ Welcome-page
 There could be something more than just a registration.
+
+![login/register](https://www.dropbox.com/s/whokrmbilocxbxs/register_login_alert_example.png?dl=1)
+
+![login/register buttons](https://www.dropbox.com/s/2uba63tcfm66wgy/signin_register_buttons_example.png?dl=1)
 
 ## Sidebar
 Includes Teamboard logo, the navigation on boards and log out-button.
@@ -170,6 +174,8 @@ _Picture of an empty board called Testboard._
 _Picture of a Testboard after creating a first ticket. Ticket is selected._
 
 Snap to grid is on in the picture. Grey areas next to new added ticket are just there to show how close the tickets should be to each other. There should be a small space between the tickets.
+
+Selected ticket has a border color 9. #72BDBB.
 
 #### Moving ticket
 
