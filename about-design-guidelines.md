@@ -105,6 +105,8 @@ fonts Lato, dark texts #221a26, light texts #ffffff
 
 _Private and public boards, public is selected._
 
+Pictures lack of small image of a boards tickets, there should be a "miniature" of a board at the white space.
+
 ### Selecting board
 
 ![Multiple boards](https://www.dropbox.com/s/9ly6gmwsuj5mymy/board_selected_22072014.png?dl=1)
