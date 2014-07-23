@@ -8,6 +8,7 @@
 
 - [Roadmap](product-roadmap)
 - [Business goals](product-business-goals)
+- [Stakeholders](product-stakeholder-map)
 
 ## General concepts
 
