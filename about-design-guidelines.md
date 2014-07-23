@@ -1,5 +1,3 @@
-# About the design guidelines
-
 Teamboard design guidelines.
 
 ## Logo
@@ -16,6 +14,21 @@ _Icon is designed with 90 percent corners. iOS automatically applies a mask that
 
 ## All colors
 
+![colors](https://www.dropbox.com/s/0xwh36ywxo808so/color_palette.png?dl=1)
+
+1. #724A7F
+2. #DCC75B
+3. #EB584A
+4. #4F819A
+5. #5A3866
+6. #221A26
+7. #190C21
+8. #FFFFFF
+9. #72BDBB
+10. #B2B2B2
+11. #EDEDED
+12. #619B98
+13. #656565
 
 ## Fonts
 Lato ("Summer" in Polish) is a sanserif typeface family. It is used everywhere in the Teamboard because we love Poland and we love summer! It is also easy-to-read font, serious with a hint of funny roundness.
