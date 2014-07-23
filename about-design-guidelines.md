@@ -12,6 +12,8 @@ Icon next to product name is separated from each other into the app icon. Icon i
 
 ![icon](https://www.dropbox.com/s/7q4qvih0vfttby9/app_icon_example.png?dl=1)
 
+_Icon is designed with 90 percent corners. iOS automatically applies a mask that rounds the corners when icon is displayed on the screen of the device._
+
 ## All colors
 
 
