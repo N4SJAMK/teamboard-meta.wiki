@@ -6,8 +6,8 @@
 
 ## Business
 
-- [Teamboard Roadmap](product-roadmap)
-- [Teamboard business goals](product-business-goals)
+- [Roadmap](product-roadmap)
+- [Business goals](product-business-goals)
 
 ## General concepts
 
