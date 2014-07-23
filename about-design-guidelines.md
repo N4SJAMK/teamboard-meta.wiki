@@ -1,9 +1,16 @@
 # About the design guidelines
 
-Design guidelines for Teamboard.
+Teamboard design guidelines.
 
 ## Logo
 
+![Teamboard](https://www.dropbox.com/s/j8p2dva9fahq3sn/teamboard_product_logos_example.png?dl=1)
+
+### App icon
+
+Icon next to product name is separated from each other into the app icon. Icon itself simply captures the essence of the Teamboard.
+
+![icon](https://www.dropbox.com/s/7q4qvih0vfttby9/app_icon_example.png?dl=1)
 
 ## All colors
 
@@ -91,6 +98,10 @@ Private-background #656565,
 Public-background #221a26
 
 fonts Lato, dark texts #221a26, light texts #ffffff
+
+![Boards](https://www.dropbox.com/s/3veebalcx2zur5t/2boards_example.png?dl=1)
+
+_Private and public boards, public is selected._
 
 ### Selecting board
 
