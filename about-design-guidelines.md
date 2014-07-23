@@ -4,6 +4,10 @@ Teamboard design guidelines.
 
 ![Teamboard](https://www.dropbox.com/s/j8p2dva9fahq3sn/teamboard_product_logos_example.png?dl=1)
 
+"Reference product for N4S": Lato Regular
+
+"Teamboard": Lobster Regular
+
 ### App icon
 
 Icon next to product name is separated from each other into the app icon. Icon itself simply captures the essence of the Teamboard.
@@ -37,7 +41,14 @@ Lato ("Summer" in Polish) is a sanserif typeface family. It is used everywhere i
 
 Lato regular, dark texts #221a26, light texts #ffffff
 
+Font making appearance at the logo is Lobster Regular. Font has a long body with a hint of muscularity and grooviness! Just perfect!
+
+[Fontsquirrel: Lobster](http://www.fontsquirrel.com/fonts/Lobster)
+
 ## Icons
+
+TEamboard is using Font Awesome that supplies scalable vector icons which can be customized easily.
+
 [Font Awesome](http://fortawesome.github.io/Font-Awesome/icons/)
 
 ## Login/ Register/ Welcome-page
@@ -50,7 +61,7 @@ background #221A26
 
 buttons: font and icon color #ffffff,font Lato (regular), background when hover and pushed #72bdbb, Log out icon fa-sign-out, font can be almost same height as the icon beside it.
 
-### Future design and development
+### Future design and development (Sidebar)
 
 #### Collapsing sidebar
 Button to hide the sidebar when user needs more space with the tickets on the board.
@@ -104,7 +115,6 @@ font Lato (regular),
 font-color #ffffff,
 icon: fa-plus
 
-
 ### Board added
 
 background #ededed (changes when selected #72bdbb), box #ffffff,box border: #b2b2b2, drop shadow Y offset 1px, X offset 1px, blur 1px black 20%,
@@ -145,7 +155,7 @@ Delete icon: fa-trash-o
 
 Edit icon: fa-edit
 
-## Board
+## In the board
 
 ![Testboard](https://www.dropbox.com/s/kvt2puas480kzzf/testboard_view_empty_2072014.png?dl=1)
 
@@ -168,3 +178,15 @@ When snap to grid is on: When the user is moving a ticket there should be a grey
 User can move the ticket even when the ticket is not selected.
 
 #### Editing ticket
+
+There are four different color tickets. 
+
+Colors(see the colors under header "All colors") are:
+1. #724A7F
+2. #DCC75B
+3. #EB584A
+4. #4F819A
+
+#### Future design and development (tickets)
+
+- Giving names to colors
