@@ -6,6 +6,7 @@ This document is about the filtering feature
 
 - User should be able to filter boards
    - By private/public
+   - By text input
 - User should be able to filter tickets
    - By colors
    - By text input
