@@ -11,12 +11,15 @@ Done'd
 * Background image selector and example image
 * Scalability for more than 10,000 users
 * Support for localization (do we really have enough time for this?)
-* (Notification for unsupported device?)
+* Notification for unsupported device
 
 ## Version 0.3 (after Q3)
 
 * [Workflows](feature-workflow)
 * Beginner tutorial
 * Fast invitation process
-* Notification for unsupported device
+
+## Version 0.4
+
+* Filtering boards and tickets
 
