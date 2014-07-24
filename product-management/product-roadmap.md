@@ -21,5 +21,5 @@ Done'd
 
 ## Version 0.4
 
-* Filtering boards and tickets
+* [Filtering boards and tickets](feature-filters)
 
