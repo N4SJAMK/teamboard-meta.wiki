@@ -11,3 +11,4 @@ This document is about the filtering feature
    - By colors
    - By text input
    - By any other property we're going to implement (for example labels, milestones etc)
+- The filtering should have option if it includes or excludes the filtered results
