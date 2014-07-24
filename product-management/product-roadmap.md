@@ -16,7 +16,7 @@ Done'd
 ## Version 0.3 (after Q3)
 
 * [Workflows](feature-workflow)
-* Beginner tutorial
+* [Beginner tutorial](feature-tutorial)
 * Fast invitation process
 
 ## Version 0.4
