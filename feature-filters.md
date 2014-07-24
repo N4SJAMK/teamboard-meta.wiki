@@ -1,0 +1,12 @@
+# Feature: Filters
+
+This document is about the filtering feature
+
+## Tutorial
+
+- User should be able to filter boards
+   - By private/public
+- User should be able to filter tickets
+   - By colors
+   - By text input
+   - By any other property we're going to implement (for example labels, milestones etc)
