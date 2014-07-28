@@ -159,7 +159,7 @@ Delete icon: fa-trash-o
 
 Edit icon: fa-edit
 
-## In the board
+## Board
 
 ![Testboard](https://www.dropbox.com/s/kvt2puas480kzzf/testboard_view_empty_2072014.png?dl=1)
 
