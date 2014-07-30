@@ -193,6 +193,10 @@ Colors(see the colors under header "All colors") are:
 3. #EB584A
 4. #4F819A
 
+![Edit ticket](https://www.dropbox.com/s/dwyjfe61pk6vst8/edit_ticket_30072014.png?dl=1)
+
+_Picture of editing ticket. User can change color, title and description and also delete ticket._
+
 #### Future design and development (tickets)
 
 - Giving names to colors
