@@ -99,7 +99,7 @@ _Picture of a view that opens after registering or signing in. Workspace is empt
 
 After registration user could need guidance how Teamboard works.
 
-### Add board
+### Creating board
 By pushing "Add board"-button.
 
 #### Add board-button
@@ -118,6 +118,10 @@ hover: background #619b98
 font Lato (regular),
 font-color #ffffff,
 icon: fa-plus
+
+![Create board](https://www.dropbox.com/s/now8yjgbsye6yjp/create_new_board.png?dl=1)
+
+_Picture of creating new board._
 
 ### Board added
 
