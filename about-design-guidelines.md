@@ -221,3 +221,11 @@ Delete-button color 3. #EB584A, hover #9B3934(new color)
 _Raw design how changing colors could be done._
 
 - Giving names to colors
+
+### User control (future design and development)
+
+- Add people and groups to the board and see who have the access to the board.
+
+![Adding people](https://www.dropbox.com/s/jvweqrmtbyvteut/user_control_example.png?dl=1)
+
+_Design idea about adding people and groups._
