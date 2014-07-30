@@ -205,6 +205,9 @@ _Picture of adding a description._
 
 _Picture of delete ticket._
 
+Cancel-button color 10. #B2B2B2, hover 13. #656565
+Delete-button color 3. #EB584A, hover #9B3934(new color)
+
 #### Future design and development (tickets)
 
 - Changing tickets colors to different colors
