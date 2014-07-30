@@ -201,6 +201,10 @@ _Picture of editing ticket. User can change color, title and description and als
 
 _Picture of adding a description._
 
+![Delete ticket](https://www.dropbox.com/s/nvd3jgcqpvgpcog/delete_ticket_30072014.png?dl=1)
+
+_Picture of delete ticket._
+
 #### Future design and development (tickets)
 
 - Changing tickets colors to different colors
