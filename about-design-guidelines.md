@@ -197,6 +197,16 @@ Colors(see the colors under header "All colors") are:
 
 _Picture of editing ticket. User can change color, title and description and also delete ticket._
 
+![Add description](https://www.dropbox.com/s/eejz1dcwi3m7zr4/edit_ticket_2_30072014.png?dl=1)
+
+_Picture of adding a description._
+
 #### Future design and development (tickets)
+
+- Changing tickets colors to different colors
+
+![Change colors](https://www.dropbox.com/s/xffq4cnu5tu7hnk/edit_ticket_color_30072014.png?dl=1)
+
+_Raw design how changing colors could be done._
 
 - Giving names to colors
