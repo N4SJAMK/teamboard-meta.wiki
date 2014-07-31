@@ -77,5 +77,9 @@ When you are doing sales work possible customer are interested our product visio
 
  - As a marketing person I would like to have place to share information for possible customers.
 
+## Include and enhance test automation
+
+ - As a product owner I would like to include test automation to our project so we can develop better quality
+
 
 
