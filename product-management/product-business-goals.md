@@ -7,6 +7,7 @@
  * [Scalability >10 000 simultaneous users](#scalability) : [Epic 29](../issues/29)
  * [Have a marketing portal for the product](#product-marketing-portal) [Epic 32](../issues/32)
  * [Localization support](#increase-ease-of-use-to-increase-customer-base) : [Epic 33](../issues/33)
+ * [Include and enhance test automation](#include-and-enhance-test-automation) : [Epic xx](../issues/xx)
 
 # Achieved Goals
 
