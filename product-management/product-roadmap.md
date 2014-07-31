@@ -17,9 +17,9 @@ Done'd
 
 * [Workflows](feature-workflow)
 * [Beginner tutorial](feature-tutorial)
+* [Filtering boards and tickets](feature-filters)
 * Fast invitation process
 
 ## Version 0.4
 
-* [Filtering boards and tickets](feature-filters)
-
+* User groups
