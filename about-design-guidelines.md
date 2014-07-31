@@ -229,3 +229,11 @@ _Raw design how changing colors could be done._
 ![Adding people](https://www.dropbox.com/s/jvweqrmtbyvteut/user_control_example.png?dl=1)
 
 _Design idea about adding people and groups._
+
+# Improvements
+
+- add board and add ticket buttons could be at the right corner of the toolbar on top
+
+- landing page (more than just a login/sign in)
+
+- get started-tutorial
