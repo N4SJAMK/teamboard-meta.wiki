@@ -2,6 +2,8 @@
 
 ## MVP 0.1
 
+Done
+
 ## Version 0.2 (for Q3)
 
 * [New interface solutions for selecting, moving and deleting tickets](about-design-guidelines)
