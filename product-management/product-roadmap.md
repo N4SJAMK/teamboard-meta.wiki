@@ -19,6 +19,7 @@
 * [Workflows](feature-workflow)
 * [Beginner tutorial](feature-tutorial)
 * [Filtering boards and tickets](feature-filters)
+* [Export/import](feautre-export-import)
 * Fast invitation process
 
 ## Version 0.4
