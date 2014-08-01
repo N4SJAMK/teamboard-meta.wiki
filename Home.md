@@ -30,3 +30,5 @@
 - [Localization](feature-localization)
 - [Workflows](feature-workflow)
 - [Beginner tutorial](feature-tutorial)
+- [Color picker](feature-color-picker)
+- [user groups](feature-user-groups)
