@@ -8,7 +8,7 @@ Done'd
 
 * [New interface solutions for selecting, moving and deleting tickets](about-design-guidelines)
 * [Feedback integration](feature-feedback)
-* Background image selector and example image
+* [Background image selector and example image](feature-workflow)
 * Scalability for more than 10,000 users
 * Support for localization (do we really have enough time for this?)
 * Notification for unsupported device
