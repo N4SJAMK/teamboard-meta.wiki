@@ -2,7 +2,7 @@
 
 ## MVP 0.1
 
-Done
+* Basic funtionality for minimal valuable product
 
 ## Version 0.2 (for Q3)
 
