@@ -10,7 +10,7 @@ Done'd
 * [Feedback integration](feature-feedback)
 * [Background image selector and example image](feature-workflow)
 * Scalability for more than 10,000 users
-* Support for localization (do we really have enough time for this?)
+* Support for localization
 * Notification for unsupported device
 
 ## Version 0.3 (after Q3)
