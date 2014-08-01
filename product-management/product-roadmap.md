@@ -24,3 +24,4 @@ Done'd
 ## Version 0.4
 
 * User groups
+* Color picker
