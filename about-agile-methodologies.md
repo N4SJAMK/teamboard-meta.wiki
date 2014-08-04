@@ -4,7 +4,17 @@ Teamboard team implements Agile methods for its workflow and project management.
 
 ![](http://scalingsoftwareagilityblog.com/wp-content/uploads/2008/08/bigpicture1a.jpg)
 
-## Git Issue Tracker
+## Github Issue Tracker
+
+We use Github Issue Tracker for tracking issues. Issues can be epics, user stories or tasks.
+
+### Labels
+
+We use labels to show the state of the issue. For example: To do, in progress, review, done etc.. Labels have their own colours so they are easy to recognise. Labels also help the user to filter issues.
+
+### Milestones
+
+We use milestones to identify the "sprint" of the task. Every week is a milestone or we can also make bigger milestones, for example "before q3". With the milestones we are able to filter the issues better. The user can check all the issues that are set to be done this week for example.
 
 ### Waffle.io
 
