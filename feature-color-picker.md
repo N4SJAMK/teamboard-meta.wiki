@@ -8,4 +8,5 @@ Here's a draft about upcoming color picker feature:
 ## Color picker
 
 - User should be able to pick colors for his tickets
-- user should be able to name these colors
+- User should be able to name these colors
+- User should be able to save a few default colors
