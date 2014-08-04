@@ -4,6 +4,7 @@
 
 - [About the product](about-product)
 - [About the technologies used](about-technologies)
+- [About project management and workflow](about-project-management-and-workflow)
 - [About the design guidelines](about-design-guidelines)
 
 ## Business
