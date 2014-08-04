@@ -22,8 +22,12 @@ Waffle.io is a third party solution which is an anternative user interface api f
 
 We found out that some of us like to manage the issues with the waffle kanban table and some of us like the github issue tracker more. It's completely optional to use the waffle.
 
-## Git Wiki
+## Github Wiki
 
+Github Wiki is being used for our documentation. Github wiki uses markdown language which is easy and fast to write and it's easy to place links to other wiki pages or issues.
+
+We write our business goals to wiki with a link to an epic or user story under it. This way we don't bloat the issue tracker too much and the business goals are easier to represent to 'business people'.
+ 
 ## Behavior/test driven development
 
-???
+This is something we're gonna implement to some level in near future.
