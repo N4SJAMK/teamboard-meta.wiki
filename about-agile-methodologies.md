@@ -6,7 +6,11 @@ Teamboard team implements Agile methods for its workflow and project management.
 
 ## Github Issue Tracker
 
-We use Github Issue Tracker for tracking issues. Issues can be epics, user stories or tasks.
+We use Github Issue Tracker for tracking issues. Issues can be:
+
+- Epics/Features
+- User stories
+- Tasks
 
 ### Labels
 
