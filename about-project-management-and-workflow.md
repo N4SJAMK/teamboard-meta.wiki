@@ -2,7 +2,7 @@
 
 Teamboard team uses Agile methods, workflows and project management. Workflow is adapted from [Scaled Agile Framework](http://scaledagileframework.com/)
 
-![](http://mms.businesswire.com/media/20130805005402/en/377993/5/SAFeBigPicChart.jpg)
+![](http://scalingsoftwareagilityblog.com/wp-content/uploads/2008/08/bigpicture1a.jpg)
 
 ## Git Issue Tracker
 
