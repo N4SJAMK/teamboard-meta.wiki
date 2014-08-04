@@ -14,7 +14,7 @@
 * Support for localization
 * Notification for unsupported device
 
-## Version 0.3 (after Q3)
+## Version 0.3
 
 * [Workflows](feature-workflow)
 * [Beginner tutorial](feature-tutorial)
