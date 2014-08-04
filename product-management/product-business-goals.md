@@ -8,6 +8,7 @@
  * [Have a marketing portal for the product](#product-marketing-portal) [Epic 32](../issues/32)
  * [Localization support](#increase-ease-of-use-to-increase-customer-base) : [Epic 33](../issues/33)
  * [Include and enhance test automation](#include-and-enhance-test-automation) : [Epic 67](../issues/67)
+ * [Come up with the new product name] : [Epic 70](../issues/70)
 
 # Achieved Goals
 
