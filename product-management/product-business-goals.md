@@ -20,12 +20,10 @@
 
 # Important links
 
-
 * [Product Roadmap](product-roadmap)
 * [Product Features](product-features)
 
 # Business Goal Backlog
-
 
 ## Have an effective support process
 
