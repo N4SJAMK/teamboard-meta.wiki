@@ -1,10 +1,10 @@
 # Feature Road Map 
 
-## MVP 0.1
+## MVP 0.1 - DONE
 
 * Basic funtionality for minimal valuable product
 
-## Version 0.2 (for Q3)
+## Version 0.2 (for Q3) - IN PROGRESS
 
 * [New interface solutions for selecting, moving and deleting tickets](about-design-guidelines)
 * [Feedback integration](feature-feedback)
