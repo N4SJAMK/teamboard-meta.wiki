@@ -24,7 +24,7 @@ We use milestones to identify the "sprint" of the task. Every week is a mileston
 
 Waffle.io is a third party solution which is an anternative user interface api for managing github issues. With Waffle we are able to create a kanban table and manage our issues this way. If we move an issue from 'to do' to 'in progress' column, the labels of those issues are being updated.
 
-We found out that some of us like to manage the issues with the waffle kanban table and some of us like the github issue tracker more. It's completely optional to use the waffle.
+We found out that some of us like to manage the issues with the waffle **kanban** table and some of us like the github issue tracker more. It's completely optional to use the waffle.
 
 ## Github Wiki
 
