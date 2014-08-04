@@ -1,4 +1,4 @@
-# About agile methodologies
+# About Agile methodologies
 
 Teamboard team implements Agile methods for its workflow and project management. Workflow is adapted from [Scaled Agile Framework](http://scaledagileframework.com/)
 
