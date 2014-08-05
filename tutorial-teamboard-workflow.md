@@ -28,6 +28,6 @@ Now we can should go a bit back to link the epic with the **business goal**.
 
 Now the product owner writes an user story issue to describe the functionality for the feature. He writes 'As a Teamboard fan I would like to be able to buy a Teamboard t-shirt because I want to have everything Teamboard related.' These **user stories** can be also linked to the **epics**. Remember the label!
 
-![]()
+![User story](https://www.dropbox.com/s/37x8q3ji2q10p3e/userstory.jpg?dl=1)
 
 ## Tasks
