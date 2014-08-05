@@ -16,11 +16,13 @@ Product owner also documents this feature on the road map wiki page.
 
 ![Roadmap](https://www.dropbox.com/s/i3vp5yso5yu651x/roadmap.jpg?dl=1)
 
-Now we can create an issue for this **epic** to Githubs Issue Tracker.
+Now we can create an issue for this **epic** to Githubs Issue Tracker. Remember to use the **EPIC** label!
 
 ![Epic issue](https://www.dropbox.com/s/laf9hml6jatma9y/epic_issue.jpg?dl=1)
 
-Remember to use the **EPIC** label!
+Now we can should go a bit back to link the epic with the **business goal**
+
+![]()
 
 ## User stories
 
