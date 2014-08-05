@@ -46,5 +46,5 @@ Then the project manager writes tasks for the teams. Tasks should have milestone
 
 The idea goes a certain cycle in the workflow. It starts as an **business goal** or an idea which you can write a **business goal** from. After that it can be translated into **epic**(or feature). Then it should be described  and specified via **user stories**. In the end it can be broken in a small tasks for the teams.
 
-Usually designers and developers don't need to manage **business goals**, **epics** and sometimes not even **user stories**. They can work with the task issues if they want to. Another example is a business/marketing person who does not care how things work, they only want to have those things to make money. They can work only with **business goals** and **epics**. This way the management is divided to various levels for different stakeholders.
+Usually designers and developers don't need to manage **business goals**, **epics** and sometimes not even **user stories**. They can work with the task issues only if they want to. Another example is a business/marketing person who does not care how things work, they only want to have those things to make money. They can work only with **business goals** and **epics**. This way the management is divided to various levels for different stakeholders.
 
