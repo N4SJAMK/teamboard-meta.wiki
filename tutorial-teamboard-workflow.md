@@ -10,7 +10,7 @@ Shady business guy comes up with a demand 'I want users to be able to spend more
 
 ## Epics
 
-Marketing person comes up with a idea that we can sell Teamboard merchandise in our website. It's decided that we'll do so. Product owner (or someone else?) now comes up with a **epic** (or feature?) 'Merchandise shop'.
+Marketing person comes up with a idea that we can make the users to spend more money on our product by selling Teamboard merchandise in our website. It's decided that we'll do so. Product owner (or someone else?) now comes up with a **epic** (or feature?) 'Merchandise shop'.
 
 Product owner also documents this feature on the road map wiki page.
 
@@ -20,7 +20,7 @@ Now we can create an **issue** for this **epic** to Githubs Issue Tracker. Remem
 
 ![Epic issue](https://www.dropbox.com/s/laf9hml6jatma9y/epic_issue.jpg?dl=1)
 
-Now we can should go a bit back to link the epic with the **business goal**.
+Now we should go a bit back to link the epic with the **business goal**.
 
 ![Business goal linked](https://www.dropbox.com/s/7bzzl46typ0za7g/businessgoal_linked.jpg?dl=1)
 
