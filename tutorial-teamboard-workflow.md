@@ -2,11 +2,13 @@
 
 This tutorial introduces you to our workflow and implementation of Agile methodologies using Githubs Wiki and Issue Tracker. I'm using a fictional example in this tutorial which goes through the workflow.
 
+
 ## Business goals
 
 Shady business guy comes up with a demand 'I want users to be able to spend more money on our product!'. This is a **business goal**. This will be documented to business goals wiki page.
 
 ![Business Goal](https://www.dropbox.com/s/5vo0dsjoh17iekk/businessgoals.jpg?dl=1)
+
 
 ## Epics
 
@@ -24,11 +26,13 @@ Now we should go a bit back to link the epic with the **business goal**.
 
 ![Business goal linked](https://www.dropbox.com/s/7bzzl46typ0za7g/businessgoal_linked.jpg?dl=1)
 
+
 ## User stories
 
 Now the product owner writes an user story issue to describe the functionality for the feature. He writes 'As a Teamboard fan I would like to be able to buy a Teamboard t-shirt because I want to have everything Teamboard related.' These **user stories** can be also linked to the **epics**. Remember the label!
 
 ![User story](https://www.dropbox.com/s/37x8q3ji2q10p3e/userstory.jpg?dl=1)
+
 
 ## Tasks
 
