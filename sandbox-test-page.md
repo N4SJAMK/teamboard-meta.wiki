@@ -1,5 +1,11 @@
-# Business goals
+# Road map
 
-- I want us to have a minimum viable product
-- Get a customer support
-- **I want users to be able to spend more money on our product!**
+0.1 (MVP)
+
+- Have a working mvp product
+
+0.2
+
+- Feature x
+- Feature y
+- Merchandise shop
