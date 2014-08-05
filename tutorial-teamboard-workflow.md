@@ -18,7 +18,7 @@ Product owner also documents this feature on the road map wiki page.
 
 Now we can create an issue for this **epic** to Githubs Issue Tracker.
 
-**PICTURE**
+![Epic issue](https://www.dropbox.com/s/laf9hml6jatma9y/epic_issue.jpg?dl=1)
 
 ## User stories
 
