@@ -2,6 +2,8 @@
 
 Teamboard team implements Agile methods for its workflow and project management. Workflow is adapted from [Scaled Agile Framework](http://scaledagileframework.com/)
 
+[See this Teamboard Workflow tutorial](tutorial-teamboard-workflow) for more detailed example of our workflow.
+
 ![](http://scalingsoftwareagilityblog.com/wp-content/uploads/2008/08/bigpicture1a.jpg)
 
 ## Github Issue Tracker
@@ -11,8 +13,6 @@ We use Github Issue Tracker for tracking issues. Issues can be:
 - Epics/Features
 - User stories
 - Tasks
-
-First time using Issue tracker? [See the Issue Tracker tutorial](tutorial-issue-tracker)
 
 ### Labels
 
