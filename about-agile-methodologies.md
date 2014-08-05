@@ -12,6 +12,8 @@ We use Github Issue Tracker for tracking issues. Issues can be:
 - User stories
 - Tasks
 
+First time using Issue tracker? [See the Issue Tracker tutorial](tutorial-issue-tracker)
+
 ### Labels
 
 We use labels to show the state of the issue. For example: To do, in progress, review, done etc.. Labels have their own colours so they are easy to recognise. Labels also help the user to filter issues.
