@@ -20,6 +20,8 @@ We use labels to show the state of the issue. For example: To do, in progress, r
 
 We use milestones to identify the "sprint" of the task. Every week is a milestone or we can also make bigger milestones, for example "before q3". With the milestones we are able to filter the issues better. The user can check all the issues that are set to be done this week for example.
 
+We aren't using strict scrum sprints at this point.
+
 ### Waffle.io
 
 Waffle.io is a third party solution which is an anternative user interface api for managing github issues. With Waffle we are able to create a kanban table and manage our issues this way. If we move an issue from 'to do' to 'in progress' column, the labels of those issues are being updated.
