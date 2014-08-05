@@ -20,6 +20,8 @@ Now we can create an issue for this **epic** to Githubs Issue Tracker.
 
 ![Epic issue](https://www.dropbox.com/s/laf9hml6jatma9y/epic_issue.jpg?dl=1)
 
+Remember to use the **EPIC** label!
+
 ## User stories
 
 ## Tasks
