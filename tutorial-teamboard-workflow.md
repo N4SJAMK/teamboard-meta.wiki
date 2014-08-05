@@ -31,3 +31,8 @@ Now the product owner writes an user story issue to describe the functionality f
 ![User story](https://www.dropbox.com/s/37x8q3ji2q10p3e/userstory.jpg?dl=1)
 
 ## Tasks
+
+Then the project manager writes tasks for the teams. Tasks should have milestones also so they are easier to schedule and manage!
+
+![Task](https://www.dropbox.com/s/e4bh37c5miatyfv/task.jpg?dl=1)
+
