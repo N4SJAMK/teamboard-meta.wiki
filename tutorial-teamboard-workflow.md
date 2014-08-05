@@ -16,7 +16,7 @@ Product owner also documents this feature on the road map wiki page.
 
 ![Roadmap](https://www.dropbox.com/s/i3vp5yso5yu651x/roadmap.jpg?dl=1)
 
-Now we can create an issue for this **epic** to Githubs Issue Tracker. Remember to use the **EPIC** label!
+Now we can create an **issue** for this **epic** to Githubs Issue Tracker. Remember to use the **EPIC** label!
 
 ![Epic issue](https://www.dropbox.com/s/laf9hml6jatma9y/epic_issue.jpg?dl=1)
 
@@ -25,5 +25,9 @@ Now we can should go a bit back to link the epic with the **business goal**.
 ![Business goal linked](https://www.dropbox.com/s/7bzzl46typ0za7g/businessgoal_linked.jpg?dl=1)
 
 ## User stories
+
+Now the product owner writes an user story issue to describe the functionality for the feature. He writes 'As a Teamboard fan I would like to be able to buy a Teamboard t-shirt because I want to have everything Teamboard related.' These **user stories** can be also linked to the **epics**. Remember the label!
+
+![]()
 
 ## Tasks
