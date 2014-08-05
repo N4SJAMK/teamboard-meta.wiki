@@ -14,7 +14,7 @@ Marketing person comes up with a idea that we can sell Teamboard merchandise in 
 
 Product owner also documents this feature on the road map wiki page.
 
-**PICTURE**
+![Roadmap](https://www.dropbox.com/s/i3vp5yso5yu651x/roadmap.jpg?dl=1)
 
 Now we can create an issue for this **epic** to Githubs Issue Tracker.
 
