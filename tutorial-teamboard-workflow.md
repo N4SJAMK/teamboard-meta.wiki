@@ -2,6 +2,7 @@
 
 This tutorial introduces you to our workflow and implementation of Agile methodologies using Githubs Wiki and Issue Tracker. I'm using a fictional example in this tutorial which goes through the workflow.
 
+I assume that you are familiar with the following terms: Business goal, epic/feature and user story. If these are new words for you, check out the [Scaled Agile Framework](http://scaledagileframework.com/)!
 
 ## Business goals
 
