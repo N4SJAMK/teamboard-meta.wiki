@@ -6,7 +6,7 @@ This tutorial introduces you to our workflow and implementation of Agile methodo
 
 Shady business guy comes up with a demand 'I want users to be able to spend more money on our product!'. This is a **business goal**. This will be documented to business goals wiki page.
 
-![](https://www.dropbox.com/s/5vo0dsjoh17iekk/businessgoals.jpg)
+![](http://www.dropbox.com/s/5vo0dsjoh17iekk/businessgoals.jpg)
 
 ## Epics
 
