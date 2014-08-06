@@ -39,7 +39,7 @@ Lato ("Summer" in Polish) is a sanserif typeface family. It is used everywhere i
 
 [Fontsquirrel: Lato](http://www.fontsquirrel.com/fonts/lato)
 
-Lato regular, dark texts #221a26, light texts #ffffff
+Lato regular, dark texts #221a26, light texts 8. #FFFFFF
 
 Font making appearance at the logo is Lobster Regular. Font has a long body with a hint of muscularity and grooviness! Just perfect!
 
@@ -63,12 +63,22 @@ Includes Teamboard logo, the navigation on boards and log out-button.
 
 background #221A26
 
-buttons: font and icon color #ffffff,font Lato (regular), background when hover and pushed #72bdbb, Log out icon fa-sign-out, font can be almost same height as the icon beside it.
+buttons: font and icon color 8. #FFFFFF,font Lato (regular), background when hover and pushed #72bdbb, Log out icon fa-sign-out, font can be almost same height as the icon beside it.
+
+### Collapsing sidebar
+Button to hide the sidebar when user needs more space with the tickets on the board.
+
+button: icon fa-chevron-left/fa-chevron-right, color 8. #FFFFFF, background color 9. #72BDBB
+
+![Sidebar open](https://www.dropbox.com/s/grxyjs19yoxiked/sidebar_showing.png?dl=1)
+
+_Sidebar is on its full width and there is a button to make sidebar on its minimum width_
+
+![Sidebar closed](https://www.dropbox.com/s/5hwf5wl5jn9p0px/sidebar_closed.png?dl=1)
+
+_Sidebar on its minimum width_
 
 ### Future design and development (Sidebar)
-
-#### Collapsing sidebar
-Button to hide the sidebar when user needs more space with the tickets on the board.
 
 #### Profile picture/ avatar
 Users picture to sidebar.
@@ -130,7 +140,7 @@ background #ededed (changes when selected #72bdbb), box #ffffff,box border: #b2b
 Private-background #656565,
 Public-background #221a26
 
-fonts Lato, dark texts #221a26, light texts #ffffff
+fonts Lato, dark texts #221a26, light texts 8. #FFFFFF
 
 ![Boards](https://www.dropbox.com/s/3veebalcx2zur5t/2boards_example.png?dl=1)
 
