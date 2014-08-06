@@ -76,7 +76,7 @@ There is little roundness in the left sides of the button. From the right side b
 
 ![Minimum sidebar](https://www.dropbox.com/s/tej2qwwd3kxbc6m/sidebar_closed_2.png?dl=1)
 
-When the sidebar is on its minimum width, user can see only the icons and the logo on the top is lost its name (only icon shown as well).
+When the sidebar is on its minimum width, user can see only the icons. The logo on the top has lost its name (only icon shown as well).
 
 ![Sidebar open](https://www.dropbox.com/s/grxyjs19yoxiked/sidebar_showing.png?dl=1)
 
@@ -90,6 +90,10 @@ _Sidebar on its minimum width_
 
 #### Profile picture/ avatar
 Users picture to sidebar.
+
+### UserVoice-button/ Feedback channel
+
+More coming soon...
 
 #### Navigation between boards
 There could be navigation between boards (raw design shown under header "Board").
