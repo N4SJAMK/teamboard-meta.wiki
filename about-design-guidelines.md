@@ -74,6 +74,10 @@ button: icon fa-chevron-left/fa-chevron-right, color 8. #FFFFFF, background colo
 
 There is little roundness in the left sides of the button. From the right side button is joined in to the sidebar.
 
+![Minimum sidebar](https://www.dropbox.com/s/tej2qwwd3kxbc6m/sidebar_closed_2.png?dl=1)
+
+When the sidebar is on its minimum width, user can see only the icons and the logo on the top is lost its name (only icon shown as well).
+
 ![Sidebar open](https://www.dropbox.com/s/grxyjs19yoxiked/sidebar_showing.png?dl=1)
 
 _Sidebar is on its full width and there is a button to make sidebar on its minimum width_
