@@ -68,7 +68,9 @@ buttons: font and icon color 8. #FFFFFF,font Lato (regular), background when hov
 ### Collapsing sidebar
 Button to hide the sidebar when user needs more space with the tickets on the board.
 
-button: icon fa-chevron-left/fa-chevron-right, color 8. #FFFFFF, background color 9. #72BDBB
+button: icon fa-chevron-left/fa-chevron-right, color 8. #FFFFFF, background color 9. #72BDBB, hover and pushed background 12. #619B98
+
+There is little roundness in the left sides of the button. From the right side button is joined in to the sidebar.
 
 ![Sidebar open](https://www.dropbox.com/s/grxyjs19yoxiked/sidebar_showing.png?dl=1)
 
