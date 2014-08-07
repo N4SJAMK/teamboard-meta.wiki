@@ -2,7 +2,6 @@
  
  * [Define product road map](#as-a-market-person-i-would-like-to-have-clear-road-map-for-our-product) : [Epic 34](../issues/34)
  * [New user interface flow for working on selected board](#increase-ease-of-use-to-increase-customer-base) : [Epic 31](../issues/31)
- * [Feedback system](#easy-feedback-system) : [Epic 28](../issues/28)
  * [Fast user invitation process](#easy-user-invitation) : [Epic 30](../issues/30)
  * [Scalability >10 000 simultaneous users](#scalability) : [Epic 29](../issues/29)
  * [Have a marketing portal for the product](#product-marketing-portal) [Epic 32](../issues/32)
@@ -15,6 +14,7 @@
  * Stakeholder map [Goal 17](../issues/17) 
  * re-factory work for frontend 
  * re-factory work for backend
+ * [Feedback system](#easy-feedback-system) : [Epic 28](../issues/28)
 
 
 
