@@ -8,21 +8,6 @@
  * [Include and enhance test automation](#include-and-enhance-test-automation) : [Epic 67](../issues/67)
  * [Come up with the new product name](#come-up-with-a-new-name) : [Epic 70](../issues/70)
 
-# Achieved Goals
-
- * Stakeholder map [Goal 17](../issues/17) 
- * re-factory work for frontend 
- * re-factory work for backend
- * [Feedback system](#easy-feedback-system) : [Epic 28](../issues/28)
- * [Define product road map](#as-a-market-person-i-would-like-to-have-clear-road-map-for-our-product) : [Epic 34](../issues/34)
-
-
-
-# Important links
-
-* [Product Roadmap](product-roadmap)
-* [Product Features](product-features)
-
 # Business Goal Backlog
 
 ## Have an effective support process
