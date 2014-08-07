@@ -6,7 +6,7 @@
  * [Have a marketing portal for the product](#product-marketing-portal) [Epic 32](../issues/32)
  * [Localization support](#increase-ease-of-use-to-increase-customer-base) : [Epic 33](../issues/33)
  * [Include and enhance test automation](#include-and-enhance-test-automation) : [Epic 67](../issues/67)
- * Come up with the new product name : [Epic 70](../issues/70)
+ * [Come up with the new product name](#come-up-with-a-new-name) : [Epic 70](../issues/70)
 
 # Achieved Goals
 
@@ -79,6 +79,10 @@ When you are doing sales work possible customer are interested our product visio
 ## Include and enhance test automation
 
  - As a product owner I would like to include test automation to our project so we can develop better quality
+
+## Come up with a new name
+
+ - Since we can't use Temaboard in any commercial use we need to come up with a new name for our product. Before Q3 would be nice.
 
 
 
