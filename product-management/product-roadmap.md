@@ -24,5 +24,5 @@
 
 ## Version 0.4
 
-* User groups
-* Color picker
+* [User groups](feature-user-groups)
+* [Color picker](feature-color-picker)
