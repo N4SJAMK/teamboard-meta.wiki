@@ -13,6 +13,7 @@
 * Scalability for more than 10,000 users
 * Support for localization
 * Notification for unsupported device
+* Come up with a new name for Teamboard
 
 ## Version 0.3
 
