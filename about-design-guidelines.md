@@ -175,17 +175,46 @@ icon: fa-check-circle #ffffff,
 background #b2b2b2,
 hover: background #72bdbb
 
-### Edit or Delete board
-Delete board by selecting board and pushing edit- of trash-icon (see picture under header "Selecting board").
+### Delete board
+Delete board by selecting board and pushing trash-icon (see picture under header "Selecting board").
 
-#### Icons
+#### Icon
 
 background #b2b2b2,
 hover: background #72bdbb
 
 Delete icon: fa-trash-o
 
+### Edit board
+Edit board by selecting board and pushing edit-icon (see picture under header "Selecting board").
+
+#### Icon
+
+background #b2b2b2,
+hover: background #72bdbb
+
 Edit icon: fa-edit
+
+![Edit board](https://www.dropbox.com/s/q5yte9ygl2vbe0s/edit_board_people_teamboard4.png?dl=1)
+
+_Picture of edit board window._
+
+#### Adding users to board
+Feature can be found inside editing board.
+
+![Add people](https://www.dropbox.com/s/jp4ihryo46rurxu/edit_board_people_teamboard2.png?dl=1)
+
+_Picture showing how adding people on board works._
+
+![People hidden](https://www.dropbox.com/s/ovn4ipo6m5uiu48/edit_board_people_teamboard1.png?dl=1)
+
+_People can be hidden by pushing chevron-icon on the right side of the header "People on this board" if pictures take too much space._
+
+![User info](https://www.dropbox.com/s/gdwt3sx0cwczxii/edit_board_people_teamboard3.png?dl=1)
+
+_By pushing pictures more info window pops out._
+
+Edit board -window can be closed in three ways; by pushing cancel, x-button on the right top corner or pushing outside the window. If the user info -window is open and user pushes outside the edit board -window, the user info-window closes first, pushing second time outside the window, the edit board -window closes.
 
 ## Board
 
@@ -246,13 +275,13 @@ _Raw design how changing colors could be done._
 
 - Giving names to colors
 
-### User control (future design and development)
+#### User control (future design and development)
 
 - Add people and groups to the board and see who have the access to the board.
 
 ![Adding people](https://www.dropbox.com/s/jvweqrmtbyvteut/user_control_example.png?dl=1)
 
-_Design idea about adding people and groups._
+_Future design idea about adding people and groups._
 
 # Improvements
 
