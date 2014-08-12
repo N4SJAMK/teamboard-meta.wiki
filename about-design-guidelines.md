@@ -197,9 +197,9 @@ Edit icon: fa-edit
 
 #### Edit board -view
 
-![Edit board](https://www.dropbox.com/s/q5yte9ygl2vbe0s/edit_board_people_teamboard4.png?dl=1)
+![Edit board](https://www.dropbox.com/s/meks9xmvq01grcw/edit_board_view.png?dl=1)
 
-_Picture of edit board window._
+_Picture of edit board -view._
 
 Changes can be saved by pushing save changes -button.
 
