@@ -68,6 +68,8 @@ buttons: font and icon color 8. #FFFFFF,font Lato (regular), background when hov
 ### Collapsing sidebar
 Button to hide the sidebar when user needs more space with the tickets on the board.
 
+* Functionality: Slides on and off
+
 ![Sidebar collapse button](https://www.dropbox.com/s/u5g79zg1seyaajb/sidebar_on_of_btn.png?dl=1)
 
 button: icon fa-chevron-left/fa-chevron-right, color 8. #FFFFFF, background color 9. #72BDBB, hover and pushed background 12. #619B98
