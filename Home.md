@@ -33,3 +33,4 @@
 - [Beginner tutorial](feature-tutorial)
 - [Color picker](feature-color-picker)
 - [User groups](feature-user-groups)
+- [User management](feature-user-management)
