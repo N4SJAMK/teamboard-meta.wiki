@@ -201,12 +201,7 @@ Edit icon: fa-edit
 
 _Picture of edit board window._
 
-#### Adding users to board
-Feature can be found inside editing board.
-
-![Add people](https://www.dropbox.com/s/jp4ihryo46rurxu/edit_board_people_teamboard2.png?dl=1)
-
-_Picture showing how adding people on board works._
+Changes can be saved by pushing save changes -button.
 
 ![People hidden](https://www.dropbox.com/s/ovn4ipo6m5uiu48/edit_board_people_teamboard1.png?dl=1)
 
@@ -214,9 +209,18 @@ _People can be hidden by pushing chevron-icon on the right side of the header "P
 
 ![User info](https://www.dropbox.com/s/gdwt3sx0cwczxii/edit_board_people_teamboard3.png?dl=1)
 
-_By pushing pictures more info window pops out._
+_By pushing pictures, more info -window pops out._
 
-Edit board -window can be closed in three ways; by pushing cancel, x-button on the right top corner or pushing outside the window. If the user info -window is open and user pushes outside the edit board -window, the user info-window closes first, pushing second time outside the window, the edit board -window closes.
+Edit board -window can be closed in three ways; by pushing cancel/save changes, x-button on the right top corner or pushing outside the window. If the user info -window is open and user pushes outside the edit board -window, the user info-window closes first, pushing second time outside the window, the edit board -window closes.
+
+#### Adding users or inviting people to board
+Feature can be found inside editing board.
+
+![Add people](https://www.dropbox.com/s/jp4ihryo46rurxu/edit_board_people_teamboard2.png?dl=1)
+
+_Picture showing how adding people on board works._
+
+People can be invited on the board by writing emails addresses and pushing invite -button.
 
 ## Board
 
