@@ -294,6 +294,7 @@ _Raw design how changing colors could be done._
 Workflows are boards background images. "Workflow templates"-view opens when pushing the icon next to snap to grid icon.
 
 Workflow templates icon, fa-picture-o
+Heart icon, fa-heart
 
 ![Workflow view](https://www.dropbox.com/s/09hmvrtmvp88klt/add_bg_image_teamboard_18082013.png?dl=1)
 
