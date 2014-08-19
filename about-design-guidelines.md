@@ -222,6 +222,14 @@ _Picture showing how adding people on board works._
 
 People can be invited on the board by writing emails addresses and pushing invite -button.
 
+#### Future design and development (user control, adding groups)
+
+- Add people and groups to the board and see who have the access to the board.
+
+![Adding groups](https://www.dropbox.com/s/jvweqrmtbyvteut/user_control_example.png?dl=1)
+
+_Future design idea about adding groups._
+
 ## Board
 
 ![Testboard](https://www.dropbox.com/s/kvt2puas480kzzf/testboard_view_empty_2072014.png?dl=1)
@@ -281,14 +289,17 @@ _Raw design how changing colors could be done._
 
 - Giving names to colors
 
-#### User control (future design and development)
+### Workflows
 
-- Add people and groups to the board and see who have the access to the board.
+Workflows are boards background images. 
 
-![Adding people](https://www.dropbox.com/s/jvweqrmtbyvteut/user_control_example.png?dl=1)
+![Workflow view](https://www.dropbox.com/s/09hmvrtmvp88klt/add_bg_image_teamboard_18082013.png?dl=1)
 
-_Future design idea about adding people and groups._
+In the picture the plain template is selected. After pushing one of the other templates, the picture goes to the background.
 
+After pushing the fifth workflow template, more info pops out. More info -box works the same way than the user info -window. Button in a box should take the user to user voice-pop up where the user could write improvement ideas etc.
+
+#### Workflow templates
 # Improvements
 
 - add board and add ticket buttons could be at the right corner of the toolbar on top
@@ -296,3 +307,11 @@ _Future design idea about adding people and groups._
 - landing page (more than just a login/sign in)
 
 - get started-tutorial
+
+- Users own flows (new tools)
+
+# Ideas
+
+- plus and minus zoom (and small view to show where the user is on the board)
+
+- zoom spot tool (user can add spots to zoom)
