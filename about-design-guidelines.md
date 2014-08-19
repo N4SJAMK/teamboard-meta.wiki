@@ -299,7 +299,12 @@ In the picture the plain template is selected. After pushing one of the other te
 
 After pushing the fifth workflow template, more info pops out. More info -box works the same way than the user info -window. Button in a box should take the user to user voice-pop up where the user could write improvement ideas etc.
 
+ See the [workflow feature](feature-workflow) also.
+
 #### Workflow templates
+
+...
+
 # Improvements
 
 - add board and add ticket buttons could be at the right corner of the toolbar on top
