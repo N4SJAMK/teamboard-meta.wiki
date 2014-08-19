@@ -107,7 +107,7 @@ line/border #b2b2b2
 
 Workspace view: Includes workspace name where the user is _(it could include a number of boards there is as well)_, "Add board"-button and hidden tools (edit board, delete board) which come visible when making selection.
 
-Board view: Includes board name where the user is _(it could include info about if the board is private or public as well)_, "Add ticket"-button, "Snap to grid" -button and hidden tools (edit ticket, delete ticket) which come visible when making selection.
+Board view: Includes board name where the user is _(it could include info about if the board is private or public as well)_, "Add ticket"-button, "Snap to grid"-button and hidden tools (edit ticket, delete ticket) which come visible when making selection.
 
 ![Testboard toolbar](https://www.dropbox.com/s/3p5xtuy68bed95j/testboard_toolbar.png?dl=1)
 
@@ -199,7 +199,7 @@ Edit icon: fa-edit
 
 ![Edit board](https://www.dropbox.com/s/meks9xmvq01grcw/edit_board_view.png?dl=1)
 
-_Picture of edit board -view._
+_Picture of edit board-view._
 
 Changes can be saved by pushing save changes -button.
 
@@ -209,9 +209,9 @@ _People can be hidden by pushing chevron-icon on the right side of the header "P
 
 ![User info](https://www.dropbox.com/s/gdwt3sx0cwczxii/edit_board_people_teamboard3.png?dl=1)
 
-_By pushing pictures, more info -window pops out._
+_By pushing pictures, "more info"-box pops out._
 
-Edit board -window can be closed in three ways; by pushing cancel/save changes, x-button on the right top corner or pushing outside the window. If the user info -window is open and user pushes outside the edit board -window, the user info-window closes first, pushing second time outside the window, the edit board -window closes.
+Edit board -view can be closed in three ways; by pushing cancel/save changes, x-button on the right top corner or pushing outside the view. If the "user info"-view is open and user pushes outside the "edit board"-view, the "user info"-view closes first, pushing second time outside the view, the "edit board"-view closes.
 
 #### Adding users or inviting people to board
 Feature can be found inside editing board.
@@ -220,7 +220,7 @@ Feature can be found inside editing board.
 
 _Picture showing how adding people on board works._
 
-People can be invited on the board by writing emails addresses and pushing invite -button.
+People can be invited on the board by writing emails addresses and pushing invite-button.
 
 #### Future design and development (user control, adding groups)
 
@@ -291,13 +291,15 @@ _Raw design how changing colors could be done._
 
 ### Workflows
 
-Workflows are boards background images. 
+Workflows are boards background images. "Workflow templates"-view opens when pushing the icon next to snap to grid icon.
+
+Workflow templates icon, fa-picture-o
 
 ![Workflow view](https://www.dropbox.com/s/09hmvrtmvp88klt/add_bg_image_teamboard_18082013.png?dl=1)
 
 In the picture the plain template is selected. After pushing one of the other templates, the picture goes to the background.
 
-After pushing the fifth workflow template, more info pops out. More info -box works the same way than the user info -window. Button in a box should take the user to user voice-pop up where the user could write improvement ideas etc.
+After pushing the fifth workflow template, more info pops out. More info-box works the same way than the "user info"-box. Button in a box should take the user to user voice-pop up where the user could write improvement ideas etc.
 
  See the [workflow feature](feature-workflow) also.
 
