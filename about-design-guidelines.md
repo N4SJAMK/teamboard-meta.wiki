@@ -306,7 +306,9 @@ After pushing the fifth workflow template, more info pops out. More info-box wor
 
 #### Workflow templates
 
-...
+![Scrum](https://www.dropbox.com/s/io8mhtj74nye04q/scrum_thumb.png?dl=1)
+
+_Picture of a Scrum-template._
 
 # Improvements
 
