@@ -236,6 +236,10 @@ _Future design idea about adding groups._
 
 _Picture of an empty board called Testboard._
 
+#### Sizes
+
+![Board and Ticket sizes](https://www.dropbox.com/s/4zabbs7ax08kxfy/board_ticket_sizes.png?dl=1)
+
 ### Ticket
 
 #### Adding ticket
