@@ -1,6 +1,6 @@
 # About the communication plan
 
-The main communication tools we plan to use are:
+The main communication tools we are using now are:
 
 - Flowdock
 - Github Issues
