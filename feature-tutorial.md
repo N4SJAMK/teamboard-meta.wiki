@@ -20,17 +20,19 @@ User signs in to Teamboard, tour starts. Every steps element is highlighted
 
 #### 1. Introduction
 
-Text: Welcome to Teamboard! Teamboard is... Lets start by adding your first board.
+Heading: Welcome to Teamboard!
 
-Buttons: Skip, Next
+Text: This tutorial will guide you through Teamboard step by step. Ready to start?
 
-Bullet: Please don't show this tour every time I enter Teamboard.
+Buttons: Skip, Start
 
-User action: Push next-button ->2.
+Bullet and text: Please don't show this tour every time I enter Teamboard.
+
+User action: Push Start-button ->2., Push Skip-button ->Skips the whole tutorial.
 
 #### 2. Adding a new board
 
-Text: You can add a board by clicking this button right here. So simple, aint it!
+Text: Lets start by adding your first board. You can add a board by clicking this button right here. So simple, aint it!
 
 Buttons: Add board, Skip, Next
 
