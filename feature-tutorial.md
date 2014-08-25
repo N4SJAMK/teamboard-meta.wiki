@@ -12,6 +12,8 @@ _Introduce new users to Teamboard by walking them through it step by step. User 
 
 - Get started-button in the sidebar
 
+_User can take the tour again if needed._
+
 ### Users tasks
 
 - Making new board
