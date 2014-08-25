@@ -34,3 +34,4 @@
 - [Color picker](feature-color-picker)
 - [User groups](feature-user-groups)
 - [Board user management](feature-board-user-management)
+- [Tutorial/Tour](feature-tutorial)
