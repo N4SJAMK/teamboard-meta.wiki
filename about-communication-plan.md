@@ -16,7 +16,7 @@ We use **teamboard-meta** repository for communication and issue management. Rem
 
 ### Github Issues
 
-Github issue tracker isa powerful tool for managing issues and tasks. You can describe and comment tickets. You can also make links from/to github wiki.
+Github issue tracker is a powerful tool for managing issues and tasks. You can describe and comment tickets. You can also make links from/to github wiki.
 
 ### Github Wiki
 
