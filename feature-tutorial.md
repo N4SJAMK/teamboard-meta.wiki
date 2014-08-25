@@ -6,7 +6,7 @@ This document is about the beginner tutorial for new users.
 
 - User should be introduced to Teamboards features when he uses Teamboard for the first time
 - Video tutorials to youtube?
-- Interactive Get started-tour when signed in to Teamboard
+- Interactive Get started-tour when signed in to Teamboard ([Bootstrap tour](http://bootstraptour.com/))
 
 _Introduce new users to Teamboard by walking them through it step by step. User can decide if skip tutorial or walk it through._
 
@@ -16,13 +16,15 @@ _User can take the tour again if needed._
 
 ### Tutorial flow
 
-User signs in to Teamboard, tour starts.
+User signs in to Teamboard, tour starts. Every steps element is highlighted
 
 #### 1. Introduction
 
 Text: Welcome to Teamboard! Teamboard is... Lets start by adding your first board.
 
 Buttons: Skip, Next
+
+Bullet: Please don't show this tour every time I enter Teamboard.
 
 User action: Push next-button ->2.
 
@@ -36,10 +38,10 @@ User action: Push Add board-button or next-button ->3.
 
 #### 3. Add new board view
 
-3.1 Text: You can add a name for your board.
-Buttons: Next
+3.1 Text: Add a name for your board.
+
 3.2 Text: You can refine if your board is private (only seen by you) or public (anyone can see it and use it).
-Buttons: Next
+
 3.3 Text: Let's save your board!
 Buttons: Next, Save
 
