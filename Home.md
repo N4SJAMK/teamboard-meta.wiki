@@ -6,6 +6,7 @@
 - [About the technologies used](about-technologies)
 - [About Agile methodologies](about-agile-methodologies)
 - [About the design guidelines](about-design-guidelines)
+- [About communication plan](about-communication-plan)
 
 ## Business
 
