@@ -61,7 +61,7 @@ Text: Push board to enter in.
 
 User actions: Push board ->5. Push name of the board ->edit board. Push select board->selects board.
 
-#### 5. Adding a new ticket
+#### 5. Inside a board. Adding a new ticket
 
 Heading: Welcome to your board!
 
@@ -101,7 +101,9 @@ Heading: Yeah!
 
 Text: Here's the button for workflow templates, push it!
 
-#### 9. Choosing template
+User actions: Push workflow-icon->9.
+
+#### 9. Workflow templates view
 
 Heading: You are almost done!
 
@@ -114,3 +116,7 @@ User actions: Push scrum-flow, push Add-button. ->10.
 Heading: Nice flow you got there!
 
 Text: If you want to make your tickets nicely snap in places, look for this "picture of snap-icon" icon. If you have any questions or ideas find this "user voice-icon" icon. Hope you enjoy your boards!
+
+Buttons: End
+
+User actions: Push End-button ->tutorial ends.
