@@ -6,9 +6,10 @@ This document is about the beginner tutorial for new users.
 
 - User should be introduced to Teamboards features when he uses Teamboard for the first time
 - Video tutorials to youtube?
+
 - Interactive Get started-tour when signed in to Teamboard ([Bootstrap tour](http://bootstraptour.com/))
 
-_Introduce new users to Teamboard by walking them through it step by step. User can decide if skip tutorial or walk it through._
+_Introduce new users to Teamboard by walking them through it step by step. User can decide if skip tutorial or walk it through. User can skip tutorial when ever wants by clicking darker areas outside highlighted areas._
 
 - Get started-button in the sidebar
 
@@ -24,54 +25,92 @@ Heading: Welcome to Teamboard!
 
 Text: This tutorial will guide you through Teamboard step by step. Ready to start?
 
-Buttons: Skip, Start
+Buttons: Skip tutorial, Start
 
-Bullet and text: Please don't show this tour every time I enter Teamboard.
+Bullet and text: Please don't show this tutorial every time I enter Teamboard.
 
-User action: Push Start-button ->2., Push Skip-button ->Skips the whole tutorial.
+User actions: Push Start-button ->2., Push Skip-button ->Skips the whole tutorial.
 
 #### 2. Adding a new board
 
-Text: Lets start by adding your first board. You can add a board by clicking this button right here. So simple, aint it!
+Heading: Add board
 
-Buttons: Add board, Skip, Next
+Text: Lets start by adding your first board. You can add a board by pushing Add board-button. So simple, aint it!
 
-User action: Push Add board-button or next-button ->3.
+Buttons: Add board-button showing.
+
+User actions: Push Add board-button ->3.
 
 #### 3. Add new board view
 
-3.1 Text: Add a name for your board.
+Header: Create board: name it, create it!
 
-3.2 Text: You can refine if your board is private (only seen by you) or public (anyone can see it and use it).
+Text: You can choose to make your board private (only seen by you and members you've invited in) or public (anyone can see it, only members can use it).
 
-3.3 Text: Let's save your board!
-Buttons: Next, Save
+Remember to name your board before pushing Create-button.
+
+User actions: Writes board name. Push Add board-button ->4.
 
 #### 4. Entering board
 
-Text: Click board to enter in.
+Heading: You have a board, great job!
 
-Buttons: Skip, Next
+Picture of a boards actions.
+
+Text: Push board to enter in.
+
+User actions: Push board ->5. Push name of the board ->edit board. Push select board->selects board.
 
 #### 5. Adding a new ticket
 
+Heading: Welcome to your board!
+
 Text: Nice work! Now lets add a new ticket.
 
-Buttons: Skip, Next, Add ticket
+Buttons: Add ticket-button
+
+User actions: Push Add ticket-button -> 6.
 
 #### 6. Edit ticket view
 
-6.1 Text:You can change tickets color. Try it! 
+Header: Make your ticket!
 
+Text:You can change the color. Try it!
 
-6.2 Text:Give a nice short name for your ticket.
+Text:Give a nice short name for your ticket.
 
+Text:If you want you can add a description for your ticket.
 
-6.3 Text:If you want you can add a description for your ticket.
-
-
-6.4 Text: Ok, now you're ready to save the ticket.
+Text: Ok, now you're ready to save the ticket.
 
 Button: Save
 
-#### 7. 
+User actions: Push Save-button ->7. Push Cancel-button->leaves tutorial.
+
+#### 7. Adding a workflow template
+
+Text: Your board looks a little empty... Let's try this Workflow template to the background!
+
+Buttons: Skip, Next
+
+User actions: Push next ->8., push skip -> skips tutorial.
+
+#### 8. Adding the template
+
+Heading: Yeah!
+
+Text: Here's the button for workflow templates, push it!
+
+#### 9. Choosing template
+
+Heading: You are almost done!
+
+Text: Let's be agile, select this one and push Add.
+
+User actions: Push scrum-flow, push Add-button. ->10.
+
+#### 10. Snap grid
+
+Heading: Nice flow you got there!
+
+Text: If you want to make your tickets nicely snap in places, look for this "picture of snap-icon" icon. If you have any questions or ideas find this "user voice-icon" icon. Hope you enjoy your boards!
