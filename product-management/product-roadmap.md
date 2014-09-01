@@ -10,7 +10,7 @@
 * [Feedback integration](feature-feedback)
 * [Background image selector and example image](feature-workflow)
 * [Collapsing sidebar](feature-collapsing-sidebar)
-* Adding users to a board
+* [Adding users to a board](feature-board-user-management)
 * Scalability for more than 10,000 users
 * Support for localization
 * Notification for unsupported device
