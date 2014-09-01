@@ -22,7 +22,7 @@
 - [Workspace](concept-workspace)
 - [Workflow](concept-workflow)
 
-## Features
+## Features (for developers)
 
 - [Board](feature-board)
 - [Feedback](feature-feedback)
