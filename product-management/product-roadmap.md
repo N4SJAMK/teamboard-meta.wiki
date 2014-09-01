@@ -23,9 +23,11 @@
 * [Beginner tutorial](feature-tutorial)
 * [Filtering boards and tickets](feature-filters)
 * [Export/import](feature-export-import)
-* Fast invitation process
+* [User groups](feature-user-groups)
+* [Color picker](feature-color-picker)
 
 ## Version 0.4
 
-* [User groups](feature-user-groups)
-* [Color picker](feature-color-picker)
+* ???
+
+
