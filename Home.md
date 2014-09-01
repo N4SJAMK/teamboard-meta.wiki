@@ -17,7 +17,7 @@
 ## General concepts
 
 - [User](concept-user)
-- [Groups](concept-groups) (do this!)
+- [Groups](concept-groups)
 - [Board](concept-board)
 - [Workspace](concept-workspace)
 - [Workflow](concept-workflow)
