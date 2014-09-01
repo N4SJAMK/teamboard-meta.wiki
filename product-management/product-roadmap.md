@@ -15,6 +15,7 @@
 * Support for localization
 * Notification for unsupported device
 * Come up with a new name for Teamboard
+* Alerts!!
 
 ## Version 0.3
 
