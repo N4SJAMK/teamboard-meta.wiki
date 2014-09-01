@@ -89,34 +89,26 @@ User actions: Push Save-button ->7. Push Cancel-button->leaves tutorial.
 
 #### 7. Adding a workflow template
 
-Text: Your board looks a little empty... Let's try this Workflow template to the background!
+Heading: Add a background!
 
-Buttons: Skip, Next
+Text: Here's a button for workflow templates, push it!
 
-User actions: Push next ->8., push skip -> skips tutorial.
+User actions: Push workflow-icon->8.
 
-#### 8. Adding the template
-
-Heading: Yeah!
-
-Text: Here's the button for workflow templates, push it!
-
-User actions: Push workflow-icon->9.
-
-#### 9. Workflow templates view
+#### 8. Workflow templates view
 
 Heading: You are almost done!
 
-Text: Let's be agile, select this one and push Add.
+Text: Select a template and push Add.
 
-User actions: Push scrum-flow, push Add-button. ->10.
+User actions: Push template, push Add-button. ->9.
 
-#### 10. Snap grid
+#### 9. Snap grid
 
-Heading: Nice flow you got there!
+Heading: Great work!
 
-Text: If you want to make your tickets nicely snap in places, look for this "picture of snap-icon" icon. If you have any questions or ideas find this "user voice-icon" icon. Hope you enjoy your boards!
+Text: You can slide your tickets in any place you want on the screen. If you want to make your tickets nicely snap in places, look for this "picture of snap-icon" icon. If you have any questions or ideas find this "user voice-icon" icon. Hope you enjoy your boards!
 
-Buttons: End
+Buttons: End tutorial
 
 User actions: Push End-button ->tutorial ends.
