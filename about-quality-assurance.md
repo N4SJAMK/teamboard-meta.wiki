@@ -1,1 +1,1 @@
-Testing strategy
+# About quality assurance
