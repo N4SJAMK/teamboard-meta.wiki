@@ -4,7 +4,7 @@ This document is about the testing process of Teamboard reference product. Docum
 ## Methods
 **Stress testing**
 
-**Model-based acceptance testing**
+**Model-based acceptance testing**  
 Acceptance testing is executed on Teamboard's website in model-based fashion. Objectives of these tests are to verify the performance and functionality of the product before delivering it to end users.  
 
 Model-based testing works in a way that System Under Test (SUT) has an abstract model that represents it's wanted behavior. Abstract Test Cases are then derived from the model but they cannot be directly executed against the SUT, so there needs to be executable Test Cases derived from them. These Test Cases can be executed against the SUT and do the actual testing process.  
