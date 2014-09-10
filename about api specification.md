@@ -1,7 +1,7 @@
 # About API Specification
 
 This document is about the proposed API specification, that should be
-implemented after Q3.
+implemented after Q3. This is not final.
 
 ## Authentication
 ```
