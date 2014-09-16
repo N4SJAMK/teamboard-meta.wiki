@@ -10,7 +10,7 @@ Model-based testing is kind of like black box testing since the Test Cases are d
 
 ## Tools
 **Ixonos Visual Test**  
-Through collaboration with Ixonos, we have received a license for the Visual Test tool.  
+We have received a license for the Visual Test tool through collaboration with Ixonos.  
   
 IVT can be used to create page models from the views of Teamboard. Different views are for example Login screen, Workspace view and Add Board pop up window. First the page is appended and then the tool is used to automatically find the elements of the page. Elements can be inserted manually later on if something is missing or added afterwards. After page is created, methods are created scripted with Python which can be done by clicking the element and choosing desired action. For example click button or verify text.  
   
@@ -27,3 +27,4 @@ After all transitions have been defined, Model Graph can generate the tests auto
 There is a way to collect test data either automatically from the pages or insert it manually for later use in methods. Test data is saved in XML format.  
   
 **fMBT**  
+TBD
