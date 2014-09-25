@@ -15,7 +15,7 @@
 * Support for localization
 
 
-## Version 0.3
+## Version 0.3 - PROPOSED
 
 * [Workflows](feature-workflow)
 * [Beginner tutorial](feature-tutorial)
