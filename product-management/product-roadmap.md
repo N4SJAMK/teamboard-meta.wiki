@@ -27,6 +27,8 @@
 * Come up with a new name for Teamboard
 * Alerts!!
 
+> Give us feedback and propose new features!
+
 ## Version 0.4
 
 * ???
