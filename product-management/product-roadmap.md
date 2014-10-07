@@ -17,6 +17,7 @@
 
 ## Version 0.3
 
+* Integrate New Relic (application performance management)
 * Major user interface flow bug fixes
 * New fast login user flow
 * [Export/import](feature-export-import)
