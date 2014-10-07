@@ -1,4 +1,4 @@
-#Alerts and notifications
+#Alerts and Notifications
 Information that user should see while navigating through Teamboard.
 
 ##Alerts
@@ -11,4 +11,4 @@ Information that user should see while navigating through Teamboard.
 
 ##Notifications
 **Board view**  
-* If not owner/member of the board, tell user that moving tickets is temporary and won't be saved.  
+* If not owner/member of the board, tell user that moving tickets is temporary and won't be saved
