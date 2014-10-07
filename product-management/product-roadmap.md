@@ -15,19 +15,13 @@
 * Support for localization
 
 
-## Version 0.3 - PROPOSED
+## Version 0.3
 
-* [Workflows](feature-workflow)
-* [Beginner tutorial](feature-tutorial)
-* [Filtering boards and tickets](feature-filters)
+* Major user interface flow bug fixes
+* New fast login user flow
 * [Export/import](feature-export-import)
-* [User groups](feature-user-groups)
-* [Color picker](feature-color-picker)
-* Notification for unsupported device
 * Come up with a new name for Teamboard
-* Alerts!!
 
-> Give us feedback and propose new features!
 
 ## Version 0.4
 
