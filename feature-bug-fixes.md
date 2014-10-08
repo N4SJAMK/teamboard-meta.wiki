@@ -12,6 +12,7 @@ This is a list of bugs to be fixed. Please close the tickets and move the link u
 - [e-mail at Login screen not using cyrillic alphabet when Russian localization is selected](../../teamboard-feedback/issues/22)
 - [Background change is not working correctly](../../teamboard-feedback/issues/23)
 - [Backgroud select dialog should have a button "select" instead of "add"](../../teamboard-feedback/issues/24)
+- [When you edit ticket and press enter your ticket will be closed and changes are not saved.](../../teamboard-feedback/issues/25)
 
 ## Fixed bugs
 
