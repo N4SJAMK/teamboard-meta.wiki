@@ -13,6 +13,7 @@ This is a list of bugs to be fixed. Please close the tickets and move the link u
 - [Background change is not working correctly](../../teamboard-feedback/issues/23)
 - [Backgroud select dialog should have a button "select" instead of "add"](../../teamboard-feedback/issues/24)
 - [When you edit ticket and press enter your ticket will be closed and changes are not saved.](../../teamboard-feedback/issues/25)
+- [If you write a topic with scandic you will see some problems..](../../teamboard-feedback/issues/26)
 
 ## Fixed bugs
 
