@@ -38,5 +38,5 @@
 - [Board user management](feature-board-user-management)
 - [Alerts and notifications](alerts-notifications)
 - [New Relic integration](feature-new-relic)
-- [Guest users](feature-guest-user)
+- [Guest users](feature-guest-users)
 - [Sharing boards by url](feature-board-sharing)
