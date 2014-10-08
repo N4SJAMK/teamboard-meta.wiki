@@ -4,4 +4,4 @@ This is a list of bugs to be fixed. Please close the tickets and remove the link
 
 ## Bugs
 
-- [KALA](../teamboard-feedback/issues/34)
+- [KALA](../teamboard-feedback/issues/17)
