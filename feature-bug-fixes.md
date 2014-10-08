@@ -7,7 +7,11 @@ This is a list of bugs to be fixed. Please close the tickets and move the link u
 - [Liikuteltava tiketti jää välillä toisten taakse eikä tule päällimäiseksi](../../teamboard-feedback/issues/17)
 - [When working on a new board, user can see tickets from the previous board](../../teamboard-feedback/issues/18)
 - [Double cliking ticket on board opens and closes the ticket immediatly](../../teamboard-feedback/issues/19)
-- [Board users bugging](../../teamboard-feedback/issues/19)
+- [Board users bugging](../../teamboard-feedback/issues/20)
+- [Ticket activation if other covering it](../../teamboard-feedback/issues/21)
+- [e-mail at Login screen not using cyrillic alphabet when Russian localization is selected](../../teamboard-feedback/issues/22)
+- [Background change is not working correctly](../../teamboard-feedback/issues/23)
+- [Backgroud select dialog should have a button "select" instead of "add"](../../teamboard-feedback/issues/24)
 
 ## Fixed bugs
 
