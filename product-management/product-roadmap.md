@@ -17,9 +17,11 @@
 
 ## Version 0.3
 
-* Integrate New Relic (application performance management)
+* [Integrate New Relic](feature-new-relic)
 * Major user interface flow bug fixes
-* New fast login user flow
+* [Guest users](feature-guest-users)
+* Visible board (no more public/private)
+* [Sharing boards by url](feature-board-sharing)
 * [Export/import](feature-export-import)
 * Come up with a new name for Teamboard
 
