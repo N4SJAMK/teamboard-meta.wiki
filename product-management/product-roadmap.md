@@ -19,7 +19,7 @@
 
 * [Sharing boards by url](feature-board-sharing)
 * [Guest users](feature-guest-users)
-* Major user interface flow bug fixes
+* [Major user interface flow bug fixes](feature-bug-fixes)
 * Visible board (no more public/private)
 * [Integrate New Relic](feature-new-relic)
 * Come up with a new name for Teamboard
