@@ -17,13 +17,13 @@
 
 ## Version 0.3 (for Q4)
 
-* [Integrate New Relic](feature-new-relic)
-* Major user interface flow bug fixes
-* [Guest users](feature-guest-users)
-* Visible board (no more public/private)
 * [Sharing boards by url](feature-board-sharing)
-* [Export/import](feature-export-import)
+* [Guest users](feature-guest-users)
+* Major user interface flow bug fixes
+* Visible board (no more public/private)
+* [Integrate New Relic](feature-new-relic)
 * Come up with a new name for Teamboard
+* [Export/import](feature-export-import) (can we make it?)
 
 
 ## Version 0.4
