@@ -4,4 +4,4 @@ This is a list of bugs to be fixed. Please close the tickets and remove the link
 
 ## Bugs
 
-- [KALA](../../teamboard-feedback/issues/17)
+- [Liikuteltava tiketti jää välillä toisten taakse eikä tule päällimäiseksi](../../teamboard-feedback/issues/17)
