@@ -4,7 +4,7 @@
 
 * Basic funtionality for minimal valuable product
 
-## Version 0.2 (for Q3) - REVIEW
+## Version 0.2
 
 * [New interface solutions for selecting, moving and deleting tickets](about-design-guidelines)
 * [Feedback integration](feature-feedback)
@@ -15,7 +15,7 @@
 * Support for localization
 
 
-## Version 0.3
+## Version 0.3 (for Q4)
 
 * [Integrate New Relic](feature-new-relic)
 * Major user interface flow bug fixes
