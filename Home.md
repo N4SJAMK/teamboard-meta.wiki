@@ -40,3 +40,4 @@
 - [New Relic integration](feature-new-relic)
 - [Guest users](feature-guest-users)
 - [Sharing boards by url](feature-board-sharing)
+- [List of bugs to be fixed](feature-bug-fixes)
