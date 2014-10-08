@@ -41,3 +41,4 @@
 - [Guest users](feature-guest-users)
 - [Sharing boards by url](feature-board-sharing)
 - [List of bugs to be fixed](feature-bug-fixes)
+- [List of new ui features](feature-new-ui-features)
