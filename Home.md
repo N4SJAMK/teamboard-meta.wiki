@@ -16,6 +16,10 @@
 - [Business model canvas](product-business-model)
 - [Stakeholders](product-stakeholder-map)
 
+## Product Design
+
+- [Use Cases - UML](product-use-cases-diagram)
+
 ## General concepts
 
 - [User](concept-user)
