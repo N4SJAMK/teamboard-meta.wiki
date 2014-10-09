@@ -4,7 +4,7 @@
 
 - [About the product](about-product)
 - [About the technologies used](about-technologies)
-- [About the Teamboard architecture](about-architecture)
+- [About the architecture](about-architecture)
 - [About Agile methodologies](about-agile-methodologies)
 - [About the design guidelines](about-design-guidelines)
 - [About communication plan](about-communication-plan)
