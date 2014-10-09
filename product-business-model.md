@@ -1,0 +1,1 @@
+![Business Model Canvas Draft](https://www.lucidchart.com/publicSegments/view/5322e513-b2a0-49ba-a93c-01860a00da8d/image.jpeg)
