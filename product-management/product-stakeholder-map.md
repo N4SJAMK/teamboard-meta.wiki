@@ -28,7 +28,9 @@ This is a collection of several stakeholder which are connected to our product
 
 ### Common User
 
-* [User of competitor product](concept-competitors-product-user)
+* [Guest user](concept-guest-user)
+* [Power user](concept-power-user)
+* [User of competitor product]
 * [User who is working in the team]
 * [Individual User]
 * [Old User]
