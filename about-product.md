@@ -40,7 +40,4 @@ various business models.
 
 ![](https://www.dropbox.com/s/3oqgwesromzl2yk/01_bg_customer_Journey_canvas.png?dl=1)
 
-# In the future
-
-
 
