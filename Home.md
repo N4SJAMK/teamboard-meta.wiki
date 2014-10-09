@@ -13,6 +13,7 @@
 
 - [Roadmap](product-roadmap)
 - [Business goals](product-business-goals)
+- [Business model canvas](product-business-model)
 - [Stakeholders](product-stakeholder-map)
 
 ## General concepts
