@@ -21,17 +21,11 @@ _"Forgot your password?" link is missing._
 ##Notifications
 **Board view**  
 * If not owner/member of the board, tell user that moving tickets is temporary and won't be saved
+* If not owner/member of the board, there should NOT be add ticket-button. 
+* Notification should come straight when entering board.
 
-> Header: Notification 
+> Header: Notification/ Notice 
 
-> Text: When not being owner/member of this board, moving tickets is temporary and will not be saved.
+> Text: When not being owner/member of this board, moving tickets is temporary and will not be saved. Please request owner to join board and start making tickets.
 
-_Could this be a alert-box with button "Continue" or "Ok" etc.?_
-
-* If not owner/member of the board, when pushing add ticket, should come alert. 
-
-> Header: Notification 
-
-> Text:Only owner/member of this board can make tickets. Please ask owner to join board.
-
-_now, there should be button "send invitation" so joining board would be easy and user would not quit._
+_Now, there should be a buttons "just watch" and "request to join" so joining board would be easy and user would not quit._
