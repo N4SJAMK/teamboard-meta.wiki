@@ -26,7 +26,6 @@
 - [Groups](concept-groups)
 - [Board](concept-board)
 - [Workspace](concept-workspace)
-- [Workflow](concept-workflow)
 
 ## Features (for developers)
 
