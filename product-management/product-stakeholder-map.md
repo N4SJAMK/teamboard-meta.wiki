@@ -32,8 +32,19 @@ Age: 10
 
 Wallace is a young student at elementary school. He has been introduced to entry level brainstorming tools like mind maps. His school bought tablets to all of the classrooms and so that the students can use simple web tools for their school work.
 
-###
+### Jenny Porter
+
+Occupation: Social network marketing
+Age: 25
+
+Always online and reachable on social networks. On working hours she spends her time on social network marketing and on her spare time she stays connected with her friends from all over the world.
+
 ### Evelyn Holmes
+
+Occupation: Retired person
+Age: 67
+
+Evelyn is retired person who is really active member of various senior communities and societies. She just bought a tablet and tries to keep up with the technology.
 
 ## Who are the closest ones?
 
