@@ -37,6 +37,8 @@ Heading: Add board
 
 Text: Lets start by adding your first board. You can add a board by pushing Add board-button. So simple, aint it!
 
+Text: You can think of a board as your brainstorming area. Make it, share it, and start brainstorming with tickets!
+
 Buttons: Add board-button showing.
 
 User actions: Push Add board-button ->3.
