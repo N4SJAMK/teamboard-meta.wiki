@@ -1,0 +1,1 @@
+https://github.com/N4SJAMK/teamboard-meta/wiki
