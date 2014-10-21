@@ -54,4 +54,4 @@
 - [Guest User Account Managment](feature-guest-user-account-management)
 - [Commenting System](feature-ticket-commenting-system)
 - [Event Log](feature-event-log)
-- [User Friendly Error Handling](feature-user-friendly-error-message)
+- [User Friendly Error Handling](feature-user-friendly-error-message) - [Issue #123](../issues/123)
