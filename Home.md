@@ -39,7 +39,7 @@
 - [Workflows](feature-workflow)
 - [Beginner tutorial](feature-tutorial)
 - [Color picker](feature-color-picker)
-- [User groups](feature-user-groups)
+- [OBSOLOTE-User groups](feature-user-groups)
 - [Board user management](feature-board-user-management)
 - [Alerts and notifications](alerts-notifications)
 - [New Relic integration](feature-new-relic)
