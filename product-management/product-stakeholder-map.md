@@ -18,6 +18,13 @@ Age: 48
 
 Arranges community development sessions once per month where she uses various kind of web applications and traditional tools.
 
+### Peter Morrison
+
+Occupation: Senior application specialist
+Age: 44
+
+Works in a company which uses various web application tools to enhance productivity. Sometimes these tools can be hard to get used to since **Peter is color blind**. Travels a lot for his work and prefer tablet and smartphone.
+
 ### Evelyn Holmes
 ###
 
