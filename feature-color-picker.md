@@ -7,6 +7,6 @@ Here's a draft about upcoming color picker feature:
 
 ## Color picker
 
-- User should be able to pick colors for his tickets
-- User should be able to name these colors
-- User should be able to save a few default colors
+- As a Power User I would like to be able to select default colors ticket on the selected board
+- As a Power User I would like to be able to set names for the colors
+- As a Power User I would like to be able to select pre-defined themes 
