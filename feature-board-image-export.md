@@ -1,10 +1,7 @@
-# Feature: Board Export/Import
+# Feature: Board Image Export
 
 ## Export
 
-- User should be able to export the data out of the application. .txt .pdf .cvs ...
+- User should be able to export the image of the current view. Web png and printable pdf
 
-## Import
-
-- ???
 
