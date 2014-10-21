@@ -19,12 +19,10 @@
 
 
 * [Major user interface flow bug fixes](feature-bug-fixes)
-
 * [Sharing boards by url](feature-board-sharing)
 * [Guest users](feature-guest-users)
 * [Guest Interface]
 * [Power User Interface]
-
 * [Integrate New Relic](feature-new-relic)
 * Come up with a new name for Teamboard
 * [Ticket Export ](feature-export-import) 
@@ -32,8 +30,7 @@
 * [Landing Page]
 * [Account Management]
 * [Commenting System]
-* 
-* 
+
 
 
 ## Version 0.4
