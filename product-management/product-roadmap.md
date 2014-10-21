@@ -21,18 +21,19 @@
 * [Major user interface flow bug fixes](feature-bug-fixes)
 * [Sharing boards by url](feature-board-sharing)
 * [Guest users](feature-guest-users)
-* [Guest Interface]
-* [Power User Interface]
-* [Ticket Life Cycle]
+* [Guest Interface](feature-guest-interface)
+* [Power User Interface](feature-power-user-interface)
+* [Ticket Life Cycle](feature-ticket-life-cycle)
 * [Integrate New Relic](feature-new-relic)
 * [a new brand name for Teamboard] (about-product-names)
 * [Ticket Export ](feature-export-import) 
-* [Board Image Export]
-* [Landing Page]
-* [Account Management]
-* [Commenting System]
-* [Event Log]
-* [User Friendly Error Handling]
+* [Board Image Export](feature-board-image-export)
+* [Landing Page](feature-landing-page)
+* [Power User Account Management](feature-power-user-account-management)
+* [Guest User Account Managment](feature-guest-user-account-management)
+* [Commenting System](feature-ticket-commenting-system)
+* [Event Log](feature-event-log)
+* [User Friendly Error Handling](feature-user-friendly-error-message)
 
 
 
