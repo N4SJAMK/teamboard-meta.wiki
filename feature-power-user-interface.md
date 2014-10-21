@@ -1,8 +1,8 @@
 Power User has two intefaces:
 
 
-[Workspace View](about-workspace-view)
-[Board View](about-board-view)
+* [Workspace View](about-workspace-view)
+* [Board View](about-board-view)
 
 
 User Story Proposals:
