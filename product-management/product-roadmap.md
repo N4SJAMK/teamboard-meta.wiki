@@ -25,6 +25,13 @@
 * [Integrate New Relic](feature-new-relic)
 * Come up with a new name for Teamboard
 * [Export/import](feature-export-import) (can we make it?)
+* [Tutorial]
+* [Landing Page]
+* [Account Management]
+* [Service Admin Panel]
+* [Commenting System]
+* [Idea Shooter]
+* [Ticket Copy]
 
 
 ## Version 0.4
