@@ -50,3 +50,4 @@
 - [Ticket Life Cycle](feature-ticket-life-cycle)
 - [Ticket Export ](feature-export-import)
 - [Board Image Export](feature-board-image-export)
+- [Landing Page](feature-landing-page)
