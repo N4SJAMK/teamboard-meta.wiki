@@ -25,8 +25,15 @@ Age: 44
 
 Works in a company which uses various web application tools to enhance productivity. Sometimes these tools can be hard to get used to since **Peter is color blind**. Travels a lot for his work and prefer tablet and smartphone.
 
-### Evelyn Holmes
+### Wallace Coleman
+
+Occupation: Elementary school student
+Age: 10
+
+Wallace is a young student at elementary school. He has been introduced to entry level brainstorming tools like mind maps. His school bought tablets to all of the classrooms and so that the students can use simple web tools for their school work.
+
 ###
+### Evelyn Holmes
 
 ## Who are the closest ones?
 
