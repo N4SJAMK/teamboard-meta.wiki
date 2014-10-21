@@ -3,4 +3,4 @@
 - User should be able to get simple and indicating error messages
 
 
-## Feature on issue tracker: [issue34](issues/21)
+## Feature on issue tracker: [issue34](../issues/123)
