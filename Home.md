@@ -22,8 +22,8 @@
 
 ## General concepts
 
-- [User](concept-user)
-- [Groups](concept-groups)
+- [Guest User](concept-guest-user)
+- [Power User](concept-power-user)
 - [Board](concept-board)
 - [Workspace](concept-workspace)
 
