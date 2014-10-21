@@ -23,6 +23,7 @@
 * [Guest users](feature-guest-users)
 * [Guest Interface]
 * [Power User Interface]
+* [Ticket Life Cycle]
 * [Integrate New Relic](feature-new-relic)
 * Come up with a new name for Teamboard
 * [Ticket Export ](feature-export-import) 
