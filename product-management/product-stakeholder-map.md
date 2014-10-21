@@ -2,7 +2,24 @@
 
 This is a collection of several stakeholder which are connected to our product
 
+## Focus customers
 
+### Dave Lawson
+
+Occupation: Service designer, coach
+Age: 32
+
+Natural-born leader, full of passion and charisma. Inspiring others to achieve goals. Guiding others to work together to improve themselves and their community.
+
+### Tracy Reeds 
+
+Occupation: Kindergarden Director, community coach
+Age: 48
+
+Arranges community development sessions once per month where she uses various kind of web applications and traditional tools.
+
+### Evelyn Holmes
+###
 
 ## Who are the closest ones?
 
