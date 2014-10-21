@@ -30,6 +30,7 @@
 * [Landing Page]
 * [Account Management]
 * [Commenting System]
+* [User Friendly Error Handling]
 
 
 
