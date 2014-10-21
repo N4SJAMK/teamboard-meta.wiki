@@ -24,6 +24,7 @@
 * [New user interface features](feature-new-ui-features)
 * [Guest Interface]
 * [Power User Interface]
+
 * [Integrate New Relic](feature-new-relic)
 * Come up with a new name for Teamboard
 * [Export/import](feature-export-import) (can we make it?)
