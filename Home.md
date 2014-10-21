@@ -39,7 +39,7 @@
 - [Beginner tutorial](feature-tutorial)
 - [Color picker](feature-color-picker)
 - [OBSOLETE-User groups](feature-user-groups)
-- [OBSOLETE?-Board user management](feature-board-user-management)
+- [OBSOLETE-Board user management](feature-board-user-management)
 - [Alerts and notifications](alerts-notifications)
 - [New Relic integration](feature-new-relic)
 - [Guest Interface](feature-guest-interface)
