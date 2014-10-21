@@ -24,9 +24,11 @@
 * [Guest users](feature-guest-users)
 * [Guest Interface]
 * [Power User Interface]
+
 * [Integrate New Relic](feature-new-relic)
 * Come up with a new name for Teamboard
 * [Ticket Export ](feature-export-import) 
+* [Board Image Export]
 * [Landing Page]
 * [Account Management]
 * [Commenting System]
