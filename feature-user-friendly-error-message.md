@@ -3,4 +3,4 @@
 - User should be able to get simple and indicating error messages
 
 
-** Link to the** [issue](issues/21)
+**Link to the [issue](issues/21)**
