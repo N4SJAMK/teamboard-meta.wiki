@@ -25,7 +25,7 @@
 * [Power User Interface]
 * [Ticket Life Cycle]
 * [Integrate New Relic](feature-new-relic)
-* Come up with a new name for Teamboard(about-product-names)
+* [a new brand name for Teamboard] (about-product-names)
 * [Ticket Export ](feature-export-import) 
 * [Board Image Export]
 * [Landing Page]
