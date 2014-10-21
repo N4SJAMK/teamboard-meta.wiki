@@ -51,3 +51,7 @@
 - [Ticket Export ](feature-export-import)
 - [Board Image Export](feature-board-image-export)
 - [Landing Page](feature-landing-page)
+- [Guest User Account Managment](feature-guest-user-account-management)
+- [Commenting System](feature-ticket-commenting-system)
+- [Event Log](feature-event-log)
+- [User Friendly Error Handling](feature-user-friendly-error-message)
