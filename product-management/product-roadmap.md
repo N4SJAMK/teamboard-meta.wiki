@@ -22,6 +22,8 @@
 * [Major user interface flow bug fixes](feature-bug-fixes)
 * Visible board (no more public/private)
 * [New user interface features](feature-new-ui-features)
+* [Guest Interface]
+* [Power User Interface]
 * [Integrate New Relic](feature-new-relic)
 * Come up with a new name for Teamboard
 * [Export/import](feature-export-import) (can we make it?)
