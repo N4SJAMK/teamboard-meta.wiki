@@ -34,7 +34,6 @@
 - [Workspace](feature-workspace)
 - [Authentication](feature-authentication)
 - [Administration](feature-administration)
-- [Export & Import](feature-export-import)
 - [Localization](feature-localization)
 - [Workflows](feature-workflow)
 - [Beginner tutorial](feature-tutorial)
