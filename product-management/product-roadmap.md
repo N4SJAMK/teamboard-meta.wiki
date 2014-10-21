@@ -31,6 +31,7 @@
 * [Landing Page]
 * [Account Management]
 * [Commenting System]
+* [Event Log]
 * [User Friendly Error Handling]
 
 
