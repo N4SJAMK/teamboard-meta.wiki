@@ -48,4 +48,5 @@
 - [List of bugs to be fixed](feature-bug-fixes)
 - [List of new ui features](feature-new-ui-features)
 - [Ticket Life Cycle](feature-ticket-life-cycle)
-- [Ticket Export ](feature-export-import) 
+- [Ticket Export ](feature-export-import)
+- [Board Image Export](feature-board-image-export)
