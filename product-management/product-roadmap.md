@@ -17,27 +17,29 @@
 
 ## Version 0.3 (for Q4)
 
+
+* [Major user interface flow bug fixes](feature-bug-fixes)
+
 * [Sharing boards by url](feature-board-sharing)
 * [Guest users](feature-guest-users)
-* [Major user interface flow bug fixes](feature-bug-fixes)
-* Visible board (no more public/private)
-* [New user interface features](feature-new-ui-features)
 * [Guest Interface]
 * [Power User Interface]
-
 * [Integrate New Relic](feature-new-relic)
 * Come up with a new name for Teamboard
-* [Export/import](feature-export-import) (can we make it?)
-* [Tutorial]
+* [Ticket Export ](feature-export-import) 
 * [Landing Page]
 * [Account Management]
-* [Service Admin Panel]
 * [Commenting System]
-* [Idea Shooter]
-* [Ticket Copy]
+* 
+* 
 
 
 ## Version 0.4
 
+* [Tutorial]
+* [Idea Shooter]
+* [Service Admin Panel]
+* [Ticket Copy]
+* [import]
 * ???
 
