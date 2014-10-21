@@ -35,6 +35,7 @@
 
 ## Version 0.4
 
+* [Service Level Indicator]
 * [Tutorial]
 * [Idea Shooter]
 * [Service Admin Panel]
