@@ -1,4 +1,22 @@
-Proposals and already existing brands
+# Latest:
+
+
+
+* nSpired
+* nSpiration
+* IDUS 
+* nspiracer
+* nspirator
+* spiraboard
+* boardit
+* plankku / plankut
+* innodock
+* pulledboard
+* contriboard
+
+
+
+## Old Proposals and already existing brands
 
 
 * Taulu
