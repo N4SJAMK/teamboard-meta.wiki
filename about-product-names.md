@@ -1,4 +1,4 @@
-# Latest:
+# Latest proposals:
 
 
 
@@ -9,11 +9,11 @@
 * nspirator
 * spiraboard
 * boardit
-* plankku / plankut
+* plankku / plankut -in use
 * innodock
 * pulledboard
 * contriboard
-* mindroom
+* mindroom - in use
 
 ## New ones
 
