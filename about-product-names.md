@@ -15,6 +15,10 @@
 * contriboard
 * mindroom
 
+## New ones
+
+* inspify
+* nspify
 
 
 ## Old Proposals and already existing brands
