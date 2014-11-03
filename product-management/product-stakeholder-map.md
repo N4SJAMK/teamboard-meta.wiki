@@ -4,6 +4,8 @@ This is a collection of several stakeholder which are connected to our product
 
 ## Focus customers
 
+![Stakeholder cards](https://www.dropbox.com/s/nz7cxju2ueliqt6/cards.png?dl=1)
+
 ### Dave Lawson
 
 Occupation: Service designer, coach
