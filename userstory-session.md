@@ -16,6 +16,7 @@
 
 ##User Storyjen ohjeet
 
-User Storyissä Who-What-Why periaate, eli esimerkiksi: As a SCRUM MASTER I would like to EXPORT MY TICKETS so I can ARCHIVE THEM FOR LATER USE.
+User Storyissä Who-What-Why periaate, eli esimerkiksi:
+As a SCRUM MASTER I would like to EXPORT MY TICKETS so I can ARCHIVE THEM FOR LATER USE.
 
 User Storyjä olisi hyvä ajatella esim. Helin suunnittelemien focus-ihmisten näkökulmasta: https://github.com/N4SJAMK/teamboard-meta/wiki/product-stakeholder-map
