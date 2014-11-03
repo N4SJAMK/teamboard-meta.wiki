@@ -16,9 +16,9 @@
 
 ##User Storyjen ohjeet
 
-User Storyissä Who-What-Why periaate, eli esimerkiksi:
+User Storyissä **Who-What-Why** periaate, eli esimerkiksi:
 - As a **scrum master** I would like to **export my tickets** so I can **archive them for later use**
-- As a UX TEAM MEMBER I would like the board to HAVE NICE COLORS to INDICATE THINGS
-- As a X I would like to Y so I can Z
+- As a **ux team member** I would like the board to **have nice colors** to **indicate different things**
+- As a **X** I would like to **Y** so I can **Z**
 
 User Storyjä olisi hyvä ajatella esim. Helin suunnittelemien focus-ihmisten näkökulmasta: https://github.com/N4SJAMK/teamboard-meta/wiki/product-stakeholder-map
