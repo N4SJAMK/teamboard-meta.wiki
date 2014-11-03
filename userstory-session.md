@@ -1,7 +1,7 @@
 User story-session ohjeistus:
 
-1) Mene githubiin teamboard-meta repon issuetrackeriin: https://github.com/N4SJAMK/teamboard-meta/issues
-2) Kirjoita vähintään pari user storyä seuraavista featureista issueiksi. Mitä enempi sitä parempi, ja villitkin näkökulmat on hyödyllisiä.
+- Mene githubiin teamboard-meta repon issuetrackeriin: https://github.com/N4SJAMK/teamboard-meta/issues
+- Kirjoita vähintään pari user storyä seuraavista featureista issueiksi. Mitä enempi sitä parempi, ja villitkin näkökulmat on hyödyllisiä.
    - Guest käyttäjän käyttökokemus
    - Power käyttäjän käyttökokemus
    - Lautojen jakaminen
@@ -12,7 +12,7 @@ User story-session ohjeistus:
    - Event log
    - Käyttäjäystävälliset virheviestit
    - Joku muu feature?
-3) Aseta luomillesi issueille USER STORY DRAFT -label jotta ne erottuvat
+- Aseta luomillesi issueille USER STORY DRAFT -label jotta ne erottuvat
 
 User Storyjen ohjeet:
 
