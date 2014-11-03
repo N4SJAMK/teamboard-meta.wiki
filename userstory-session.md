@@ -1,4 +1,4 @@
-User story-session ohjeistus:
+# User story-session ohjeistus
 
 - Mene githubiin teamboard-meta repon issuetrackeriin: https://github.com/N4SJAMK/teamboard-meta/issues
 - Kirjoita vähintään pari user storyä seuraavista featureista issueiksi. Mitä enempi sitä parempi, ja villitkin näkökulmat on hyödyllisiä.
@@ -14,7 +14,7 @@ User story-session ohjeistus:
    - Joku muu feature?
 - Aseta luomillesi issueille USER STORY DRAFT -label jotta ne erottuvat
 
-**User Storyjen ohjeet:**
+##User Storyjen ohjeet
 
 User Storyissä Who-What-Why periaate, eli esimerkiksi: As a SCRUM MASTER I would like to EXPORT MY TICKETS so I can ARCHIVE THEM FOR LATER USE.
 
