@@ -14,7 +14,7 @@ User story-session ohjeistus:
    - Joku muu feature?
 - Aseta luomillesi issueille USER STORY DRAFT -label jotta ne erottuvat
 
-User Storyjen ohjeet:
+**User Storyjen ohjeet:**
 
 User Storyissä Who-What-Why periaate, eli esimerkiksi: As a SCRUM MASTER I would like to EXPORT MY TICKETS so I can ARCHIVE THEM FOR LATER USE.
 
