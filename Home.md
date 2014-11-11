@@ -1,4 +1,4 @@
-![](https://dl.dropboxusercontent.com/s/8rncjz28o2k5d54/product_logo_black.png)
+![](https://www.dropbox.com/s/9rhwampfpc7zgsm/contriboard_logo_black.png?dl=1)
 
 ## About
 
