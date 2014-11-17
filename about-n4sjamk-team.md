@@ -1,4 +1,4 @@
 Hey !
 
 
-Please look at pages at: n4sjamk.github.io
+Please look at pages at: http://n4sjamk.github.io
