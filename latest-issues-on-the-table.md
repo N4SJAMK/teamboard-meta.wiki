@@ -3,6 +3,8 @@
 
 We have to take care of several issues before next demonstration day at Q4
 
+Let's move those items as git issues after discussion tomorrow... 
+
 * Fix Feedback icon to "Feedback" instead of question mark
 * Commenting engine + Ui implementation
 * New Landing Page for Contriboard product
