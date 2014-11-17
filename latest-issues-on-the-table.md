@@ -14,6 +14,8 @@ Let's move those items as git issues after discussion tomorrow...
 * New Tool Dock +  ticket creation process
 * Test environment deployment
 * Contriboard name update for product pages and wikis
+* Test environment description
+* Strategy for subcontractor work 2015 :)
 
 Demostrations:
 
