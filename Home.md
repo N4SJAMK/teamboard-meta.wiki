@@ -34,6 +34,8 @@
 
 - [List of bugs to be fixed](feature-bug-fixes)
 - [List of new ui features](feature-new-ui-features)
+- [List of Issues to be solved](latest-issues-on-the-table)
+
 
 ## Features (for developers)
 
