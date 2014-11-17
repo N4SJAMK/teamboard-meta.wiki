@@ -2,6 +2,7 @@
 
 ## About
 
+
 - [About the product](about-product)
 - [About the technologies used](about-technologies)
 - [About the architecture](about-architecture)
@@ -9,6 +10,7 @@
 - [About the design guidelines](about-design-guidelines)
 - [About communication plan](about-communication-plan)
 - [About feedback process](feedback-process)
+- [About the team behind Contriboard](about-n4sjamk-team)
 
 ## Business
 
