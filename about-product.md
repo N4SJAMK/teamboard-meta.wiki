@@ -3,13 +3,13 @@
 This document is about the reference product that is developed through our
 reference environment in order to evaluate our workflow and tool choices.
 
-Teamboard is an open source realtime collaboration tool for teams. It targets
+Contriboard is an open source realtime collaboration tool for teams. It targets
 primarily tablet and desktop users to enable all team members to participate.
-Teamboard is being developed with modern technologies and a workflow that allows
+Contriboard is being developed with modern technologies and a workflow that allows
 for rapid deployment and shipping.
 
 This document touches briefly on the history of this product and the need for an
-updated version: *Teamboard*. Teamboard is the reference product chosen to be
+updated version: *Contriboard*. Contriboard is the reference product chosen to be
 run against our reference development environment. The work is done for research
 purposes in JAMK University of Applied Sciences.
 
