@@ -1,6 +1,6 @@
 # About the technologies used
 
-Teamboard is separated into three distinct components:
+Contriboard is separated into three distinct components:
 
 - A web-based client
 - A RESTful API
