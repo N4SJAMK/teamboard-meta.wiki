@@ -1,8 +1,8 @@
 # About Agile methodologies
 
-Teamboard team implements Agile methods for its workflow and project management. Workflow is adapted from [Scaled Agile Framework](http://scaledagileframework.com/)
+Contriboard team implements Agile methods for its workflow and project management. Workflow is adapted from [Scaled Agile Framework](http://scaledagileframework.com/)
 
-[See this Teamboard Workflow tutorial](tutorial-teamboard-workflow) for more detailed example of our workflow.
+[See this Contriboard Workflow tutorial](tutorial-teamboard-workflow) for more detailed example of our workflow.
 
 ![](http://scalingsoftwareagilityblog.com/wp-content/uploads/2008/08/bigpicture1a.jpg)
 
