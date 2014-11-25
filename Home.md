@@ -1,6 +1,6 @@
 ![](https://www.dropbox.com/s/9rhwampfpc7zgsm/contriboard_logo_black.png?dl=1)
 
-As you may have noticed we have changed our name from Teamboard to Contriboard. This is because Teamboard is a taken name and cannot be licensed. Some of our repositories will still go with the name teamboard so bear with us.
+As you may have noticed we have changed our name from Teamboard to Contriboard. This is because Teamboard is a taken name and cannot be licensed. Some of our repositories will still go with the name Teamboard so bear with us.
 
 ## About
 
