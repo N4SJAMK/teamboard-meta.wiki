@@ -18,7 +18,7 @@ Which are the choices?
 ## Have competitive authentication integration
 As a business owner I see several ecosystem which are feasible to integrate our product with.
 
-## Reach 10% market share from market of teamboard kind of products
+## Reach 10% market share from market of Contriboard kind of products
 
 TBD
 
