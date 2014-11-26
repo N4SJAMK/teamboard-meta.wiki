@@ -1,4 +1,4 @@
-Teamboard design guidelines.
+Contriboard design guidelines.
 
 ## Logo
 
@@ -6,11 +6,11 @@ Teamboard design guidelines.
 
 "Reference product for N4S": Lato Regular
 
-"Teamboard": Lobster Regular
+"Contriboard": Lobster Regular
 
 ### App icon
 
-Icon next to product name is separated from each other into the app icon. Icon itself simply captures the essence of the Teamboard.
+Icon next to product name is separated from each other into the app icon. Icon itself simply captures the essence of the Contriboard.
 
 ![icon](https://www.dropbox.com/s/7q4qvih0vfttby9/app_icon_example.png?dl=1)
 
@@ -35,7 +35,7 @@ _Icon is designed with 90 percent corners. iOS automatically applies a mask that
 13. #656565
 
 ## Fonts
-Lato ("Summer" in Polish) is a sanserif typeface family. It is used everywhere in the Teamboard because we love Poland and we love summer! It is also easy-to-read font, serious with a hint of funny roundness.
+Lato ("Summer" in Polish) is a sanserif typeface family. It is used everywhere in the Contriboard because we love Poland and we love summer! It is also easy-to-read font, serious with a hint of funny roundness.
 
 [Fontsquirrel: Lato](http://www.fontsquirrel.com/fonts/lato)
 
@@ -47,7 +47,7 @@ Font making appearance at the logo is Lobster Regular. Font has a long body with
 
 ## Icons
 
-Teamboard is using Font Awesome that supplies scalable vector icons which can be customized easily.
+Contriboard is using Font Awesome that supplies scalable vector icons which can be customized easily.
 
 [Font Awesome](http://fortawesome.github.io/Font-Awesome/icons/)
 
@@ -59,7 +59,7 @@ There could be something more than just a registration.
 ![login/register buttons](https://www.dropbox.com/s/2uba63tcfm66wgy/signin_register_buttons_example.png?dl=1)
 
 ## Sidebar
-Includes Teamboard logo, the navigation on boards and log out-button.
+Includes Contriboard logo, the navigation on boards and log out-button.
 
 background #221A26
 
@@ -121,7 +121,7 @@ _Picture of a view that opens after registering or signing in. Workspace is empt
 
 ### Get started -introduction
 
-After registration user could need guidance how Teamboard works.
+After registration user could need guidance how Contriboard works.
 
 ### Creating board
 By pushing "Add board"-button.
