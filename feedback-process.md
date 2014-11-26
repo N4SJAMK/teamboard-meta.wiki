@@ -2,7 +2,7 @@
 
 Our current feedback process goes somehow like this:
 
-- User gives a feedback or creates a bug report through a UserVoice feedback widget in the Teamboard
+- User gives a feedback or creates a bug report through a UserVoice feedback widget in the Contriboard
 - This creates a new ticket in the UserVoice service which can be interacted with in the admin panel
 - Zapier takes the ticket, converts it to a Github issue with the chosen properties (label, milestone etc) and sends the issue to Github
 - The issue goes to our feedback repository 'teamboard-feedback'
@@ -12,6 +12,6 @@ Zapier has a lot of options to choose. We can (and should) for example filter th
 # Integrations
 
 ## Flowdock integration
-Teamboard feedback (UserVoice) is integrated with our team chat Flowdock. This integration enables more rapid actions with incoming feedback and makes feedback more transparent to all team members.
+Contriboard feedback (UserVoice) is integrated with our team chat Flowdock. This integration enables more rapid actions with incoming feedback and makes feedback more transparent to all team members.
 
 ![](https://docs.google.com/drawings/d/1hEtgYKqaTL65qe92xEswypDDJXRkjqx61qM9A9he4E0/pub?w=803&h=877)
