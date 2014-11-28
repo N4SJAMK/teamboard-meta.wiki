@@ -6,6 +6,8 @@
 ### teamboard-client
 Your basic Angular application with IScroll and Greensock for dragging and
 stuff.
+- The user joins a `room` using `teamboard-io` when entering a `board`.
+- This `room` is used by `teamboard-io` to determine who to send events to.
 - There is some work done on splitting the client into modules, as some deem is
   the 'angular'-way, however that stuff is still in its infancy.
 - Is served from a single `nginx` server, the client then connects to access
