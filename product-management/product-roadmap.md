@@ -17,28 +17,29 @@
 
 ## Version 0.3 (for Q4)
 
-
-* [Major user interface flow bug fixes](feature-bug-fixes)
 * [Sharing boards by url](feature-board-sharing)
 * [Guest users](feature-guest-users)
 * [Guest Interface](feature-guest-interface)
 * [Power User Interface](feature-power-user-interface)
-* [Ticket Life Cycle](feature-ticket-life-cycle)
 * [Integrate New Relic](feature-new-relic)
 * [a new brand name for Teamboard] (about-product-names)
-* [Ticket Export ](feature-export-import) 
-* [Board Image Export](feature-board-image-export)
 * [Landing Page](feature-landing-page)
-* [Power User Account Management](feature-power-user-account-management)
-* [Guest User Account Managment](feature-guest-user-account-management)
-* [Commenting System](feature-ticket-commenting-system)
+
+
+Not-so-finished:
+
+* [Ticket Export ](feature-export-import) 
+* [Major user interface flow bug fixes](feature-bug-fixes)
 * [Event Log](feature-event-log)
 * [User Friendly Error Handling](feature-user-friendly-error-message)
-
-
+* [Commenting System](feature-ticket-commenting-system)
 
 ## Version 0.4
 
+* [Board Image Export](feature-board-image-export)
+* [Ticket Life Cycle](feature-ticket-life-cycle)
+* [Power User Account Management](feature-power-user-account-management)
+* [Guest User Account Managment](feature-guest-user-account-management)
 * [Service Level Indicator]
 * [Tutorial]
 * [Idea Shooter]
