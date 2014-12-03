@@ -21,9 +21,6 @@ As you may have noticed we have changed our name from Teamboard to Contriboard. 
 - [Business model canvas](product-business-model)
 - [Stakeholders](product-stakeholder-map)
 
-## Product Design
-
-- [Use Cases - UML](product-use-cases-diagram)
 
 ## General concepts
 
