@@ -12,6 +12,9 @@
       - Tickets from Review & Done are handled in the biweekly meeting session. Tickets that are deemed ‘complete’ are then removed from the board (closed). Tickets can be reviewed (and should be) even during the sprint.
 - Biweekly meeting session (15 minutes, standing up or whatever)
    - Explain your problems and stuff you might’ve faced during the week, what have you done and are doing
+      - What have you done
+      - What will you do next
+      - Any problems?
 
 ## Job Stories instead of User Stories
 - Tickets / Tasks are made from them in biweekly Planning sessions
