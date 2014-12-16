@@ -14,18 +14,24 @@
    - Explain your problems and stuff you might’ve faced during the week
 
 ## Job Stories instead of User Stories
-Tickets / Tasks are made from them in bi weekly Planning sessions
-Explain?? How do they differ from user stories
-Job stories are made from data gathered from sd/ux iterations
-How do these iterations work, do they run alongisde our scrum iterations? What do these iterations do? Do they differ from basic scrum?
+- Tickets / Tasks are made from them in bi weekly Planning sessions
+   - Explain?? How do they differ from user stories
+- Job stories are made from data gathered from sd/ux iterations
+   - How do these iterations work, do they run alongisde our scrum iterations? What do these iterations do? Do they differ from basic scrum?
 
-Responsibilities
-Who is responsible and for what, how is work organized: here need commentsand improvments
-Management
-Paavo??
-Service Design / UX / Graphic Design
-Heli, Paavo ??
-Operations / Administration
-Jarmo, Henri, Tero
-Development
-Teemu, Janne, Paavo, Taneli ??
+## Responsibilities
+- Who is responsible and for what, how is work organized: here need commentsand improvments
+*Management*
+- Paavo??
+*Service Design / UX / Graphic Design*
+- Heli
+- Paavo
+*Operations / Administration*
+- Jarmo
+- Henri
+- Tero
+*Development*
+- Teemu
+- Janne
+- Paavo
+- Taneli ??
