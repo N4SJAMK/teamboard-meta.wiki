@@ -21,16 +21,19 @@
 
 ## Responsibilities
 - Who is responsible and for what, how is work organized: here need commentsand improvments
-*Management*
+Management
 - Paavo??
-*Service Design / UX / Graphic Design*
+
+Service Design / UX / Graphic Design
 - Heli
 - Paavo
-*Operations / Administration*
+
+Operations / Administration
 - Jarmo
 - Henri
 - Tero
-*Development*
+
+Development
 - Teemu
 - Janne
 - Paavo
