@@ -9,12 +9,12 @@
    - Person responsible is assigned during the Planning session for each task / ticket, so that there will be no questions
    - ZenHub or Trello? ZenHub is fine (GitHub integration)
    - Backlog, Doing, Review, Done
-      - Tickets from Review & Done are handled in the bi-weekly meeting session. Tickets that are deemed ‘complete’ are then removed from the board (closed). Tickets can be reviewed (and should be) even during the sprint.
-- Bi-weekly meeting session (15 minutes, standing up or whatever)
-   - Explain your problems and stuff you might’ve faced during the week
+      - Tickets from Review & Done are handled in the biweekly meeting session. Tickets that are deemed ‘complete’ are then removed from the board (closed). Tickets can be reviewed (and should be) even during the sprint.
+- Biweekly meeting session (15 minutes, standing up or whatever)
+   - Explain your problems and stuff you might’ve faced during the week, what have you done and are doing
 
 ## Job Stories instead of User Stories
-- Tickets / Tasks are made from them in bi weekly Planning sessions
+- Tickets / Tasks are made from them in biweekly Planning sessions
    - Explain?? How do they differ from user stories
 - Job stories are made from data gathered from sd/ux iterations
    - How do these iterations work, do they run alongisde our scrum iterations? What do these iterations do? Do they differ from basic scrum?
