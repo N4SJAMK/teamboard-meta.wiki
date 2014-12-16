@@ -9,6 +9,7 @@ As you may have noticed we have changed our name from Teamboard to Contriboard. 
 - [About the technologies used](about-technologies)
 - [About the architecture](about-architecture)
 - [About Agile methodologies](about-agile-methodologies)
+- [About our workflow](about-our-workflow)
 - [About the design guidelines](about-design-guidelines)
 - [About communication plan](about-communication-plan)
 - [About feedback process](feedback-process)
