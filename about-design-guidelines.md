@@ -1,5 +1,18 @@
 Contriboard design guidelines.
 
+##### Table of Contents
+[Logo](#logo)
+[App Icon](#appIcon)
+[Colors](#colors)
+[Fonts](#fonts)
+[Icons](#icons)
+[Login and Register](#login)
+[Sidebar](#sidebar)
+[Toolbar](#toolbar)
+[Workspace](#workspace)
+[Board](#board)
+
+<a name="logo"/>
 ## Logo
 
 ![Teamboard](https://www.dropbox.com/s/j8p2dva9fahq3sn/teamboard_product_logos_example.png?dl=1)
@@ -8,6 +21,7 @@ Contriboard design guidelines.
 
 "Contriboard": Lobster Regular
 
+<a name="appIcon"/>
 ### App icon
 
 Icon next to product name is separated from each other into the app icon. Icon itself simply captures the essence of the Contriboard.
@@ -16,7 +30,8 @@ Icon next to product name is separated from each other into the app icon. Icon i
 
 _Icon is designed with 90 percent corners. iOS automatically applies a mask that rounds the corners when icon is displayed on the screen of the device._
 
-## All colors
+<a name="colors"/>
+## Colors
 
 ![colors](https://www.dropbox.com/s/0xwh36ywxo808so/color_palette.png?dl=1)
 
@@ -34,6 +49,7 @@ _Icon is designed with 90 percent corners. iOS automatically applies a mask that
 12. #619B98
 13. #656565
 
+<a name="fonts"/>
 ## Fonts
 Lato ("Summer" in Polish) is a sanserif typeface family. It is used everywhere in the Contriboard because we love Poland and we love summer! It is also easy-to-read font, serious with a hint of funny roundness.
 
@@ -45,12 +61,14 @@ Font making appearance at the logo is Lobster Regular. Font has a long body with
 
 [Fontsquirrel: Lobster](http://www.fontsquirrel.com/fonts/Lobster)
 
+<a name="icons"/>
 ## Icons
 
 Contriboard is using Font Awesome that supplies scalable vector icons which can be customized easily.
 
 [Font Awesome](http://fortawesome.github.io/Font-Awesome/icons/)
 
+<a name="login"/>
 ## Login/ Register/ Welcome-page
 There could be something more than just a registration.
 
@@ -58,6 +76,7 @@ There could be something more than just a registration.
 
 ![login/register buttons](https://www.dropbox.com/s/2uba63tcfm66wgy/signin_register_buttons_example.png?dl=1)
 
+<a name="sidebar"/>
 ## Sidebar
 Includes Contriboard logo, the navigation on boards and log out-button.
 
@@ -100,6 +119,7 @@ More coming soon...
 #### Navigation between boards
 There could be navigation between boards (raw design shown under header "Board").
 
+<a name="toolbar"/>
 ## Toolbar (on top)
 
 background #ededed
@@ -113,6 +133,7 @@ Board view: Includes board name where the user is _(it could include info about 
 
 _Picture of a boards toolbar. Board is called Testboard and it is private (only visible to user who made the board). "Snap to grid" is on. Edit and delete buttons are visible which means that there is at least one ticket selected on the board._
 
+<a name="workspace"/>
 ## Workspace
 
 ![Workspace](https://www.dropbox.com/s/no883tim5qe4qo0/boards_view_21072014.png?dl=1)
@@ -230,6 +251,7 @@ People can be invited on the board by writing emails addresses and pushing invit
 
 _Future design idea about adding groups._
 
+<a name="board"/>
 ## Board
 
 ![Testboard](https://www.dropbox.com/s/kvt2puas480kzzf/testboard_view_empty_2072014.png?dl=1)
