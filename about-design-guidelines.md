@@ -2,23 +2,14 @@ Contriboard design guidelines.
 
 ##### Table of Contents
 [Logo](#logo)
-
 [App Icon](#appIcon)
-
 [Colors](#colors)
-
 [Fonts](#fonts)
-
 [Icons](#icons)
-
 [Login and Register](#login)
-
 [Sidebar](#sidebar)
-
 [Toolbar](#toolbar)
-
 [Workspace](#workspace)
-
 [Board](#board)
 
 
