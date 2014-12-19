@@ -16,6 +16,8 @@ Contriboard design guidelines.
 <a name="logo"/>
 ## Logo
 
+First and second logo-image shows how to maintain a minimum clear space around the logo. Use square icons sideline to measure space.
+
 ![Contriboard](https://www.dropbox.com/s/9mqwouzbtshrzcu/contriboard_logos.png?dl=1)
 
 "Contriboard"-font: Lobster Regular
