@@ -32,7 +32,7 @@ _Icon is designed with 90 percent corners. iOS automatically applies a mask that
 <a name="colors"/>
 ## Colors
 
-![colors](https://www.dropbox.com/s/0xwh36ywxo808so/color_palette.png?dl=1)
+![colors](https://www.dropbox.com/s/ev4t9ia8pr2mq3w/colors.png?dl=1)
 
 1. #724A7F
 2. #DCC75B
@@ -47,7 +47,7 @@ _Icon is designed with 90 percent corners. iOS automatically applies a mask that
 11. #EDEDED
 12. #619B98
 13. #656565
-
+14. #9B3934
 <a name="fonts"/>
 ## Fonts
 Lato ("Summer" in Polish) is a sanserif typeface family. It is used everywhere in the Contriboard because we love Poland and we love summer! It is also easy-to-read font, serious with a hint of funny roundness.
