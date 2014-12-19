@@ -16,11 +16,9 @@ Contriboard design guidelines.
 <a name="logo"/>
 ## Logo
 
-![Teamboard](https://www.dropbox.com/s/j8p2dva9fahq3sn/teamboard_product_logos_example.png?dl=1)
+![Contriboard](https://www.dropbox.com/s/9mqwouzbtshrzcu/contriboard_logos.png?dl=1)
 
-"Reference product for N4S": Lato Regular
-
-"Contriboard": Lobster Regular
+"Contriboard"-font: Lobster Regular
 
 <a name="appIcon"/>
 ### App icon
