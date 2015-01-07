@@ -19,6 +19,11 @@
 ## Job Stories instead of User Stories
 - Tickets / Tasks are made from them in biweekly Planning sessions
    - Explain?? How do they differ from user stories
+
+> User story: As a (person) I want to (action) So that (expected outcome)
+
+> Job story: When (situation) I want to (motivation) So I can (expected outcome)
+
 - Job stories are made from data gathered from sd/ux iterations
    - How do these iterations work, do they run alongside our scrum iterations? What do these iterations do? Do they differ from basic scrum?
 
