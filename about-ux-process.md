@@ -14,12 +14,35 @@ Lo-Fi mockups are made of wireframes by using UI design tool. Tool is chosen dep
 ## Lo-Fi Prototype
 Lo-Fi prototype is made using mockup illustrations as an example. Prototype is coded, has a gray scale UI and it is used for testing purposes. Coding is light-weight, buttons work, still some of the features work more simpler than in final developed version. 
 
+***
+
+## Alternatives for design process steps
+
+> 1. alternative: 
+Lo-Fi mockup and Lo-Fi prototype is made using UI design tool. After piling mockup, buttons are linked to pages and become interactive. UI design tool is used for testing with users.
+
++ piling mockups is fast
++ mockups can be converted to prototypes easily (linking of elements)
+- Design tool UI can distract user
+- Design tool might have some usability problems (user experience suffers)
+- Usually prototype is not responsive
+
+> 2. alternative: 
+Lo-Fi Prototype is made using UI design tool. After piling mockup of library components with using one UI design tool and exporting mockups as .png, other UI design tool is used for importing mockups (.png images), hotspots are made over the buttons and linked to pages. Mockup becomes interactive lo-fi prototype. UI design tool is used for testing with users.
+
++ Tools that use import and hotspots work more properly (no unexpected bugs)
+- Prototype is not responsive
+- when making mockups, usually export feature is chargeable feature
+- Using more than one UI design tool can have unexpected problems
+
+***
+
+
 # UX testing Workflow
-After getting Lo-Fi prototype ready. It can be used for testing with users. 
+After getting Lo-Fi prototype ready. It can be used for testing with users.
 
 
 ## Testing of Lo-Fi Prototype and gathering data
-
 
 
 
