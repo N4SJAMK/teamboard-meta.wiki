@@ -1,22 +1,24 @@
-# Innovation and design process
+# BUILD
+
+## Innovation and design process
 
 > Wireframe -> Lo-Fi Mockup -> Lo-Fi Prototype
 
-## Wireframe
+### Wireframe
 Wireframe phase is a design phase for the whole team. Design workshop etc. is held. During design workshop team draws multiple wireframe suggestions and decide backbone for the product.
 
-### Design workshop
+#### Design workshop
 Main purpose for design workshop is to gain mutual understanding within the team where the product is heading.
 
-## Lo-Fi mockup
+### Lo-Fi mockup
 Lo-Fi mockups are made of wireframes by using UI design tool. Tool is chosen depending on case. Lo-Fi mockup is a simple gray scale visualization of the UI.
 
-## Lo-Fi Prototype
+### Lo-Fi Prototype
 Lo-Fi prototype is made using mockup illustrations as an example. Prototype is coded, has a gray scale UI and it is used for testing purposes. Coding is light-weight, buttons work, still some of the features work more simpler than in final developed version. 
 
 ***
 
-## Alternatives for design process steps
+### Alternatives for design process steps
 
 > **1st alternative:**
 Lo-Fi mockup and Lo-Fi prototype is made using UI design tool. After piling mockup, buttons are linked to pages and become interactive. UI design tool is used for testing with users.
@@ -44,11 +46,14 @@ Lo-Fi Prototype is made using UI design tool. After piling mockup of library com
 
 ***
 
+# MEASURE
 
-# UX testing Workflow
+## UX testing Workflow
 After getting Lo-Fi prototype ready, it can be used for testing with users.
 
-## Testing of Prototype and gathering data
+> Usability tests -> Analytics and metrics
+
+### Testing of Prototype and gathering data
 
 - Test several prototypes or one?
 
@@ -60,9 +65,8 @@ After getting Lo-Fi prototype ready, it can be used for testing with users.
 
 - Observe what tester is doing and write down interesting points
 
-- Interview at the end (more feedback)
+- Interview at the end (more feedback), ask why not what
 
+# LEARN
 
-
-
-
+Investigate and understand.
