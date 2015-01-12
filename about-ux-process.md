@@ -7,8 +7,10 @@
 ### Wireframe
 Wireframe phase is a design phase for the whole team. Design workshop etc. is held. During design workshop team draws multiple wireframe suggestions and decide backbone for the product.
 
-#### Design workshop
-Main purpose for design workshop is to gain mutual understanding within the team where the product is heading.
+#### Design workshop or Design Studio
+By having design workshop helps building mutual understanding where the product is heading and involving everyone to design process eases collaboration and is one LEAN UX principles.
+
+> Sketch -> Present -> Critique
 
 ### Lo-Fi mockup
 Lo-Fi mockups are made of wireframes by using UI design tool. Tool is chosen depending on case. Lo-Fi mockup is a simple gray scale visualization of the UI.
@@ -69,4 +71,4 @@ After getting Lo-Fi prototype ready, it can be used for testing with users.
 
 # LEARN
 
-Investigate and understand.
+Investigate and understand. Learn from user behavior.
