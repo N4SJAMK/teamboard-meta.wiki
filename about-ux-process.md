@@ -21,19 +21,26 @@ Lo-Fi prototype is made using mockup illustrations as an example. Prototype is c
 > **1st alternative:**
 Lo-Fi mockup and Lo-Fi prototype is made using UI design tool. After piling mockup, buttons are linked to pages and become interactive. UI design tool is used for testing with users.
 
-+ piling mockups is fast
-+ mockups can be converted to prototypes easily (linking of elements)
-- Design tool UI can distract user
-- Design tool might have some usability problems (user experience suffers)
-- Usually prototype is not responsive
+\+ piling mockups is fast
+
+\+ mockups can be converted to prototypes easily (linking of elements)
+
+\- Design tool UI can distract user
+
+\- Design tool might have some usability problems (user experience suffers)
+
+\- Usually prototype is not responsive
 
 > **2nd alternative:** 
 Lo-Fi Prototype is made using UI design tool. After piling mockup of library components with using one UI design tool and exporting mockups as .png, other UI design tool is used for importing mockups (.png images), hotspots are made over the buttons and linked to pages. Mockup becomes interactive lo-fi prototype. UI design tool is used for testing with users.
 
-+ Tools that use import and hotspots work more properly (no unexpected bugs)
-- Prototype is not responsive
-- when making mockups, usually export feature is chargeable feature
-- Using more than one UI design tool can have unexpected problems
+\+ Tools that use import and hotspots work more properly (no unexpected bugs)
+
+\- Prototype is not responsive
+
+\- when making mockups, usually export feature is chargeable feature
+
+\- Using more than one UI design tool can have unexpected problems
 
 ***
 
