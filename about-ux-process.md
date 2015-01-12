@@ -46,10 +46,23 @@ Lo-Fi Prototype is made using UI design tool. After piling mockup of library com
 
 
 # UX testing Workflow
-After getting Lo-Fi prototype ready. It can be used for testing with users.
+After getting Lo-Fi prototype ready, it can be used for testing with users.
+
+## Testing of Prototype and gathering data
+
+- Test several prototypes or one?
+
+- Decide what to measure (accurate feedback)
+
+- Choose the right users (relevant feedback)
+
+- Ask testers to think aloud (constant feedback)
+
+- Observe what tester is doing and write down interesting points
+
+- Interview at the end (more feedback)
 
 
-## Testing of Lo-Fi Prototype and gathering data
 
 
 
