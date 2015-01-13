@@ -1,3 +1,5 @@
+![UX Process](https://www.dropbox.com/s/xbiqqjadgim728m/ux_dev.png?dl=1)
+
 # BUILD
 
 ## Innovation and design process
