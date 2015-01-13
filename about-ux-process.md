@@ -7,12 +7,12 @@
 > Sketch -> Wireframe -> Lo-Fi Mockup -> Lo-Fi Prototype
 
 ### Design workshop or Design Studio
-By having design workshop helps building mutual understanding where the product is heading and involving everyone to design process eases collaboration and is one LEAN UX principles.
+By having design workshop helps building mutual understanding where the product is heading and involving everyone to design process eases collaboration and is one LEAN UX principles. Sketching phase is a design phase for the whole team. During design workshop team draws multiple sketches/wireframe suggestions and decide backbone for the product.
 
 > Sketch -> Present -> Critique
 
 ### Wireframe
-Wireframe phase is a design phase for the whole team. Design workshop etc. is held. During design workshop team draws multiple wireframe suggestions and decide backbone for the product.
+Sketches are changed to wireframes if necessary using UI design tool.
 
 ### Lo-Fi mockup
 Lo-Fi mockups are made of wireframes by using UI design tool. Tool is chosen depending on case. Lo-Fi mockup is a simple gray scale visualization of the UI.
