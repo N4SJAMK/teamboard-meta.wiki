@@ -20,6 +20,11 @@ Lo-Fi mockups are made of wireframes by using UI design tool. Tool is chosen dep
 ### Lo-Fi Prototype
 Lo-Fi prototype is made using mockup illustrations as an example. Prototype is coded, has a gray scale UI and it is used for testing purposes. Coding is light-weight, buttons work, still some of the features work more simpler than in final developed version. 
 
+### Prototype to actual code
+Here we should have some kind of convention how we convert the prototypes to actual code for the service. One possible solution would be to use the same framework/library to do the proto as we use in the actual service itself, if it's simple and fast enough.
+
+Wirefly might be another solution. It's a fast framework for building prototypes.
+
 ***
 
 ### Alternatives for design process steps
