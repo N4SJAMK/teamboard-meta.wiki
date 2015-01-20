@@ -53,6 +53,13 @@ Lo-Fi Prototype is made using UI design tool. After piling mockup of library com
 
 \- Using more than one UI design tool can have unexpected problems
 
+
+> ** 3rd alternative **
+Sketches and wireframes are made on paper and the lo-fi prototype is done from the wireframe. This would skip the mockup part of the iteration and might be the right thing to do depending on the task under work.
+
+\+ Fast to develop
+
+\- Some code has to be done before presenting to the user (unless we present the sketches)
 ***
 
 # MEASURE
