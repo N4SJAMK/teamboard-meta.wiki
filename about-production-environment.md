@@ -39,6 +39,12 @@ and deployment jobs.
 ##Continuous Deployment
 
 ###Ansible
+Modern automation and configuration management tool. Ansible replaced Puppet as
+our main automation workhorse. It is used for server management and application
+deployment in our environment. Ansible uses SSH instead agents which means that a
+simple SSH server is enough at the target systems. Great core library has
+modules for almost everything. In our environment Ansible is capable of making
+whole contriboard installations from nothing.
 
 ##Quality Assurance, Test Automation
 
