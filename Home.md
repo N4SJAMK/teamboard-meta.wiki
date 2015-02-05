@@ -24,7 +24,7 @@ As you may have noticed we have changed our name from Teamboard to Contriboard. 
 - [Stakeholders](product-stakeholder-map)
 
 
-## General concepts
+## General views and features
 
 - [Guest User](concept-guest-user)
 - [Power User](concept-power-user)
