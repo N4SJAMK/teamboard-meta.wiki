@@ -50,7 +50,7 @@ and deployment jobs.
 
 ###Amazon web services
 
-Cloud platform where our servers are located.
+Cloud platform where our servers are located. Provides private networks, wich we need.
 
 ###Docker
 
