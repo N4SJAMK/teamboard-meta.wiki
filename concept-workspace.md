@@ -1,10 +1,20 @@
 # Concept: Workspace
 
-Workspace is the area for users where they can manage and transition between
-boards available to them. Workspace is an abstract concept and is unique to
+`Workspace` is the area for users where they can manage and transition between
+boards available to them. `Workspace` is an abstract concept and is unique to
 each user.
 
+`Workspace` view is the first view you encounter when you log in to the service
+as a user. There you can add, edit and remove boards. Clicking on a board
+should navigate the user to the corresponding `Board` view.
+
 # Features
+
+- Add a board
+- List boards
+- Edit a board
+- Remove a board
+- Navigate to a `Board` view
 
 Workspace is accessible to registered users, and is used to manage boards.
 
