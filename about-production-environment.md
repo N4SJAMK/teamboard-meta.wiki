@@ -5,6 +5,7 @@ This document is about the reference production environment that is developed by
 #Tools
 
 ##Teamwork & Organizing of Tasks
+Our agile team uses Scrummish ways working to reach goals to provide transparency.
 
 ###Dropbox
 Place to storage pictures and other data.
@@ -14,6 +15,8 @@ Chat to enhance communication between teams and other stakeholders. With the Use
 
 ####Hubot
 This fast fellow lives in Flowdock. About Hubot core scripts and personalization...
+
+###Trello
 
 ##Design & Development
 
