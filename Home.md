@@ -26,10 +26,13 @@ As you may have noticed we have changed our name from Teamboard to Contriboard. 
 
 ## General views and features
 
+- [Workspace](concept-workspace)
+- [Board](concept-board)
+
+## Concepts
+
 - [Guest User](concept-guest-user)
 - [Power User](concept-power-user)
-- [Board](concept-board)
-- [Workspace](concept-workspace)
 
 ## Lists
 
