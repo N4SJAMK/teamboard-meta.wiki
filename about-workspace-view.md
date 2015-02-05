@@ -1,7 +1,3 @@
-`WorkspaceView` is the area for users where they can manage and transition between
-boards available to them. `WorkspaceView` is an abstract concept and is unique to
-each user.
-
 `WorkspaceView` is the first view you encounter when you log in to the service
 as a user. There you can add, edit and remove boards. Clicking on a board
 should navigate the user to the corresponding `BoardView`.
