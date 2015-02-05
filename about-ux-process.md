@@ -11,6 +11,20 @@ By having design workshop helps building mutual understanding where the product 
 
 > Sketch -> Present -> Critique
 
+####Process:
+
+* Problem definition and constraints
+* Individual idea generation
+* Presentation and critique
+* Iterate and refine
+* Team idea generation
+
+####Workflow
+
+Divide A4 into 6 parts and draw 6 ui-draft solutions to solve the problem. Everyone can draw circle, square and triangle. Afterwards presentations and critique (about 3min per person).
+
+If enough feedback was give do an iteration phase. Now make just one new sketch based on the feedback. (can be made with mockup tool)
+
 ### Wireframe
 Sketches are changed to wireframes if necessary using UI design tool.
 
