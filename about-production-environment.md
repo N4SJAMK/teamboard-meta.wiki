@@ -1,0 +1,59 @@
+# About the production environment
+
+This document is about the reference production environment that is developed by our team in order to maximise speed of production in most DevOps and LEAN ways possible. 
+
+#Tools
+
+##Teamwork & Organizing of Tasks
+
+###Dropbox
+Place to storage pictures and other data.
+
+###Flowdock
+Chat to enhance communication between teams and other stakeholders. With the User voice integration, Flowdock notifies about feedback coming from users. This enables better and faster reacting.
+
+####Hubot
+This fast fellow lives in Flowdock. About Hubot core scripts and personalization...
+
+##Design & Development
+
+###NinjaMock
+UI Design tool to rapidly build wireframes, mockups and lo-fi prototypes. Building prototypes fast enables quick usability tests.
+
+###GitHub
+Version management. GitHub wiki is a knowledge base for everyone, it enables transparency.
+
+##Continuous Integration
+
+###Jenkins
+
+##Continuous Deployment
+
+###Ansible
+
+##Quality Assurance, Test Automation
+
+###Visual Test
+
+###Robot Framework
+
+##Production
+
+###Amazon web services
+
+###Docker
+
+##Monitoring
+
+###New Relic
+
+###Sensu
+
+##User Feedback
+User can give feedback through feedback system when using product.
+
+###Uservoice
+Uservoice widget is integrated inside product. Read more about how Uservoice works.
+
+###Zapier
+
