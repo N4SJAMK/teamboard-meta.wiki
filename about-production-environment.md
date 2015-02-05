@@ -65,6 +65,13 @@ Docker is an open platform for developers and sysadmins to build, ship, and run 
 ##Monitoring
 
 ###New Relic
+New Relic is a commercial monitoring service that we are using in our
+environment. We are using the free version of New Relic which is a bit
+restricted when compared to the paid option. New Relic has agents that can
+monitor applications or servers. In our environment we are using New Relic to
+monitor both, server resources and application metrics. New Relic is easy to
+install to server with Ubuntu package manager. Also agent integration with
+nodejs application is very easy requiring only few lines of code.
 
 ###Sensu
 
