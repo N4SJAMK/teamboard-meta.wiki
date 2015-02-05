@@ -5,7 +5,7 @@ This document is about the reference production environment that is developed by
 #Tools
 
 ##Teamwork & Organizing of Tasks
-Our agile team uses Scrummish ways working to reach goals to provide transparency.
+Our agile team uses Scrummish ways of working to reach goals and to provide transparency.
 
 ###Dropbox
 Place to storage pictures and other data.
