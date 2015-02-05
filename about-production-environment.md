@@ -53,12 +53,13 @@ Version management. GitHub wiki is a knowledge base for everyone, it enables tra
 ###Sensu
 
 ##User Feedback
-User can give feedback through feedback system when using product. Well-functioning feedback loop reduces risks as well as improved collaboration reduces risk as stakeholders are intimately involved. This is how we do it:
+User can give feedback through feedback system when using product. Well-functioning feedback loop reduces risks as well as improved collaboration reduces risk as stakeholders are intimately involved. Read more about the [feedback process](https://github.com/N4SJAMK/teamboard-meta/wiki/feedback-process)
 
 ###Uservoice
-Uservoice widget is integrated inside product. Read more about how Uservoice works inside the product.
+Uservoice widget is integrated inside product.
 
 ####Flowdock integration
+Uservoice keeps team updated about incoming feedback by giving notifications to Flowdock.
 
 ###Zapier
 
