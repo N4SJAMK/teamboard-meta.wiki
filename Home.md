@@ -23,16 +23,15 @@ As you may have noticed we have changed our name from Teamboard to Contriboard. 
 - [Business model canvas](product-business-model)
 - [Stakeholders](product-stakeholder-map)
 
+## Concepts
+
+- [Guest User](concept-guest-user)
+- [Power User](concept-power-user)
 
 ## General views and features
 
 - [Workspace](concept-workspace)
 - [Board](concept-board)
-
-## Concepts
-
-- [Guest User](concept-guest-user)
-- [Power User](concept-power-user)
 
 ## Lists
 
