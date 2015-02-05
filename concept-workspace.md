@@ -16,12 +16,14 @@ should navigate the user to the corresponding `Board` view.
 - Remove a board
 - Navigate to a `Board` view
 
-Workspace is accessible to registered users, and is used to manage boards.
+### BoardPreview
+- `BoardPreview` will retain the aspect ratio of the board
+- `BoardPreview` will display the `Tickets` on the board
+- `BoardPreview` will display the `name` of the board
 
-- User can view the boards he or she is a member or owner of
-- User can remove boards he or she is an owner of
-- User can revoke his or her membership from a board
-- User can edit the name of the board he or she is the owner of
-- User can edit the information of the board he or she is the owner of
-- User can remove members and guests from a board he or she is the owner of
-- User can accept or reject invitations to boards
+### EditBoardDialog
+- Edit board `name`
+- Edit board `background`
+- Generate and clear a shared URL
+
+Dialogs can be closed by clicking on the `overlay`. Changes can be persisted by clicking on `Submit`.
