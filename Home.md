@@ -25,8 +25,8 @@ As you may have noticed we have changed our name from Teamboard to Contriboard. 
 
 ## Concepts
 
-- [Guest User](concept-guest-user)
-- [Power User](concept-power-user)
+- [User](concept-user)
+- [Guest](concept-guest-user)
 
 ## General views and features
 
