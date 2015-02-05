@@ -30,8 +30,11 @@ As you may have noticed we have changed our name from Teamboard to Contriboard. 
 
 ## General views and features
 
+- [RegisterView](about-register-view)
+- [LoginView](about-login-view)
 - [WorkspaceView](about-workspace-view)
 - [BoardView](about-board-view)
+- [GuestLoginView](about-guest-login-view)
 
 ## Lists
 
