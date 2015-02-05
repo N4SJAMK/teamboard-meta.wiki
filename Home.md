@@ -43,7 +43,6 @@ As you may have noticed we have changed our name from Teamboard to Contriboard. 
 
 ## Features (for developers)
 
-- [Board](feature-board)
 - [Feedback](feature-feedback)
 - [Workspace](feature-workspace)
 - [Authentication](feature-authentication)
