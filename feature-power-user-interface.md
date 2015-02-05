@@ -1,10 +1,3 @@
-Power User has two intefaces:
-
-
-* [Workspace View](about-workspace-view)
-* [Board View](about-board-view)
-
-
 User Story Proposals:
 
 * As a Power User I would like to create a new board
