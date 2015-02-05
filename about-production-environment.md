@@ -31,6 +31,10 @@ Version management. GitHub wiki is a knowledge base for everyone, it enables tra
 ##Continuous Integration
 
 ###Jenkins
+Continuous integration automation tool. Jenkins allows easy automation of
+deployment and testing jobs. Integration with GitHub is easy using ready-made
+plugins. When new push is made to GitHub Jenkins launches an automated testing
+and deployment jobs.
 
 ##Continuous Deployment
 
