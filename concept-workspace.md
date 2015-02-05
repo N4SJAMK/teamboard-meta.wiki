@@ -1,12 +1,12 @@
-# Concept: Workspace
+# Concept: WorkspaceView
 
-`Workspace` is the area for users where they can manage and transition between
-boards available to them. `Workspace` is an abstract concept and is unique to
+`WorkspaceView` is the area for users where they can manage and transition between
+boards available to them. `WorkspaceView` is an abstract concept and is unique to
 each user.
 
-`Workspace` view is the first view you encounter when you log in to the service
+`WorkspaceView` is the first view you encounter when you log in to the service
 as a user. There you can add, edit and remove boards. Clicking on a board
-should navigate the user to the corresponding `Board` view.
+should navigate the user to the corresponding `BoardView`.
 
 # Features
 
@@ -14,12 +14,17 @@ should navigate the user to the corresponding `Board` view.
 - List boards
 - Edit a board
 - Remove a board
-- Navigate to a `Board` view
+- Navigate to a `BoardView`
 
-### BoardPreview
-- `BoardPreview` will retain the aspect ratio of the board
-- `BoardPreview` will display the `Tickets` on the board
+###BoardPreview
+
 - `BoardPreview` will display the `name` of the board
+- `BoardPreview` will display the area as grey
+- `BoardPreview` will display the Minimap
+
+#### Minimap 
+- Minimap will retain the aspect ratio of the board
+- Minimap will display the `Tickets` on the board
 
 ### EditBoardDialog
 - Edit board `name`
