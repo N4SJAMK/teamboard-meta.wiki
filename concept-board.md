@@ -1,26 +1,29 @@
-# Concept: Board
+# Concept: BoardView
 
-Board is the context for tickets and other various artefacts. Board is always
-owned by a registered user, and can have guests and members.
+BoardView is the context for tickets and other various artefacts. BoardView is always
+owned by a registered user, and can have guests through link.
 
 # Features
 
-Board is a view where users can create, edit and move tickets around in real time.
+Board is a view where user and guests can create, edit and move tickets around in real time.
 
-## As an owner
+## As an user I can
 
-- User can edit the board name and information
-- User can remove the board
-- User can pass link to other users (or guests) to join the board
+- edit the board name
+- change board background
+- empty board background
 
-## As a member or a guest
+- remove the board
+- generate link to guests to join the board
+- kill link
 
-Obviously owners can also perform these actions!
+## As a guest I
 
-- User can create tickets
-- User can move tickets
-- User can edit tickets
-- User can remove tickets
-- User should be able to remove multiple tickets at the same time
-- User should be able to move multiple tickets as a group
-- User should be able to use different backgrounds in my board
+Obviously user can also perform these actions!
+
+- can create tickets
+- can move tickets
+- can edit tickets
+- can remove tickets
+- should be able to remove multiple tickets at the same time
+- should be able to move multiple tickets as a group
