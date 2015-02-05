@@ -74,6 +74,15 @@ install to server with Ubuntu package manager. Also agent integration with
 nodejs application is very easy requiring only few lines of code.
 
 ###Sensu
+Sensu is a very simple but versatile monitoring framework. At its own, Sensu
+does not do much but it is capable to almost anything monitoring related with
+different plugins. This is both strength and weakness. Because of plugins, Sensu
+requires a great amount of configuration for it to work. On the other hand,
+Sensu can be used for many monitoring related stuff because the plugins are easy
+to make and there is a huge amount of ready-made plugins available. In our
+environment we are using Sensu to monitor if docker containers are staying up.
+If a container crashes Sensu sends a message to flowdock which should alert the
+ops team.
 
 ##User Feedback
 User can give feedback through feedback system when using product. Well-functioning feedback loop reduces risks as well as improved collaboration reduces risk as stakeholders are intimately involved. Read more about the [feedback process](https://github.com/N4SJAMK/teamboard-meta/wiki/feedback-process)
