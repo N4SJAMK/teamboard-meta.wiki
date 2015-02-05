@@ -53,10 +53,13 @@ Version management. GitHub wiki is a knowledge base for everyone, it enables tra
 ###Sensu
 
 ##User Feedback
-User can give feedback through feedback system when using product.
+User can give feedback through feedback system when using product. Well-functioning feedback loop reduces risks as well as improved collaboration reduces risk as stakeholders are intimately involved. This is how we do it:
 
 ###Uservoice
-Uservoice widget is integrated inside product. Read more about how Uservoice works.
+Uservoice widget is integrated inside product. Read more about how Uservoice works inside the product.
+
+####Flowdock integration
 
 ###Zapier
 
+####GitHub
