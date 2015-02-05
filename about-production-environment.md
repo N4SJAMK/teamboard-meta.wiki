@@ -2,6 +2,8 @@
 
 This document is about the reference production environment that is developed by our team in order to maximise speed of production in most DevOps and LEAN ways possible. 
 
+![Reference Production Environment](https://www.dropbox.com/s/0lixwogaihg2jhv/corolla_no_text.png?dl=1)
+
 #Tools
 
 ##Teamwork & Organizing of Tasks
