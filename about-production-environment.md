@@ -54,6 +54,8 @@ Cloud platform where our servers are located. Provides private networks, wich we
 
 ###Docker
 
+Docker is an open platform for developers and sysadmins to build, ship, and run distributed applications. Docker helps us to deploy our service without worrying on platform. 
+
 ##Monitoring
 
 ###New Relic
