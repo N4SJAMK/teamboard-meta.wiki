@@ -30,8 +30,8 @@ As you may have noticed we have changed our name from Teamboard to Contriboard. 
 
 ## General views and features
 
-- [Workspace](concept-workspace)
-- [Board](concept-board)
+- [WorkspaceView](concept-workspace)
+- [BoardView](concept-board)
 
 ## Lists
 
