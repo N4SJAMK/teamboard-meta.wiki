@@ -18,7 +18,7 @@ lorem ipsum
 Primary use case is to provide a virtual collaboration "board" for selected team of people. The team members "Guests" are able to describe share ideas as virtual "post-it"-format. One user is known as "PowerUser" and he/she is able to create a new board and invite guest user on the board. 
 
 
-## Customer Journey Map for general use case
+## Customer journey map for primary use case
 
 ![](https://camo.githubusercontent.com/1429ec848bc406a1bc7f38874188e4af03d3ee46/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f6c6f7076357a6a6a337076676261392f757365725f6a6f75726e6579732d30322e706e673f646c3d31)
 
@@ -31,13 +31,30 @@ Primary use case is to provide a virtual collaboration "board" for selected team
  
 
 
-## Installation Requirements
+## Installation / Deployment Requirements
 
-Cotriboard can be installed in two different mode:
+There is a need to deploy contriboard for different purposes. 
 
-### Single Node Install
+  * Contriboard is able to deploy as test environment
+  * Contriboard is able to deploy as production environment
+  * Contriboard is able to deploy as single node development environment
 
-### Cloud Deployment
+### Cloud Production Deployment
+
+### Cloud Test Deployment
+
+Test deployment is used for testing new features in production kind of environment. 
+
+
+### Single Node Development environment
+
+Single node development environment is used for develop new features for the Contriboard. 
+
+  * Developer can install Contriboard as one vagrant virtual machine
+
+
+
+  * 
 
 
 ## Functional Requirements
