@@ -22,7 +22,8 @@ Primary use case is to provide a virtual collaboration "board" for selected team
 
 ![](https://camo.githubusercontent.com/1429ec848bc406a1bc7f38874188e4af03d3ee46/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f6c6f7076357a6a6a337076676261392f757365725f6a6f75726e6579732d30322e706e673f646c3d31)
 
-   * Power user is registered as user of Contriboard service
+   * Power user has registered as a user of Contriboard service
+   * PowerUser logs in to Contriboard service
    * PowerUser creates a board, and creates also a shared web link for a board
    * PowerÚser invites guest on the board by sending share link to known people
    * All board user (PowerUser and Guests) are using same board to share knowledge and ideas
