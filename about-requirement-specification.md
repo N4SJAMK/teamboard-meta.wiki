@@ -112,22 +112,41 @@ labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, qu
 
 ## Contriboard Features
 
+### General
 
-- [Feedback](feature-feedback)
-- [Authentication](feature-authentication)
-- [Administration](feature-administration)
-- [Localization](feature-localization)
-- [Beginner tutorial](feature-tutorial)
-- [Color picker](feature-color-picker)
-- [New Relic integration](feature-new-relic) 
-- [Guest Interface](feature-guest-interface)
-- [Power User Interface](feature-power-user-interface)
-- [Sharing boards by url](feature-board-sharing)
-- [Ticket Life Cycle](feature-ticket-life-cycle)
-- [Ticket Export](feature-export-import)
-- [Board Image Export](feature-board-image-export)
-- [Landing Page](feature-landing-page)
-- [Guest User Account Managment](feature-guest-user-account-management)(../issues/120)
-- [Commenting System](feature-ticket-commenting-system)
-- [Event Log](feature-event-log)
-- [User Friendly Error Handling](feature-user-friendly-error-message)
+  * [Authentication](feature-authentication)
+  * [Registration)(feature-registration)
+  * [Administration](feature-administration)  
+  * [Localization](feature-localization)  
+  * [Beginner tutorial](feature-tutorial)
+  * [Ticket Life Cycle](feature-ticket-life-cycle)
+  * [New Relic integration](feature-new-relic) 
+  * [Landing Page](feature-landing-page)
+  * [User Friendly Error Handling](feature-user-friendly-error-message)
+
+### Board Management
+
+  * [Commenting System](feature-ticket-commenting-system)
+  * [Event Log](feature-event-log)
+
+
+### Guest User Interface
+
+  * [Guest Interface](feature-guest-interface)
+  * [Guest User Account Managment](feature-guest-user-account-management)
+
+### Power User Interface
+
+  * [Power User Interface](feature-power-user-interface)
+  * [Sharing boards by url](feature-board-sharing)
+  * [Board Image Export](feature-board-image-export)
+  * [Color picker](feature-color-picker)
+
+### Export / Import
+
+  * [Ticket Export](feature-export-import)
+
+### Feedback
+
+  * [Feedback](feature-feedback)
+
