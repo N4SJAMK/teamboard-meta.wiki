@@ -115,7 +115,7 @@ labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, qu
 ### General
 
   * [Authentication](feature-authentication)
-  * [Registration)(feature-registration)
+  * [Registration](feature-registration)
   * [Administration](feature-administration)  
   * [Localization](feature-localization)  
   * [Beginner tutorial](feature-tutorial)
