@@ -124,11 +124,20 @@ labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, qu
   * [Landing Page](feature-landing-page)
   * [User Friendly Error Handling](feature-user-friendly-error-message)
 
-### Board Management
+### Workspace 
 
+  * [Board Creation]
+  * [Sharing boards by url](feature-board-sharing)
   * [Commenting System](feature-ticket-commenting-system)
   * [Event Log](feature-event-log)
+  * Board Background upload
 
+
+### Board 
+
+  * [Board Naming]
+  * [Background Selector]
+  * [Snap-to-grid]
 
 ### Guest User Interface
 
@@ -138,7 +147,6 @@ labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, qu
 ### Power User Interface
 
   * [Power User Interface](feature-power-user-interface)
-  * [Sharing boards by url](feature-board-sharing)
   * [Board Image Export](feature-board-image-export)
   * [Color picker](feature-color-picker)
 
