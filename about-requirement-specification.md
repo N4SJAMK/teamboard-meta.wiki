@@ -1,4 +1,4 @@
-# General Requirement Specification for Contriboard 
+# Requirement Specification for Contriboard 
 
 lorem ipsum
 
