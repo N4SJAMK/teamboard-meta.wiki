@@ -112,13 +112,22 @@ labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, qu
 
 ## Contriboard Features
 
-###  Feature 1
- 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur?
 
-###  Feature 2
- 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur?
-
-
-
+- [Feedback](feature-feedback)
+- [Authentication](feature-authentication)
+- [Administration](feature-administration)
+- [Localization](feature-localization)
+- [Beginner tutorial](feature-tutorial)
+- [Color picker](feature-color-picker)
+- [New Relic integration](feature-new-relic) 
+- [Guest Interface](feature-guest-interface)
+- [Power User Interface](feature-power-user-interface)
+- [Sharing boards by url](feature-board-sharing)
+- [Ticket Life Cycle](feature-ticket-life-cycle)
+- [Ticket Export](feature-export-import)
+- [Board Image Export](feature-board-image-export)
+- [Landing Page](feature-landing-page)
+- [Guest User Account Managment](feature-guest-user-account-management)(../issues/120)
+- [Commenting System](feature-ticket-commenting-system)
+- [Event Log](feature-event-log)
+- [User Friendly Error Handling](feature-user-friendly-error-message)
