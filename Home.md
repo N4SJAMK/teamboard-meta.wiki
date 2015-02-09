@@ -7,6 +7,7 @@ As you may have noticed we have changed our name from Teamboard to Contriboard. 
 - [About production environment](about-production-environment)
 - [About the product](about-product)
 - [About the technologies used](about-technologies)
+- [Contriboard Requirement Specification ](about-requirement-specification)
 - [About the architecture](about-architecture)
 - [About Agile methodologies](about-agile-methodologies)
 - [About our workflow](about-our-workflow)
@@ -15,6 +16,7 @@ As you may have noticed we have changed our name from Teamboard to Contriboard. 
 - [About communication plan](about-communication-plan)
 - [About feedback process](feedback-process)
 - [About the team behind Contriboard](about-n4sjamk-team)
+
 
 ## Business
 
