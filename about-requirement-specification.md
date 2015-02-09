@@ -138,6 +138,7 @@ labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, qu
   * [Board Naming]
   * [Background Selector]
   * [Snap-to-grid]
+  * [Double Click Ticket Creation](feature-double-click-ticket-creation)
 
 ### Guest User Interface
 
