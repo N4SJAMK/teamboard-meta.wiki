@@ -9,6 +9,11 @@ should navigate the user to the corresponding `BoardView`.
 - Edit a board
 - Remove a board
 - Navigate to a `BoardView`
+- `WorkspaceView` will display sidebar
+
+###Sidebar
+- sidebar will display profile picture
+- 
 
 ###BoardPreview
 
