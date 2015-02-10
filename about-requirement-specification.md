@@ -21,7 +21,19 @@ Primary use case is to provide a virtual collaboration environment for members o
    * User creates a board and shares it through URL.
    * User invites Guests on the board by sending the URL to specific people.
    * User and all Guests use the same board for sharing ideas.
-   * User wraps up the results of the brainstorm session and exports the information as simple format for all participants of the session (e.g. excel, notepad, json).
+   * User wraps up the results of the brainstorm session and exports the information as simple format for all participants of the session (e.g. excel, notepad, json).'
+
+
+## General User Interface requirements
+
+Contriboard service is currently divided in five main user interface views. Those views are listed below:
+
+  * [RegisterView](feature-register-view)
+  * [LoginView](feature-login-view)
+  * [WorkspaceView](feature-workspace-view)
+  * [BoardView](feature-board-view)
+  * [GuestLoginView](feature-guest-login-view)
+
 
 ## Installation / Deployment Requirements
 
