@@ -10,7 +10,7 @@ lorem ipsum
 ## Actors  / User Roles
 
   * [User](concept-user)
-  * [Guest](concept-guest)
+  * [Guest](concept-guest-user)
   * Admin
 
 
