@@ -10,10 +10,10 @@ This document is about the reference production environment that is developed by
 Our agile team uses Scrummish ways of working to reach goals and to provide transparency.
 
 ###Dropbox
-Place to storage pictures and other data.
+A storage for pictures and other data.
 
 ###Flowdock
-Chat to enhance communication between teams and other stakeholders. With the User voice integration, Flowdock notifies about feedback coming from users. This enables better and faster reacting.
+Chat to enhance communication between teams and other stakeholders. With the User voice integration, Flowdock notifies about feedback coming from users. This allows us to react better and faster.
 
 ####Hubot
 This fast fellow lives in Flowdock. About Hubot core scripts and personalization...
@@ -32,9 +32,9 @@ Version management. GitHub wiki is a knowledge base for everyone, it enables tra
 
 ###Jenkins
 Continuous integration automation tool. Jenkins allows easy automation of
-deployment and testing jobs. Integration with GitHub is easy using ready-made
+deployment and testing jobs. Integration with GitHub is easy using existing
 plugins. When new push is made to GitHub Jenkins launches an automated testing
-and deployment jobs.
+and deployment job.
 
 ##Continuous Deployment
 
@@ -42,9 +42,9 @@ and deployment jobs.
 Modern automation and configuration management tool. Ansible replaced Puppet as
 our main automation workhorse. It is used for server management and application
 deployment in our environment. Ansible uses SSH instead agents which means that a
-simple SSH server is enough at the target systems. Great core library has
+simple SSH server is all that is needed at the target systems. Great core library has
 modules for almost everything. In our environment Ansible is capable of making
-whole contriboard installations from nothing.
+whole contriboard installations out of nothing.
 
 ##Quality Assurance, Test Automation
 
@@ -57,11 +57,11 @@ Model-based testing tool for creating, maintaining and running tests. First mode
 
 ###Amazon web services
 
-Cloud platform where our servers are located. Provides private networks, which we need.
+Cloud platform where our servers are located. Provides actual private networks, which are required for our toolchain.
 
 ###Docker
 
-Docker is an open platform for developers and sysadmins to build, ship, and run distributed applications. Docker helps us to deploy our service without worrying on platform. 
+Docker is an open platform for developers and sysadmins to build, ship, and run distributed applications. Docker helps us to deploy our service without worrying about platform. Using Docker containers also helps us avoid certain compatibility issues.
 
 ##Monitoring
 
