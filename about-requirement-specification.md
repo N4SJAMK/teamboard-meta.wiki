@@ -32,7 +32,12 @@ Primary use case is to provide a virtual collaboration "board" for selected team
  
 
 
+
 ## Installation / Deployment Requirements
+
+
+
+
 
 There is a need to deploy contriboard for different purposes. 
 
@@ -111,8 +116,6 @@ labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, qu
 
 10 seconds: Limit for users keeping their attention on the task. Anything slower than 10 seconds needs a percent-done indicator as well as a clearly signposted way for the user to interrupt the operation. Assume that users will need to reorient themselves when they return to the UI after a delay of more than 10 seconds. Delays of longer than 10 seconds are only acceptable during natural breaks in the user's work, for example when switching tasks. [Jacob Nielsen Criterias](http://www.nngroup.com/articles/response-times-3-important-limits/)
 
-
-
 ## Contriboard Features
 
 ### General
@@ -131,10 +134,9 @@ labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, qu
 
   * [Board Creation]
   * [Sharing boards by url](feature-board-sharing)
-  * [Commenting System](feature-ticket-commenting-system)
-  * [Event Log](feature-event-log)
-  * Board Background upload
-
+  * [Commenting System](feature-ticket-commenting-system) - proposal
+  * [Event Log](feature-event-log) - proposal
+  * Board Background upload - proposal
 
 ### Board 
 
@@ -161,3 +163,9 @@ labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, qu
 ### Feedback
 
   * [Feedback](feature-feedback)
+
+### Integrations
+
+
+
+### Interfaces
