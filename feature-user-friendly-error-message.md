@@ -1,6 +1,8 @@
 # Feature: User friendly error messages
 
-- User should be able to get simple and indicating error messages
+- User should be able to get simple and indicating error messages  
+
+
 [Alert notifications](alerts-notifications)
 
 
