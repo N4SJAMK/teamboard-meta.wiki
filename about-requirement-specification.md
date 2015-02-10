@@ -34,6 +34,21 @@ Contriboard service is currently divided in five main user interface views. Thos
   * [BoardView](feature-board-view)
   * [GuestLoginView](feature-guest-login-view)
 
+## Client side requirements
+
+Current state
+
+  ***Windows 7, 8 and 8.1***
+  * Browsers Windows 7 / Chrome
+
+  ***Ubuntu 12.04 ->***
+  * Browsers Chrome 
+
+Future:
+
+  * 
+ 
+  
 
 ## Installation / Deployment Requirements
 
