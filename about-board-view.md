@@ -38,6 +38,10 @@ Dialogs can be closed by clicking on the `overlay`. Changes can be persisted by 
 - edit ticket description
 - change ticket colour
 - remove ticket
+- save changes
+- cancel changes
+
+Dialogs can be closed by clicking on the `overlay`. Changes can be persisted by saving.
 
 ## In the future, user and guest can...
 - copy tickets
