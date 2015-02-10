@@ -73,7 +73,7 @@ Non-functional requirements consists of operations described below.
   * Edit Board
   * Delete Board
 
-0.1 second: Limit for users feeling that they are directly manipulating objects in the UI. For example, this is the limit from the time the user selects a column in a table until that column should highlight or otherwise give feedback that it's selected. Ideally, this would also be the response time for sorting the column — if so, users would feel that they are sorting the table. (As opposed to feeling that they are ordering the computer to do the sorting for them.) [Jacob Nielsen Criterias](http://www.nngroup.com/articles/response-times-3-important-limits/)
+**0.1 second: Limit for users feeling that they are directly manipulating objects in the UI. For example, this is the limit from the time the user selects a column in a table until that column should highlight or otherwise give feedback that it's selected. Ideally, this would also be the response time for sorting the column — if so, users would feel that they are sorting the table. (As opposed to feeling that they are ordering the computer to do the sorting for them.) [Jacob Nielsen Criterias](http://www.nngroup.com/articles/response-times-3-important-limits/)**
 
 ***Response Class 1 second for main UI functions:***
 
