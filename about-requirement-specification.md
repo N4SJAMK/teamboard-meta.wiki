@@ -1,6 +1,6 @@
 # Requirement Specification for Contriboard 
 
-lorem ipsum
+This document is a specification about functional and non-functional requirements for Contriboard.
 
 ## About Product
 
@@ -11,7 +11,7 @@ lorem ipsum
 
   * [User](concept-user)
   * [Guest](concept-guest-user)
-  * Admin
+  * [Admin](concept-admin-user)
 
 
 ## Basic Use Scenarios
