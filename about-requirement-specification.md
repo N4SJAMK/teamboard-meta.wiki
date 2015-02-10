@@ -81,11 +81,13 @@ labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, qu
 
 ***Response Class 0.1 second for main UI functions:***
 
-  * Ticket creation end-to-end
-  * Ticket move end-to-end
-  * Ticket delete end-to-end
-  * Board Creation
-  * Board Deletion
+  * [Create Ticket](feature-ticket-life-cycle)
+  * [Edit Ticket](feature-ticket-life-cycle)
+  * [Move Ticket](feature-ticket-life-cycle)
+  * [Delete Ticket](feature-ticket-life-cycle)
+  * Board Creation end-to-end
+  * Board Editing end-to-end
+  * Board Deletion end-to-end
 
 0.1 second: Limit for users feeling that they are directly manipulating objects in the UI. For example, this is the limit from the time the user selects a column in a table until that column should highlight or otherwise give feedback that it's selected. Ideally, this would also be the response time for sorting the column — if so, users would feel that they are sorting the table. (As opposed to feeling that they are ordering the computer to do the sorting for them.) [Jacob Nielsen Criterias](http://www.nngroup.com/articles/response-times-3-important-limits/)
 
@@ -158,4 +160,3 @@ labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, qu
 ### Feedback
 
   * [Feedback](feature-feedback)
-
