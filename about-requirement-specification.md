@@ -154,16 +154,13 @@ Functional requirements consists of behaviors in features described below.
 
 ### User Interface
 
-  * [User Interface](feature-user-interface)
-  * [RegisterView](feature-register-view)
-  * [LoginView](feature-login-view)
-  * [WorkspaceView](feature-workspace-view)
-  * [BoardView](feature-board-view)
-  * [GuestLoginView](feature-guest-login-view)
-
-### Guest User Interface
-
+  * [Board View](feature-board-view)
   * [Guest Interface](feature-guest-interface)
+  * [Guest Login View](feature-guest-login-view)
+  * [Login View](feature-login-view)
+  * [Register View](feature-register-view)
+  * [User Interface](feature-user-interface)
+  * [Workspace View](feature-workspace-view)
   * [Guest User Account Management](feature-guest-user-account-management) *(proposal)*
 
 ### Export / Import
