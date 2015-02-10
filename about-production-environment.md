@@ -56,7 +56,7 @@ whole contriboard installations from nothing.
 
 ###Amazon web services
 
-Cloud platform where our servers are located. Provides private networks, wich we need.
+Cloud platform where our servers are located. Provides private networks, which we need.
 
 ###Docker
 
@@ -85,7 +85,7 @@ If a container crashes Sensu sends a message to flowdock which should alert the
 ops team.
 
 ##User Feedback
-User can give feedback through feedback system when using product. Well-functioning feedback loop reduces risks as well as improved collaboration reduces risk as stakeholders are intimately involved. Read more about the [feedback process](https://github.com/N4SJAMK/teamboard-meta/wiki/feedback-process)
+User can give feedback through feedback system when using product. Well-functioning feedback loop reduces risks as well as improved collaboration reduces risks, as stakeholders are intimately involved. Read more about the [feedback process](https://github.com/N4SJAMK/teamboard-meta/wiki/feedback-process)
 
 ###Uservoice
 Uservoice widget is integrated inside product.
@@ -94,5 +94,7 @@ Uservoice widget is integrated inside product.
 Uservoice keeps team updated about incoming feedback by giving notifications to Flowdock.
 
 ###Zapier
+Zapier recognizes bug reports from Uservoice feedbacks and sends to GitHub.
 
 ####GitHub
+Creates an issue of the incoming bug report.
