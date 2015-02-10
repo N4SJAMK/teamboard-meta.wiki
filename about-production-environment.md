@@ -52,6 +52,7 @@ whole contriboard installations out of nothing.
 Model-based testing tool for creating, maintaining and running tests. First model is created to reflect the system under test (SUT). Then it can be executed for example in offline mode to perform acceptance testing or online mode to perform performance testing. After model is created and tests execute properly, it can be attached to Jenkins so the process is automated and executed every time a new version of the SUT is built.  
 
 ###Robot Framework
+Generic testing automation framework for executing automated functionality test scripts. Robot scripts consist of simple, English keywords, making the scripts readable and easy to maintain, Making the scrip in RST -format makes it also possible to have the script as a full test document in GitHub wiki while still being able to execute it normally. This along its ease of use are the reasons why Robot Framework has been part of our tool chains, at least on some degree.
 
 ##Production
 
