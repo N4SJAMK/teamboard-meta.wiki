@@ -48,7 +48,8 @@ whole contriboard installations from nothing.
 
 ##Quality Assurance, Test Automation
 
-###Visual Test
+###Visual Test  
+Model-based testing tool for creating, maintaining and running tests. First model is created to reflect the system under test (SUT). Then it can be executed for example in offline mode to perform acceptance testing or online mode to perform performance testing. After model is created and tests execute properly, it can be attached to Jenkins so the process is automated and executed every time a new version of the SUT is built.  
 
 ###Robot Framework
 
