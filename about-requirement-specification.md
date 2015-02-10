@@ -9,8 +9,8 @@ lorem ipsum
 
 ## Actors  / User Roles
 
-  * User
-  * Guest
+  * [User](concept-user)
+  * [Guest](concept-guest)
   * Admin
 
 
