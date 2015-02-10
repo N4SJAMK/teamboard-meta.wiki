@@ -3,8 +3,8 @@
 ###Potential user can...
 
 - Add e-mail
-- Add password
-- Add password again to confirm
+- Create password
+- Confirm password
 - Register
 
 - Proceed to LoginView
