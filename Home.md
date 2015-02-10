@@ -49,5 +49,5 @@ As you may have noticed we have changed our name from Teamboard to Contriboard. 
 
 ## Features (for developers)
 
-Moved to Requirement Specification Feature List
+(Moved to Requirement Specification Feature List](about-requirement-specification)
 
