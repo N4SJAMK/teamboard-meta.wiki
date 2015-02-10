@@ -11,7 +11,7 @@ should navigate the user to the corresponding `BoardView`.
 - Navigate to a `BoardView`
 - `WorkspaceView` will display sidebar
 
-###Sidebar
+###Sidebar (In the future, do we need one?)
 
 - sidebar will display Contriboard logo
 - sidebar will display profile picture
