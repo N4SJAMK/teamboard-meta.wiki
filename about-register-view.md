@@ -11,4 +11,5 @@
 
 ###In the future user can...
 - Add username
+- Read "Terms of Use"
 - Proceed to Contriboard web-pages by pushing Contriboard logo
