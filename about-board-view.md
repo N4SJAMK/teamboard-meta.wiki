@@ -8,6 +8,8 @@ Board is a view where user and guests can create, edit and move tickets around i
 ## User can
 
 - edit a board
+- navigate to WorkspaceView
+- Generate and clear a shared URL
 
 ### EditBoardDialog (same as WorkspaceView)
 
@@ -21,10 +23,24 @@ Dialogs can be closed by clicking on the `overlay`. Changes can be persisted by 
 
 ## User and guest can
 
-- make tickets snap to grid
-- make tickets go wild
 - create tickets
 - move tickets
 - edit tickets
 - remove tickets
+- make tickets snap to grid
+- make tickets go wild
+
 - remove multiple tickets at the same time (is this necessary?)
+
+### EditTicketDialog
+
+- edit ticket `name`
+- edit ticket description
+- change ticket colour
+- remove ticket
+
+## In the future, user and guest can...
+- copy tickets
+- link tickets
+- comment tickets
+- add pictures in tickets?
