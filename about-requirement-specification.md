@@ -44,27 +44,21 @@ Test environment is used for testing new features in production kind of environm
 Single node development environment is used for developing new features.
 
   * Developer can install Contriboard as a Vagrant virtual machine.
-  * 
-  *
 
-## Non Functional Requirements
+## Non-functional Requirements
+
+Non-functional requirements consists of operations described below.
 
 ### Security
 
-  * 
-  * 
   * 
 
 ### Usability
 
   * 
-  * 
-  * 
 
 ### Back End Performance
 
-  * 
-  * 
   * 
 
 ### Response times for UI
@@ -75,32 +69,32 @@ Single node development environment is used for developing new features.
   * [Edit Ticket](feature-ticket-life-cycle)
   * [Move Ticket](feature-ticket-life-cycle)
   * [Delete Ticket](feature-ticket-life-cycle)
-  * Board Creation end-to-end
-  * Board Editing end-to-end
-  * Board Deletion end-to-end
+  * Create Board
+  * Edit Board
+  * Delete Board
 
 0.1 second: Limit for users feeling that they are directly manipulating objects in the UI. For example, this is the limit from the time the user selects a column in a table until that column should highlight or otherwise give feedback that it's selected. Ideally, this would also be the response time for sorting the column — if so, users would feel that they are sorting the table. (As opposed to feeling that they are ordering the computer to do the sorting for them.) [Jacob Nielsen Criterias](http://www.nngroup.com/articles/response-times-3-important-limits/)
 
 ***Response Class 1 second for main UI functions:***
 
-  * Board Share Creation
-  * Background change
-  * Login
-  * Logout
-  * Export of 25 tickets
+  * Share Board
+  * Change Background
+  * Log in
+  * Log out
+  * Export 25 tickets
 
 1 second: Limit for users feeling that they are freely navigating the command space without having to unduly wait for the computer. A delay of 0.2–1.0 seconds does mean that users notice the delay and thus feel the computer is "working" on the command, as opposed to having the command be a direct effect of the users' actions. Example: If sorting a table according to the selected column can't be done in 0.1 seconds, it certainly has to be done in 1 second, or users will feel that the UI is sluggish and will lose the sense of "flow" in performing their task. For delays of more than 1 second, indicate to the user that the computer is working on the problem, for example by changing the shape of the cursor. [Jacob Nielsen Criterias](http://www.nngroup.com/articles/response-times-3-important-limits/)
 
 ***Response Class 10  second for main UI functions:***
 
- * Background upload
- * Export of 250 tickets
+ * Upload Background
+ * Export 250 tickets
 
 10 seconds: Limit for users keeping their attention on the task. Anything slower than 10 seconds needs a percent-done indicator as well as a clearly signposted way for the user to interrupt the operation. Assume that users will need to reorient themselves when they return to the UI after a delay of more than 10 seconds. Delays of longer than 10 seconds are only acceptable during natural breaks in the user's work, for example when switching tasks. [Jacob Nielsen Criterias](http://www.nngroup.com/articles/response-times-3-important-limits/)
 
 ## Functional Requirements
 
-Functional requirements consists of features described below.
+Functional requirements consists of behaviors in features described below.
 
 ### General
 
