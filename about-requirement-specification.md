@@ -69,9 +69,9 @@ Non-functional requirements consists of operations described below.
   * [Edit Ticket](feature-ticket-life-cycle)
   * [Move Ticket](feature-ticket-life-cycle)
   * [Delete Ticket](feature-ticket-life-cycle)
-  * Create Board
-  * Edit Board
-  * Delete Board
+  * [Create Board](feature-board-life-cycle)
+  * [Edit Board](feature-board-life-cycle)
+  * [Delete Board](feature-board-life-cycle)
 
 *"0.1 second: Limit for users feeling that they are directly manipulating objects in the UI. For example, this is the limit from the time the user selects a column in a table until that column should highlight or otherwise give feedback that it's selected. Ideally, this would also be the response time for sorting the column — if so, users would feel that they are sorting the table. (As opposed to feeling that they are ordering the computer to do the sorting for them.)" [-Jacob Nielsen Criterias](http://www.nngroup.com/articles/response-times-3-important-limits/)*
 
@@ -101,10 +101,10 @@ Functional requirements consists of behaviors in features described below.
   * [Landing Page](feature-landing-page)
   * [Localization](feature-localization)
   * [New Relic integration](feature-new-relic)
-  * [Administration](feature-administration) ***(proposal)***
-  * [Beginner tutorial](feature-tutorial) ***(proposal)***
-  * [Event Log](feature-event-log) ***(proposal)***
-  * [User Friendly Error Handling](feature-user-friendly-error-message) ***(proposal)***
+  * [Administration](feature-administration) *(proposal)*
+  * [Beginner tutorial](feature-tutorial) *(proposal)*
+  * [Event Log](feature-event-log) *(proposal)*
+  * [User Friendly Error Handling](feature-user-friendly-error-message) *(proposal)*
 
 ### Authentication
 
@@ -121,9 +121,9 @@ Functional requirements consists of behaviors in features described below.
   * [Select Board Background](feature-board-background-select)
   * [Snap-to-grid](feature-snap-to-grid)
   * [Ticket Life Cycle](feature-ticket-life-cycle)
-  * [Commenting System](feature-ticket-commenting-system) ***(proposal)***
-  * [Double Click Ticket Creation](feature-double-click-ticket-creation) ***(proposal)***
-  * [Ticket Color Picker](feature-color-picker) ***(proposal)***
+  * [Commenting System](feature-ticket-commenting-system) *(proposal)*
+  * [Double Click Ticket Creation](feature-double-click-ticket-creation) *(proposal)*
+  * [Ticket Color Picker](feature-color-picker) *(proposal)*
 
 ### User Interface
 
@@ -132,13 +132,13 @@ Functional requirements consists of behaviors in features described below.
 ### Guest User Interface
 
   * [Guest Interface](feature-guest-interface)
-  * [Guest User Account Management](feature-guest-user-account-management) ***(proposal)***
+  * [Guest User Account Management](feature-guest-user-account-management) *(proposal)*
 
 ### Export / Import
 
-  * [Board Background Import](feature-board-background-import) ***(proposal)***
-  * [Board Image Export](feature-board-image-export) ***(proposal)***
-  * [Ticket Export](feature-export-import) ***(proposal)***
+  * [Board Background Import](feature-board-background-import) *(proposal)*
+  * [Board Image Export](feature-board-image-export) *(proposal)*
+  * [Ticket Export](feature-export-import) *(proposal)*
 
 ### Feedback
 
