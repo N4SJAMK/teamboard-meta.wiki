@@ -1,6 +1,6 @@
 # Requirement Specification for Contriboard 
 
-This document is a specification about functional and non-functional requirements for Contriboard.
+This document is a specification about non-functional and functional requirements for Contriboard.
 
 ## Actors  / User Roles
 
@@ -16,60 +16,58 @@ Primary use case is to provide a virtual collaboration environment for members o
 
 ![](https://camo.githubusercontent.com/1429ec848bc406a1bc7f38874188e4af03d3ee46/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f6c6f7076357a6a6a337076676261392f757365725f6a6f75726e6579732d30322e706e673f646c3d31)
 
-   * User has registered to Contriboard service
-   * User logs in to Contriboard service
-   * User creates a board and shares it through URL
-   * User invites Guests on the board by sending the URL to specific people
-   * User and all Guests use the same board for sharing ideas
+   * User has registered to Contriboard service.
+   * User logs in to Contriboard service.
+   * User creates a board and shares it through URL.
+   * User invites Guests on the board by sending the URL to specific people.
+   * User and all Guests use the same board for sharing ideas.
    * User wraps up the results of the brainstorm session and exports the information as simple format for all participants of the session (e.g. excel, notepad, json).
 
 ## Installation / Deployment Requirements
 
-There is a need to deploy contriboard for different purposes. 
+Contriboard can be deployed for different purposes:
 
-  * Contriboard is able to deploy as test environment
-  * Contriboard is able to deploy as production environment
-  * Contriboard is able to deploy as single node development environment
+  * Contriboard can be deployed as a production environment.
+  * Contriboard can be deployed as a single node development environment.
+  * Contriboard can be deployed as a test environment.
 
 ### Cloud Production Deployment
 
+Production environment is accessible for public usage.
+
 ### Cloud Test Deployment
 
-Test deployment is used for testing new features in production kind of environment. 
-
+Test environment is used for testing new features in production kind of environment. 
 
 ### Single Node Development environment
 
-Single node development environment is used for develop new features for the Contriboard. 
+Single node development environment is used for developing new features.
 
-  * Developer can install Contriboard as one vagrant virtual machine
-
-
-
+  * Developer can install Contriboard as a Vagrant virtual machine.
   * 
-
-
-## Functional Requirements
-
-Look at Features below
+  *
 
 ## Non Functional Requirements
 
-labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur?
-
 ### Security
 
-  * Requirement1
-  * Requirement2
-  * Requirement2
-
+  * 
+  * 
+  * 
 
 ### Usability
 
+  * 
+  * 
+  * 
 
 ### Back End Performance
 
-### UI Performance
+  * 
+  * 
+  * 
+
+### Response times for UI
 
 ***Response Class 0.1 second for main UI functions:***
 
@@ -95,14 +93,14 @@ labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, qu
 
 ***Response Class 10  second for main UI functions:***
 
-
  * Background upload
  * Export of 250 tickets
 
-
 10 seconds: Limit for users keeping their attention on the task. Anything slower than 10 seconds needs a percent-done indicator as well as a clearly signposted way for the user to interrupt the operation. Assume that users will need to reorient themselves when they return to the UI after a delay of more than 10 seconds. Delays of longer than 10 seconds are only acceptable during natural breaks in the user's work, for example when switching tasks. [Jacob Nielsen Criterias](http://www.nngroup.com/articles/response-times-3-important-limits/)
 
-## Contriboard Features
+## Functional Requirements
+
+Functional requirements consists of features described below.
 
 ### General
 
@@ -151,7 +149,5 @@ labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, qu
   * [Feedback](feature-feedback)
 
 ### Integrations
-
-
 
 ### Interfaces
