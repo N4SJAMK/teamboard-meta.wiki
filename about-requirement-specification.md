@@ -10,28 +10,20 @@ This document is a specification about functional and non-functional requirement
 
 ## Basic Use Scenarios
 
-Primary use case is to provide a virtual collaboration "board" for selected team of people. The team members "Guests" are able to describe share ideas as virtual "post-it"-format. One user is known as "PowerUser" and he/she is able to create a new board and invite guest user on the board. 
-
+Primary use case is to provide a virtual collaboration environment for members of selected team. One member logs in as a User and creates a board which can be sent to other members as an URL. Members who receive the url can join the board as Guests who are able to share ideas as virtual "post-it" -tickets on the board.
 
 ## Customer journey map for primary use case
 
 ![](https://camo.githubusercontent.com/1429ec848bc406a1bc7f38874188e4af03d3ee46/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f6c6f7076357a6a6a337076676261392f757365725f6a6f75726e6579732d30322e706e673f646c3d31)
 
-   * Power user has registered as a user of Contriboard service
-   * PowerUser logs in to Contriboard service
-   * PowerUser creates a board, and creates also a shared web link for a board
-   * PowerÚser invites guest on the board by sending share link to known people
-   * All board user (PowerUser and Guests) are using same board to share knowledge and ideas
-   * At the end PowerUser is wrapping up brainstorming results and exports all information as simple format to all participants of brainstorm session. (Excel, notepad, json) 
- 
-
-
+   * User has registered to Contriboard service
+   * User logs in to Contriboard service
+   * User creates a board and shares it through URL
+   * User invites Guests on the board by sending the URL to specific people
+   * User and all Guests use the same board for sharing ideas
+   * User wraps up the results of the brainstorm session and exports the information as simple format for all participants of the session (e.g. excel, notepad, json).
 
 ## Installation / Deployment Requirements
-
-
-
-
 
 There is a need to deploy contriboard for different purposes. 
 
