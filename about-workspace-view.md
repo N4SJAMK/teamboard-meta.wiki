@@ -12,8 +12,26 @@ should navigate the user to the corresponding `BoardView`.
 - `WorkspaceView` will display sidebar
 
 ###Sidebar
+
+- sidebar will display Contriboard logo
 - sidebar will display profile picture
-- 
+- sidebar will display log out button
+- sidebar will display language button
+- sidebar will display feedback button
+
+####User can...
+
+- log out
+- change language
+- give feedback
+
+#### In the future, user can...
+
+- change profile picture
+- change user name
+- change email
+- change password
+
 
 ###BoardPreview
 
