@@ -98,45 +98,47 @@ Functional requirements consists of behaviors in features described below.
 
 ### General
 
+  * [Landing Page](feature-landing-page)
+  * [Localization](feature-localization)
+  * [New Relic integration](feature-new-relic)
+  * [Administration](feature-administration) ***(proposal)***
+  * [Beginner tutorial](feature-tutorial) ***(proposal)***
+  * [Event Log](feature-event-log) ***(proposal)***
+  * [User Friendly Error Handling](feature-user-friendly-error-message) ***(proposal)***
+
+### Authentication
+
   * [Authentication](feature-authentication)
   * [Registration](feature-registration)
-  * [Administration](feature-administration)  
-  * [Localization](feature-localization)  
-  * [Beginner tutorial](feature-tutorial)
-  * [Ticket Life Cycle](feature-ticket-life-cycle)
-  * [New Relic integration](feature-new-relic) 
-  * [Landing Page](feature-landing-page)
-  * [User Friendly Error Handling](feature-user-friendly-error-message)
 
 ### Workspace 
 
-  * [Board Creation]
-  * [Sharing boards by url](feature-board-sharing)
-  * [Commenting System](feature-ticket-commenting-system) - proposal
-  * [Event Log](feature-event-log) - proposal
-  * Board Background upload - proposal
+  * [Board Life Cycle](feature-board-life-cycle)
+  * [Board Sharing](feature-board-sharing)
 
 ### Board 
 
-  * [Board Naming]
-  * [Background Selector]
-  * [Snap-to-grid]
-  * [Double Click Ticket Creation](feature-double-click-ticket-creation)
+  * [Select Board Background](feature-board-background-select)
+  * [Snap-to-grid](feature-snap-to-grid)
+  * [Ticket Life Cycle](feature-ticket-life-cycle)
+  * [Commenting System](feature-ticket-commenting-system) ***(proposal)***
+  * [Double Click Ticket Creation](feature-double-click-ticket-creation) ***(proposal)***
+  * [Ticket Color Picker](feature-color-picker) ***(proposal)***
+
+### User Interface
+
+  * [User Interface](feature-user-interface)
 
 ### Guest User Interface
 
   * [Guest Interface](feature-guest-interface)
-  * [Guest User Account Managment](feature-guest-user-account-management)
-
-### Power User Interface
-
-  * [Power User Interface](feature-power-user-interface)
-  * [Board Image Export](feature-board-image-export)
-  * [Color picker](feature-color-picker)
+  * [Guest User Account Management](feature-guest-user-account-management) ***(proposal)***
 
 ### Export / Import
 
-  * [Ticket Export](feature-export-import)
+  * [Board Background Import](feature-board-background-import) ***(proposal)***
+  * [Board Image Export](feature-board-image-export) ***(proposal)***
+  * [Ticket Export](feature-export-import) ***(proposal)***
 
 ### Feedback
 
