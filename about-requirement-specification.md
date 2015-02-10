@@ -2,17 +2,11 @@
 
 This document is a specification about functional and non-functional requirements for Contriboard.
 
-## About Product
-
-
-
-
 ## Actors  / User Roles
 
   * [User](concept-user)
   * [Guest](concept-guest-user)
   * [Admin](concept-admin-user)
-
 
 ## Basic Use Scenarios
 
