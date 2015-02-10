@@ -9,9 +9,10 @@ lorem ipsum
 
 ## Actors  / User Roles
 
-  * PowerUser
-  * GuestUser
-  * AdminUser
+  * User
+  * Guest
+  * Admin
+
 
 ## Basic Use Scenarios
 
