@@ -45,23 +45,9 @@ As you may have noticed we have changed our name from Teamboard to Contriboard. 
 - [List of Issues to be solved](latest-issues-on-the-table)
 
 
+
+
 ## Features (for developers)
 
-- [Feedback](feature-feedback)
-- [Authentication](feature-authentication)
-- [Administration](feature-administration)
-- [Localization](feature-localization)
-- [Beginner tutorial](feature-tutorial)
-- [Color picker](feature-color-picker)
-- [New Relic integration](feature-new-relic) - [Issue #114](../issues/114)
-- [Guest Interface](feature-guest-interface) - [Issue #111](../issues/111)
-- [Power User Interface](feature-power-user-interface) - [Issue #112](../issues/112)
-- [Sharing boards by url](feature-board-sharing) - [Issue #113](../issues/113)
-- [Ticket Life Cycle](feature-ticket-life-cycle) - [Issue #117](../issues/117)
-- [Ticket Export](feature-export-import) - [Issue #118](../issues/118)
-- [Board Image Export](feature-board-image-export) - [Issue #119](../issues/119)
-- [Landing Page](feature-landing-page) - [Issue #116](../issues/116)
-- [Guest User Account Managment](feature-guest-user-account-management) - [Issue #120](../issues/120)
-- [Commenting System](feature-ticket-commenting-system) - [Issue #121](../issues/121)
-- [Event Log](feature-event-log) - [Issue #122](../issues/122)
-- [User Friendly Error Handling](feature-user-friendly-error-message) - [Issue #123](../issues/123)
+Moved to Requirement Specification Feature List
+
