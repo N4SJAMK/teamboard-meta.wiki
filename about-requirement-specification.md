@@ -8,6 +8,35 @@ This document is a specification about non-functional and functional requirement
   * [Guest](concept-guest-user)
   * [Admin](concept-admin-user)
 
+User Roles are described inside concept descriptions
+
+## Actor/Stakeholder roles
+
+Guest Roles
+
+  * [Guest role - Old user]
+  * [Guest role - Young User]
+  * [Guest role - Bad Behaving Person]
+  * [Guest role - Advanced User]
+
+User Roles
+
+  * [User role - Old user]
+  * [User Role - Young User]
+  * [User Role - Bad Behaving Person]
+  * [User Role - Advanced User]
+  * [User Role - User of competitor product]
+  * [User Role - Team worker]
+  * [User Role - Individualist]
+
+Admin Roles
+
+  * [Developer User]
+  * [Service Admin]
+  * [Service Developer]
+  * [Service Tester]
+  * [Service Provider]
+
 ## Basic Use Scenarios
 
 Primary use case is to provide a virtual collaboration environment for members of selected team. One member logs in as a User and creates a board which can be sent to other members as an URL. Members who receive the url can join the board as Guests who are able to share ideas as virtual "post-it" -tickets on the board.
