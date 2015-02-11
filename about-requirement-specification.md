@@ -36,16 +36,18 @@ Contriboard service is currently divided into five different views. These are as
 
 ## Client side requirements
 
-Windows 7, 8, 8.1 and Ubuntu 12.04 ->
-
-**Current state:**
+**Operating System**
   
+  * Windows 7
+  * Windows 8
+  * Windows 8.1
+  * Ubuntu 12.04 ->
+
+**Browser**
+
   * Chrome
   * Firefox
-
-**Future:**
-
-  * Internet Explorer 9+
+  * Internet Explorer 9+ *(in the future)*
  
 ## Installation / Deployment Requirements
 
