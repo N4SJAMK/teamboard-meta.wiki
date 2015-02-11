@@ -1,4 +1,4 @@
-# Experimental Stakeholder list
+# Experimental product users list
 
 This is a collection of several stakeholder which are connected to our product
 
