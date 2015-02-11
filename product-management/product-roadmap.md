@@ -4,22 +4,24 @@
 
 System release V 0.1 (client version xxxx. api version zzzz, io version yyyy)
 
-### Status 18.2.2015
+### Status xx.2.2015
 
-New UI under work!
+New UI under work! 
 
-### Implemented features: 
+### Implemented/accepted features in Sprint 2: 
 
   * [Landing Page](feature-landing-page)
+  * [Login View](feature-login-view)
+  * [Minimap](feature-minimap)  
+  * [New Relic integration](feature-new-relic) 
 
-### In Road Map: 
+### Road Map for future: 
 
   * [Localization](feature-localization) *(proposal)*
   * [Administration](feature-administration) *(proposal)*
   * [Beginner tutorial](feature-tutorial) *(proposal)*
   * [Event Log](feature-event-log) *(proposal)*
   * [Error Notifications](feature-error-notifications) *(proposal)*
-  * [Authentication](feature-authentication) (removed)
   * [Registration](feature-registration-authentication) *(proposal)*
   * [Board Life Cycle](feature-board-life-cycle) *(proposal)*
   * [Board Sharing](feature-board-sharing) *(proposal)*
@@ -30,18 +32,15 @@ New UI under work!
   * [Ticket Life Cycle](feature-ticket-life-cycle) 
   * [Commenting System](feature-ticket-commenting-system) *(proposal)*
   * [Double Click Ticket Creation](feature-double-click-ticket-creation) *(proposal)*
-  * [Ticket Color Picker](feature-color-picker) *(proposal)*
-  * [Minimap](feature-minimap) 
-  * [Board View](feature-board-view)  (*proposal*)
   * [Guest Login View](feature-guest-login-view) (*proposal*)
-  * [Login View](feature-login-view)
   * [Register View](feature-register-view)
   * [Workspace View](feature-workspace-view) (*proposal*)
   * [Board Background Import](feature-board-background-import) *(proposal)*
   * [Board Image Export](feature-board-image-export) *(proposal)*
   * [Ticket Export](feature-ticket-export-import) *(proposal)*
   * [Feedback](feature-feedback) *(proposal)*
-  * [New Relic integration](feature-new-relic) 
+  * [Ticket Life Cycle](feature-ticket-life-cycle)
+
 
 
 
