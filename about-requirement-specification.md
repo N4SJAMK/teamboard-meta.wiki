@@ -152,7 +152,7 @@ Functional requirements consists of behaviors in features described below.
   * [Commenting System](feature-ticket-commenting-system) *(proposal)*
   * [Double Click Ticket Creation](feature-double-click-ticket-creation) *(proposal)*
   * [Ticket Color Picker](feature-color-picker) *(proposal)*
-
+  * [Minimap](feature-minimap) 
 ### User Interface
 
   * [Board View](feature-board-view)  (*proposal*)
@@ -160,6 +160,7 @@ Functional requirements consists of behaviors in features described below.
   * [Login View](feature-login-view)
   * [Register View](feature-register-view)
   * [Workspace View](feature-workspace-view) (*proposal*)
+
 
 ### Export / Import
 
