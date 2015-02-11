@@ -1,15 +1,48 @@
 # Feature Road Map 
 
+## New Hope 2015
 
-# New Hope 2015
+System release V 0.1 (client version xxxx. api version zzzz, io version yyyy)
 
-V 0.1
+### Status 18.2.2015
 
-  * React Based Interface
-  * Board Creation
-  * Board Delete
-  * Double Click Ticket Creation
-  * 
+New UI under work!
+
+### Implemented features: 
+
+  * [Landing Page](feature-landing-page)
+
+### In Road Map: 
+
+  * [Localization](feature-localization) *(proposal)*
+  * [Administration](feature-administration) *(proposal)*
+  * [Beginner tutorial](feature-tutorial) *(proposal)*
+  * [Event Log](feature-event-log) *(proposal)*
+  * [Error Notifications](feature-error-notifications) *(proposal)*
+  * [Authentication](feature-authentication) (removed)
+  * [Registration](feature-registration-authentication) *(proposal)*
+  * [Board Life Cycle](feature-board-life-cycle) *(proposal)*
+  * [Board Sharing](feature-board-sharing) *(proposal)*
+  * [Workspace Search](feature-search) *(proposal)*
+  * [Profile Management](feature-profile-management) *(proposal)*
+  * [Select Board Background](feature-board-background-select) *(proposa)*
+  * [Snap-to-grid](feature-snap-to-grid)
+  * [Ticket Life Cycle](feature-ticket-life-cycle) 
+  * [Commenting System](feature-ticket-commenting-system) *(proposal)*
+  * [Double Click Ticket Creation](feature-double-click-ticket-creation) *(proposal)*
+  * [Ticket Color Picker](feature-color-picker) *(proposal)*
+  * [Minimap](feature-minimap) 
+  * [Board View](feature-board-view)  (*proposal*)
+  * [Guest Login View](feature-guest-login-view) (*proposal*)
+  * [Login View](feature-login-view)
+  * [Register View](feature-register-view)
+  * [Workspace View](feature-workspace-view) (*proposal*)
+  * [Board Background Import](feature-board-background-import) *(proposal)*
+  * [Board Image Export](feature-board-image-export) *(proposal)*
+  * [Ticket Export](feature-ticket-export-import) *(proposal)*
+  * [Feedback](feature-feedback) *(proposal)*
+  * [New Relic integration](feature-new-relic) 
+
 
 
 
