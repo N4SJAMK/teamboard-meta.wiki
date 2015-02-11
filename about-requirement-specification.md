@@ -26,30 +26,28 @@ Primary use case is to provide a virtual collaboration environment for members o
 
 ## General User Interface requirements
 
-Contriboard service is currently divided in five main user interface views. Those views are listed below:
+Contriboard service is currently divided into five different views. These are as listed below:
 
-  * [RegisterView](feature-register-view)
-  * [LoginView](feature-login-view)
-  * [WorkspaceView](feature-workspace-view)
-  * [BoardView](feature-board-view)
-  * [GuestLoginView](feature-guest-login-view)
+  * [Register View](feature-register-view)
+  * [Login View](feature-login-view)
+  * [Workspace View](feature-workspace-view)
+  * [Board View](feature-board-view)
+  * [Guest Login View](feature-guest-login-view)
 
 ## Client side requirements
 
-Current state
+Current state:
 
   ***Windows 7, 8 and 8.1***
-  * Browsers Windows 7 / Chrome
+  * Chrome, Firefox, Internet Explorer 9+
 
   ***Ubuntu 12.04 ->***
-  * Browsers Chrome 
+  * Chrome, Firefox
 
 Future:
 
   * 
  
-  
-
 ## Installation / Deployment Requirements
 
 Contriboard can be deployed for different purposes:
@@ -104,18 +102,18 @@ Non-functional requirements consists of operations described below.
 
 ***Response Class 1 second for main UI functions:***
 
-  * Share Board
-  * Change Background
-  * Log in
-  * Log out
-  * Export 25 tickets
+  * [Share Board](feature-board-sharing)
+  * [Change Background](feature-board-background-select)
+  * [Log in](feature-authentication)
+  * [Log out](feature-authentication)
+  * [Export 25 tickets](feature-export-import)
 
 *"1 second: Limit for users feeling that they are freely navigating the command space without having to unduly wait for the computer. A delay of 0.2–1.0 seconds does mean that users notice the delay and thus feel the computer is "working" on the command, as opposed to having the command be a direct effect of the users' actions. Example: If sorting a table according to the selected column can't be done in 0.1 seconds, it certainly has to be done in 1 second, or users will feel that the UI is sluggish and will lose the sense of "flow" in performing their task. For delays of more than 1 second, indicate to the user that the computer is working on the problem, for example by changing the shape of the cursor." [-Jacob Nielsen Criterias](http://www.nngroup.com/articles/response-times-3-important-limits/)*
 
 ***Response Class 10  second for main UI functions:***
 
- * Upload Background
- * Export 250 tickets
+ * [Upload Background](feature-board-background-import)
+ * [Export 250 tickets](feature-export-import)
 
 *"10 seconds: Limit for users keeping their attention on the task. Anything slower than 10 seconds needs a percent-done indicator as well as a clearly signposted way for the user to interrupt the operation. Assume that users will need to reorient themselves when they return to the UI after a delay of more than 10 seconds. Delays of longer than 10 seconds are only acceptable during natural breaks in the user's work, for example when switching tasks." [-Jacob Nielsen Criterias](http://www.nngroup.com/articles/response-times-3-important-limits/)*
 
