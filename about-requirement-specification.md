@@ -38,12 +38,8 @@ Contriboard service is currently divided into five different views. These are as
 
 **Current state:**
 
-Windows 7, 8 and 8.1
+Windows 7, 8, 8.1 and Ubuntu 12.04 ->
   
-  * Chrome, Firefox
-
-Ubuntu 12.04 ->
-
   * Chrome, Firefox
 
 Future:
