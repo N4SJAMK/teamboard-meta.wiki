@@ -133,6 +133,7 @@ Functional requirements consists of behaviors in features described below.
   * [Beginner tutorial](feature-tutorial) *(proposal)*
   * [Event Log](feature-event-log) *(proposal)*
   * [Error Notifications](feature-error-notifications) *(proposal)*
+    
 
 ### Authentication
 
@@ -143,6 +144,8 @@ Functional requirements consists of behaviors in features described below.
 
   * [Board Life Cycle](feature-board-life-cycle) *(proposal)*
   * [Board Sharing](feature-board-sharing) *(proposal)*
+  * [Workspace Search](feature-search) *(proposal)*
+  * [Profile Management](feature-profile-management) *(proposal)*
 
 ### Board 
 
@@ -176,3 +179,8 @@ Functional requirements consists of behaviors in features described below.
   * [New Relic integration](feature-new-relic) 
 
 ### Interfaces
+
+
+### Future Features
+
+   * [Key Shortcuts]
