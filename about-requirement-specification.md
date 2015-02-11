@@ -54,9 +54,11 @@ Contriboard service is currently divided into five different views. These are as
 
 Contriboard can be deployed for different purposes:
 
-  * Contriboard can be deployed as a production environment.
+  * Contriboard can be deployed as a production environment (docker enabled).
   * Contriboard can be deployed as a single node development environment.
-  * Contriboard can be deployed as a test environment.
+  * Contriboard can be deployed as a test environment (docker enabled).
+
+
 
 ### Cloud Production Deployment
 
@@ -71,6 +73,8 @@ Test environment is used for testing new features in production kind of environm
 Single node development environment is used for developing new features.
 
   * Developer can install Contriboard as a Vagrant virtual machine.
+  * Developer can install Contriboard as a single node with docker enabled.
+
 
 ## Non-functional Requirements
 
@@ -84,9 +88,6 @@ Non-functional requirements consists of operations described below.
 
   * 
 
-### Back End Performance
-
-  * 
 
 ### Response times for UI
 
@@ -126,52 +127,51 @@ Functional requirements consists of behaviors in features described below.
 ### General
 
   * [Landing Page](feature-landing-page)
-  * [Localization](feature-localization)
+  * [Localization](feature-localization) *(proposal)*
 
   * [Administration](feature-administration) *(proposal)*
   * [Beginner tutorial](feature-tutorial) *(proposal)*
   * [Event Log](feature-event-log) *(proposal)*
-  * [User Friendly Error Handling](feature-user-friendly-error-message) *(proposal)*
+  * [Error Notifications](feature-error-notifications) *(proposal)*
 
 ### Authentication
 
-  * [Authentication](feature-authentication)
-  * [Registration](feature-registration)
+  * [Authentication](feature-authentication) (removed)
+  * [Registration](feature-registration-authentication) *(proposal)*
 
 ### Workspace 
 
-  * [Board Life Cycle](feature-board-life-cycle)
-  * [Board Sharing](feature-board-sharing)
+  * [Board Life Cycle](feature-board-life-cycle) *(proposal)*
+  * [Board Sharing](feature-board-sharing) *(proposal)*
 
 ### Board 
 
-  * [Select Board Background](feature-board-background-select)
+  * [Select Board Background](feature-board-background-select) *(proposa)*
   * [Snap-to-grid](feature-snap-to-grid)
-  * [Ticket Life Cycle](feature-ticket-life-cycle)
+  * [Ticket Life Cycle](feature-ticket-life-cycle) 
   * [Commenting System](feature-ticket-commenting-system) *(proposal)*
   * [Double Click Ticket Creation](feature-double-click-ticket-creation) *(proposal)*
   * [Ticket Color Picker](feature-color-picker) *(proposal)*
 
 ### User Interface
 
-  * [Board View](feature-board-view)
-  * [Guest Login View](feature-guest-login-view)
+  * [Board View](feature-board-view)  (*proposal*)
+  * [Guest Login View](feature-guest-login-view) (*proposal*)
   * [Login View](feature-login-view)
   * [Register View](feature-register-view)
-  * [Workspace View](feature-workspace-view)
+  * [Workspace View](feature-workspace-view) (*proposal*)
 
 ### Export / Import
 
   * [Board Background Import](feature-board-background-import) *(proposal)*
   * [Board Image Export](feature-board-image-export) *(proposal)*
-  * [Ticket Export](feature-export-import) *(proposal)*
+  * [Ticket Export](feature-ticket-export-import) *(proposal)*
 
 ### Feedback
 
-  * [Feedback](feature-feedback)
-
+  * [Feedback](feature-feedback) *(proposal)*
 ### Integrations
 
-  * [New Relic integration](feature-new-relic)
+  * [New Relic integration](feature-new-relic) 
 
 ### Interfaces
