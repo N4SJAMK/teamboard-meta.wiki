@@ -126,7 +126,7 @@ Functional requirements consists of behaviors in features described below.
 
   * [Landing Page](feature-landing-page)
   * [Localization](feature-localization)
-  * [New Relic integration](feature-new-relic)
+
   * [Administration](feature-administration) *(proposal)*
   * [Beginner tutorial](feature-tutorial) *(proposal)*
   * [Event Log](feature-event-log) *(proposal)*
@@ -170,5 +170,7 @@ Functional requirements consists of behaviors in features described below.
   * [Feedback](feature-feedback)
 
 ### Integrations
+
+  * [New Relic integration](feature-new-relic)
 
 ### Interfaces
