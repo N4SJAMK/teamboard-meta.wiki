@@ -136,8 +136,8 @@ Non-functional requirements consists of operations described below.
 
   * [Share Board](feature-board-sharing)
   * [Change Background](feature-board-background-select)
-  * [Log in](feature-authentication)
-  * [Log out](feature-authentication)
+  * [Log in](feature-registration-authentication)
+  * [Log out](feature-registration-authentication)
   * [Export 25 tickets](feature-export-import)
 
 *"1 second: Limit for users feeling that they are freely navigating the command space without having to unduly wait for the computer. A delay of 0.2–1.0 seconds does mean that users notice the delay and thus feel the computer is "working" on the command, as opposed to having the command be a direct effect of the users' actions. Example: If sorting a table according to the selected column can't be done in 0.1 seconds, it certainly has to be done in 1 second, or users will feel that the UI is sluggish and will lose the sense of "flow" in performing their task. For delays of more than 1 second, indicate to the user that the computer is working on the problem, for example by changing the shape of the cursor." [-Jacob Nielsen Criterias](http://www.nngroup.com/articles/response-times-3-important-limits/)*
@@ -166,8 +166,8 @@ Functional requirements consists of behaviors in features described below.
 
 ### Authentication
 
-  * [Authentication](feature-authentication) (removed)
-  * [Registration](feature-registration-authentication) *(proposal)*
+
+  * [Registration & Authentication](feature-registration-authentication) *(proposal)*
 
 ### Workspace 
 
