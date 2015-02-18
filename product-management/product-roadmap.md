@@ -4,19 +4,19 @@
 
 System release V 0.1 (client version xxxx. api version zzzz, io version yyyy)
 
-### Status xx.2.2015
+### Status 18.2.2015
 
 New UI under work! 
 
 ### Implemented/accepted features in Sprint 2: 
 
   * [Landing Page](feature-landing-page)
-  * [Login View](feature-login-view)
   * [Minimap](feature-minimap)  
   * [New Relic integration](feature-new-relic) 
 
 ### Road Map for future: 
 
+  * [Login View](feature-login-view)
   * [Localization](feature-localization) *(proposal)*
   * [Administration](feature-administration) *(proposal)*
   * [Beginner tutorial](feature-tutorial) *(proposal)*
