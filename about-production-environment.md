@@ -16,9 +16,10 @@ A storage for pictures and other data.
 Chat to enhance communication between teams and other stakeholders. With the User voice integration, Flowdock notifies about feedback coming from users. This allows us to react better and faster.
 
 ####Hubot
-This fast fellow lives in our Flowdock channel. Hubot can be used with many
-different chat services using different adapters. Hubot is open source project
-written in CoffeeScript on Node.js. There are many useless and useful
+This fast fellow lives in our Flowdock channel. Hubot is an irc bot that can be
+used with many different chat services using different adapters. Hubot is open
+source project written in CoffeeScript on Node.js. There are many useless and
+useful
 [plugins](https://github.com/github/hubot-scripts/tree/master/src/scripts)
 available for hubot. Our favorite is one of our employee's lunch plugin that
 fetches all the near lunch choices for us when it's lunch time.
