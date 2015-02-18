@@ -3,7 +3,7 @@
 ## Current System
 ![teamboard-system](https://www.dropbox.com/s/aypqpysvrh11a31/contriboard-architecture.png?dl=1)
 
-### teamboard-client
+### teamboard-client (Soon will be replaced with teamboard-client-react)
 Your basic Angular application with IScroll and Greensock for dragging and
 stuff.
 - The user joins a `room` using `teamboard-io` when entering a `board`.
