@@ -14,4 +14,4 @@ Zapier has a lot of options to choose. We can (and should) for example filter th
 ## Flowdock integration
 Contriboard feedback (UserVoice) is integrated with our team chat Flowdock. This integration enables more rapid actions with incoming feedback and makes feedback more transparent to all team members.
 
-![](https://docs.google.com/drawings/d/1hEtgYKqaTL65qe92xEswypDDJXRkjqx61qM9A9he4E0/pub?w=803&h=877)
+![Feedback process]( https://www.lucidchart.com/publicSegments/view/54e1eca2-5418-4b3e-a447-03930a009737/image.png)
