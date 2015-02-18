@@ -19,6 +19,7 @@ Chat to enhance communication between teams and other stakeholders. With the Use
 This fast fellow lives in Flowdock. About Hubot core scripts and personalization...
 
 ###Trello
+Trello is in use in our project and it's for organizing tasks in form of cards. Trello is a list of lists, filled with cards. Cards contain ability to add comments, upload file attachments, create chacklists, add labels and due dates, add mambers and votes.
 
 ##Design & Development
 
