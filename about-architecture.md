@@ -38,7 +38,7 @@ Socket.IO service that is used to transmit the events from `teamboard-api` to
 The following contains some propositions and notes on the various parts of the
 proposed system.
 
-### teamboard-client
+### teamboard-client (In future teamboard-client-react)
 - AngularJS is quite a heavy framework, consider replacing with something more
   light such as ReactJS.
 - The client should be fully real time with communication done purely using
