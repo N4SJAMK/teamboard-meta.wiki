@@ -16,7 +16,12 @@ A storage for pictures and other data.
 Chat to enhance communication between teams and other stakeholders. With the User voice integration, Flowdock notifies about feedback coming from users. This allows us to react better and faster.
 
 ####Hubot
-This fast fellow lives in Flowdock. About Hubot core scripts and personalization...
+This fast fellow lives in our Flowdock channel. Hubot can be used with many
+different chat services using different adapters. Hubot is open source project
+written in CoffeeScript on Node.js. There are many useless and useful
+[plugins](https://github.com/github/hubot-scripts/tree/master/src/scripts)
+available for hubot. Our favorite is one of our employee's lunch plugin that
+fetches all the near lunch choices for us when it's lunch time.
 
 ###Trello
 Trello is for organizing tasks in form of cards. Trello is a list of lists, filled with cards. Cards contain ability to add comments, upload file attachments, create chacklists, add labels and due dates, add mambers and votes.
