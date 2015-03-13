@@ -21,45 +21,42 @@
 1. Standards	5
 1. Test basis	5
 1. TEST STRATEGY	6
-
-
-4.1	Product risk analyses	6
-4.2	Test strategy	7
-5	APPROACH	9
-5.1	Test levels	9
-5.2	Evaluation	9
-5.3	The <name test level>	9
-5.3.1	Goal	9
-5.3.2	Short description	9
-5.3.3	Responsible	9
-5.3.4	<< Optional: test environment to be used >>	10
-5.4	Phasing per test level	10
-5.5	Test products	11
-5.6	Review plan	11
-5.7	Entrance and exit criteria for each test level	12
-5.7.1	<< Optional: Functional Acceptance Test >>	12
-5.7.2	<< Optional: User Acceptance Test >>	12
-5.8	Go/No go	12
-6	ORGANIZATION	14
-6.1	Organization structure	14
-6.2	Roles, tasks and responsibilities	14
-6.2.1	<< Optional: Trainings- and coaching’s necessity >>	14
-6.3	Structure of meetings	14
-6.4	Structure of reporting	15
-6.5	Completion	15
-7	INFRASTRUCTURE	16
-7.1	Test environments	16
-7.2	Test tools	16
-7.3	Office setup	17
-8	MANAGEMENT	18
-8.1	Test process management	18
-8.2	Test infrastructure management	18
-8.3	Test product management	18
-8.4	Defects procedure	18
-9	TEST PROCESS RISKS AND COUNTERMEASURES	19
-10	GLOBAL ESTIMATION & PLANNING	20
-10.1	Estimation	20
-10.9	Planning	20
-10.10	Milestones	21
-11	GLOSSARY	22
-`
+1. Product risk analyses	6
+1. Test strategy	7
+1. APPROACH	9
+1. Test levels	9
+1. Evaluation	9
+1. The <name test level>	9
+1. Goal	9
+1. Short description	9
+1. Responsible	9
+1. << Optional: test environment to be used >>	10
+1. Phasing per test level	10
+1. Test products	11
+1. Review plan	11
+1. Entrance and exit criteria for each test level	12
+1.<< Optional: Functional Acceptance Test >>	12
+1.<< Optional: User Acceptance Test >>	12
+1.Go/No go	12
+1.ORGANIZATION	14
+1.Organization structure	14
+1.Roles, tasks and responsibilities	14
+1.<< Optional: Trainings- and coaching’s necessity >>	14
+1.Structure of meetings	14
+1.Structure of reporting	15
+1.Completion	15
+1.INFRASTRUCTURE	16
+1. Test environments	16
+1. Test tools	16
+1. Office setup	17
+1. MANAGEMENT	18
+1. Test process management	18
+1. Test infrastructure management	18
+1. Test product management	18
+1. Defects procedure	18
+1. TEST PROCESS RISKS AND COUNTERMEASURES	19
+1. GLOBAL ESTIMATION & PLANNING	20
+1. Estimation	20
+1. Planning	20
+1. Milestones	21
+1. GLOSSARY	22
