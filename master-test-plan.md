@@ -35,8 +35,8 @@
 1. Test products	11
 1. Review plan	11
 1. Entrance and exit criteria for each test level	12
-1.<< Optional: Functional Acceptance Test >>	12
-1.<< Optional: User Acceptance Test >>	12
+1. Optional: Functional Acceptance Test
+1. Optional: User Acceptance Test
 1.Go/No go	12
 1.ORGANIZATION	14
 1.Organization structure	14
