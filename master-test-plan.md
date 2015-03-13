@@ -1,26 +1,28 @@
-TBD
+* TBD
 
-`
-1	INTRODUCTION	1
-1.1	Project and project objective	1
-1.2	Objective of the master test plan	1
-1.3	Involved in creating the master test plan	1
-2	ASSIGNMENT FORMULATION	2
-2.1	Client	2
-2.2	Supplier	2
-2.3	Assignment	2
-2.4	Scope	2
-2.4.1	Within scope	2
-2.4.2	Out of scope	2
-2.5	Preconditions and assumptions	3
-2.6	Acceptants and acceptance criteria	3
-2.6.1	Acceptants	4
-2.6.2	Acceptation criteria	4
-3	DOCUMENTATION	5
-3.1	Basis for the master test plan	5
-3.2	Standards	5
-3.3	Test basis	5
-4	TEST STRATEGY	6
+
+1. INTRODUCTION	1
+1. Project and project objective	1
+1. Objective of the master test plan	1
+1. Involved in creating the master test plan	1
+1. ASSIGNMENT FORMULATION	2
+1. Client	2
+1. Supplier	2
+1. Assignment	2
+1. Scope	2
+1. Within scope	2
+1. Out of scope	2
+1. Preconditions and assumptions	3
+1. Acceptants and acceptance criteria	3
+1. Acceptants	4
+1. Acceptation criteria	4
+1. DOCUMENTATION	5
+1. Basis for the master test plan	5
+1. Standards	5
+1. Test basis	5
+1. TEST STRATEGY	6
+
+
 4.1	Product risk analyses	6
 4.2	Test strategy	7
 5	APPROACH	9
