@@ -16,7 +16,7 @@ As you may have noticed we have changed our name from Teamboard to Contriboard. 
 - [About communication plan](about-communication-plan)
 - [About feedback process](feedback-process)
 - [About the team behind Contriboard](about-n4sjamk-team)
-
+- [Master Test Plan for Contriboard](master-test-plan)
 
 ## Business
 
