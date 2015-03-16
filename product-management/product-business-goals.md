@@ -3,9 +3,8 @@
 
 * As a business owner I would like to select technology which is cheap to maintain
 * As a business owner I would like to reduce support cost by having effective support process
-Which are the choices?
-* As business ownre I would like to replace old user inteface with version, which is cheaper to maintain.
-* We should focus on usability from [Common User](concept-commonuser) point of view
+* As business owner I would like to replace old user inteface with version, which is cheaper to maintain.
+* We should focus on usability from [Common User](concept-common-user) point of view
 * As a product owner I wish to have the capacity for 10 000 simultaneous users, because the possible sharks are only interested in user bases this large. 
 
 # Business Goal Backlog
