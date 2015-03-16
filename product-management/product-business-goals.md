@@ -1,15 +1,14 @@
 # Business Goals under focus
 
-* [New User Interface, which is cheaper develop]
-*
- 
+
+* As a business owner I would like to select technology which is cheap to maintain
+* As a business owner I would like to reduce support cost by having effective support process
+Which are the choices?
+* As business ownre I would like to replace old user inteface with version, which is cheaper to maintain.
+* We should focus on usability from [Common User](concept-commonuser) point of view
+* As a product owner I wish to have the capacity for 10 000 simultaneous users, because the possible sharks are only interested in user bases this large. 
 
 # Business Goal Backlog
-
-## Have an effective support process
-
-As a business owner I would like to reduce support cost by having effective support process
-Which are the choices?
 
 ## Have competitive authentication integration
 As a business owner I see several ecosystem which are feasible to integrate our product with.
