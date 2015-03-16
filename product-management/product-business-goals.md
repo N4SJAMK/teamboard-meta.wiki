@@ -1,12 +1,8 @@
 # Business Goals under focus
+
+* [New User Interface, which is cheaper develop]
+*
  
- * [New user interface flow for working on selected board](#increase-ease-of-use-to-increase-customer-base) : [Epic 31](../issues/31)
- * [Fast user invitation process](#easy-user-invitation) : [Epic 30](../issues/30)
- * [Scalability >10 000 simultaneous users](#scalability) : [Epic 29](../issues/29)
- * [Have a marketing portal for the product](#product-marketing-portal) [Epic 32](../issues/32)
- * [Localization support](#increase-ease-of-use-to-increase-customer-base) : [Epic 33](../issues/33)
- * [Include and enhance test automation](#include-and-enhance-test-automation) : [Epic 67](../issues/67)
- * [Come up with the new product name](#come-up-with-a-new-name) : [Epic 70](../issues/70)
 
 # Business Goal Backlog
 
