@@ -47,6 +47,8 @@ All test cases were stored in Testlink tool. [You can find Testlink from here](h
 
 ## Testing Notes
 
+All groups collected testing log and notes. This provides us more information in "free text" way.
+
 ![](https://www.dropbox.com/s/n9spxzn8mw4q3s3/TestNotes.jpg?dl=1)
 
 ## New Relic under heavy use :)
