@@ -4,7 +4,7 @@ First System Testing effort for Contriboard "new" client was executed 19.3.2015
 
 ##Target
 
-We were executing more t
+We were executing more than 300 cases (Look results for more info)
 
 Our test target was a new version of Contriboard Client:
 You can find it from http:\\lankku.n4sjamk.fi
