@@ -36,6 +36,15 @@ System Testing organization using paper and pen. All six groups were doing some 
 
 ![](https://www.dropbox.com/s/wxh81iwalixce5h/2015-03-19%2013.30.08.jpg?dl=1)
 
+
+## Testlink as a test management tool
+All test cases were stored in Testlink tool. [You can find Testlink from here](http://testlink.org/)
+
+
+
+![](https://www.dropbox.com/s/2sy2smbi5m6sr46/2015-03-19%2013.31.17.jpg?dl=1)
+
+
 ## Testing Notes
 
 ![](https://www.dropbox.com/s/n9spxzn8mw4q3s3/TestNotes.jpg?dl=1)
