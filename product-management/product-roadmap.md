@@ -10,8 +10,8 @@ System release V 0.1 (client version xxxx. api version zzzz, io version yyyy)
 
 
   * [Feedback](feature-feedback) 
-  * [Ticket Life Cycle](feature-ticket-life-cycle)
-  * [Board Life Cycle](feature-board-life-cycle) simple version
+  * [Ticket Life Cycle](feature-ticket-life-cycle) (CRUD)
+  * [Board Life Cycle](feature-board-life-cycle) (CRUD)
   * [Workspace View](feature-workspace-view) simple version
   * [Registration](feature-registration-authentication)
   * [Select Board Background](feature-board-background-select) *(simple version)*
