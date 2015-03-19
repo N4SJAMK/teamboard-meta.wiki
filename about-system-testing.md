@@ -8,7 +8,7 @@ Our test target was a new version of Contriboard Client: [React based version in
 
 You can find it from [New Contriboard Client](http:\\lankku.n4sjamk.fi)
 
-It's under test use only, so we are not moving it yet on common
+It's under test use only, so we are not moving it yet in production...
 
 
 
