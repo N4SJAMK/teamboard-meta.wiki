@@ -35,6 +35,14 @@ But Here are a results:
 
 [Test Plan](https://www.dropbox.com/s/v2n8a1cwrpe466g/CP_test_plan-2015-03-13.pdf?dl=0)
 
+
+## Location and Groups
+
+Testing day was organized at JAMK.
+
+There was Six groups of students who were doing testing  
+
+
 ![](https://www.dropbox.com/s/d0wb81bn7lrivv1/2015-03-19%2013.29.26.jpg?dl=1)
 
 ![](https://www.dropbox.com/s/4lqbbgk020z9x5b/2015-03-19%2013.31.23.jpg?dl=1)
