@@ -2,24 +2,30 @@
 
 First System Testing effort for Contriboard "new" client was executed 19.3.2015
 
-##Target
+##Test Target
 
-We were executing more than 300 cases (Look results for more info)
+Our test target was a new version of Contriboard Client: [React based version in GitHub](https://github.com/N4SJAMK/teamboard-client-react)
 
-Our test target was a new version of Contriboard Client:
-You can find it from 
+You can find it from [New Contriboard Client](http:\\lankku.n4sjamk.fi)
 
 It's under test use only, so we are not moving it yet on common
+
+
 
 ##Test desing
 
 Test Desing & Planning was done by Student teams from JAMK.
 We used quite popular tool Testlink to organize all test cases and execution.
 
+
+
 ##Test Results
 
 Test cases were executed first time, so there was some duplicates or unusable cases included to test plan.
 This test run was used to comment all cases and now we can focus to remove bad ones from test case pool.
+
+
+We were executing more than 300 cases (Look results for more info)
 
 But Here are a results: 
 
