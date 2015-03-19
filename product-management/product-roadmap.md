@@ -6,6 +6,8 @@ System release V 0.1 (client version xxxx. api version zzzz, io version yyyy)
 
 ### Status 19.3.2015
 
+This is a targeted release for Q1 review
+
 ### Implemented features in Sprint 5: 
 
 
@@ -23,7 +25,7 @@ System release V 0.1 (client version xxxx. api version zzzz, io version yyyy)
   * [New Relic integration](feature-new-relic) 
 
 
-### Accepted
+### Accepted 
 
 
 ### Status 18.2.2015
