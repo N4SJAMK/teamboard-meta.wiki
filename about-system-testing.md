@@ -18,7 +18,10 @@ We used quite popular tool Testlink to organize all test cases and execution.
 
 ##Test Results
 
-Here are a results: 
+Test cases were executed first time, so there was some duplicates or unusable cases included to test plan.
+This test run was used to comment all cases and now we can focus to remove bad ones from test case pool.
+
+But Here are a results: 
 
 [Test Results as a chart](http://st2015.n4sjamk.org/Testlink1911/lnl.php?apikey=58d7ecf68f97a052915faccb08e296e4e757d968eae1c8366f3fc7da434dcd43&tproject_id=12849&tplan_id=14806&type=charts_basic)
 
