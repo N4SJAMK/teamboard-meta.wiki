@@ -1,14 +1,22 @@
 ## System Testing Sprint 5
 
-Latest System testing for Contriboard new client was done 19.3.2015
+First System Testing effort for Contriboard "new" client was executed 19.3.2015
+
+##Target
+
+We were executing more t
 
 Our test target was a new version of Contriboard Client:
-
 You can find it from http:\\lankku.n4sjamk.fi
+
 It's under test use only, so we are not moving it yet on common
+
+##Test desing
 
 Test Desing & Planning was done by Student teams from JAMK.
 We used quite popular tool Testlink to organize all test cases and execution.
+
+##Test Results
 
 Here are a results: 
 
