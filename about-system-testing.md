@@ -12,6 +12,10 @@ Latest System testing was done 19.3.2015
 
 ![](https://www.dropbox.com/s/4lqbbgk020z9x5b/2015-03-19%2013.31.23.jpg?dl=1)
 
+## System Testing
+
+System Testing organization using paper and pen. All six groups were doing some selected test cases from test pool. 
+
 ![](https://www.dropbox.com/s/wxh81iwalixce5h/2015-03-19%2013.30.08.jpg?dl=1)
 
 ## New Relic under heavy use :)
