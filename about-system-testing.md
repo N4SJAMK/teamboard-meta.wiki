@@ -18,6 +18,10 @@ System Testing organization using paper and pen. All six groups were doing some 
 
 ![](https://www.dropbox.com/s/wxh81iwalixce5h/2015-03-19%2013.30.08.jpg?dl=1)
 
+## Testing Notes
+
+![](https://www.dropbox.com/s/n9spxzn8mw4q3s3/TestNotes.jpg?dl=1)
+
 ## New Relic under heavy use :)
 
 During test period we were running New Relic monitoring services to observe server capacity and load. Dashboard was used to find a certain test cases which made a lot of unknown peak loads.
