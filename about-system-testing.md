@@ -27,7 +27,9 @@ This test run was used to comment all cases and now we can focus to remove bad o
 
 We were executing more than 300 cases (Look results for more info)
 
-But Here are a results: 
+[General Metrics](http://st2015.n4sjamk.org/Testlink1911/lnl.php?type=metricsdashboard&apikey=222b2abe6c6748050780f6e75f9c85a8&tproject_id=12849)
+
+Results: 
 
 [Test Results as a chart](http://st2015.n4sjamk.org/Testlink1911/lnl.php?apikey=58d7ecf68f97a052915faccb08e296e4e757d968eae1c8366f3fc7da434dcd43&tproject_id=12849&tplan_id=14806&type=charts_basic)
 
