@@ -19,6 +19,11 @@ As you may have noticed we have changed our name from Teamboard to Contriboard. 
 - [Master Test Plan for Contriboard](master-test-plan)
 - [System Testing Results](about-system-testing)
 
+## Issue Status:
+
+  * Feedback [Current Feedback as issues](https://github.com/N4SJAMK/teamboard-feedback/issues)
+  * General [Current Feedback as issues](https://github.com/N4SJAMK/teamboard-meta/issues)
+
 ## Business
 
 - [Roadmap](product-roadmap)
