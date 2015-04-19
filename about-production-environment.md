@@ -1,6 +1,6 @@
 # About the production environment
 
-This document is about the reference production environment that is developed by our team in order to maximise speed of production in most DevOps and LEAN ways possible. 
+This document is about the reference production environment that is developed by our N4S@JAMK project team in order to maximise speed of software production in the most DevOps and Lean ways possible. 
 
 ![Reference Production Environment](https://www.dropbox.com/s/0lixwogaihg2jhv/corolla_no_text.png?dl=1)
 
@@ -13,7 +13,7 @@ Our agile team uses Scrummish ways of working to reach goals and to provide tran
 A storage for pictures and other data.
 
 ###Flowdock
-Chat to enhance communication between teams and other stakeholders. With the User voice integration, Flowdock notifies about feedback coming from users. This allows us to react better and faster.
+Chat to enhance communication between teams and other stakeholders. With the User voice integration, Flowdock notifies about feedback coming from users. This allows us to react better and faster to bugs and improvement suggestions.
 
 ####Hubot
 This fast fellow lives in our Flowdock channel. Hubot is an irc bot that can be
@@ -39,8 +39,8 @@ Version management. GitHub wiki is a knowledge base for everyone, it enables tra
 
 ###Jenkins
 Continuous integration automation tool. Jenkins allows easy automation of
-deployment and testing jobs. Integration with GitHub is easy using existing
-plugins. When new push is made to GitHub Jenkins launches an automated testing
+deployment and testing jobs. Integration with GitHub is easy by using existing
+plugins. When new push is made to GitHub, Jenkins launches an automated testing
 and deployment job.
 
 ##Continuous Deployment
@@ -59,7 +59,7 @@ whole contriboard installations out of nothing.
 Model-based testing tool for creating, maintaining and running tests. First model is created to reflect the system under test (SUT). Then it can be executed for example in offline mode to perform acceptance testing or online mode to perform performance testing. After model is created and tests execute properly, it can be attached to Jenkins so the process is automated and executed every time a new version of the SUT is built.  
 
 ###Robot Framework
-Generic testing automation framework for executing automated functionality test scripts. Robot scripts consist of simple, English keywords, making the scripts readable and easy to maintain, Making the scrip in RST -format makes it also possible to have the script as a full test document in GitHub wiki while still being able to execute it normally. This along its ease of use are the reasons why Robot Framework has been part of our tool chains, at least on some degree.
+Generic testing automation framework for executing automated functionality test scripts. Robot scripts consist of simple, English keywords, making the scripts readable and easy to maintain, Making the scrip in RST-format makes it also possible to have the script as a full test document in GitHub wiki while still being able to execute it normally. This along its ease of use are the reasons why Robot Framework has been part of our tool chains, at least on some degree.
 
 ##Production
 
@@ -94,7 +94,7 @@ If a container crashes Sensu sends a message to flowdock which should alert the
 ops team.
 
 ##User Feedback
-User can give feedback through feedback system when using product. Well-functioning feedback loop reduces risks as well as improved collaboration reduces risks, as stakeholders are intimately involved. Read more about the [feedback process](https://github.com/N4SJAMK/teamboard-meta/wiki/feedback-process)
+User can give feedback through the feedback system when using product. Well-functioning feedback loop reduces risks as well as improved collaboration reduces risks, as stakeholders are intimately involved. Read more about the [feedback process](https://github.com/N4SJAMK/teamboard-meta/wiki/feedback-process)
 
 ###Uservoice
 Uservoice widget is integrated inside product.
