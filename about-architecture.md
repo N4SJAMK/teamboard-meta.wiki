@@ -7,6 +7,11 @@
 The user interface is split into components, which are implemented with ReactJS. The application
 follows the Flux architecture, with ImmutableJS used for Stores.
 
+![client-architecture](https://www.dropbox.com/s/gm2j5eti0nazqfl/client-architecture.png?dl=1)
+
+As you can see, all the remote data will flow through as actions, similarly to what
+actual user would create when using the application.
+
 ### teamboard-api
 Express4 service with Mongoose for MongoDB abstraction.
 - Provides API for authentication and resources. In the future, the API should
