@@ -4,6 +4,8 @@
 ![teamboard-system](https://www.dropbox.com/s/aypqpysvrh11a31/contriboard-architecture.png?dl=1)
 
 ### teamboard-client-react
+The client application is a fairly simple SPA (single-page-application).
+
 The user interface is split into components, which are implemented with ReactJS. The application
 follows the Flux architecture, with ImmutableJS used for Stores.
 
