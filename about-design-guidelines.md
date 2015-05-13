@@ -7,6 +7,9 @@ Contriboard design guidelines.
 - [Fonts](#fonts)
 - [Icons](#icons)
 - [Login and Register](#login)
+
+
+Old stuff:
 - [Sidebar](#sidebar)
 - [Toolbar](#toolbar)
 - [Workspace](#workspace)
