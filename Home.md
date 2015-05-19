@@ -18,6 +18,7 @@ As you may have noticed we have changed our name from Teamboard to Contriboard. 
 - [About the team behind Contriboard](about-n4sjamk-team)
 - [Master Test Plan for Contriboard](master-test-plan)
 - [System Testing Results](about-system-testing)
+- [About Competitors](about-contriboard-competitors)
 
 ## Issue Status:
 
