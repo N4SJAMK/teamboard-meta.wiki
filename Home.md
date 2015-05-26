@@ -2,6 +2,17 @@
 
 As you may have noticed we have changed our name from Teamboard to Contriboard. This is because Teamboard is a taken name and cannot be licensed. Some of our repositories will still go with the name Teamboard so bear with us.
 
+### Contriboard goes social:
+
+_See tutorials, like us, and follow us!_
+
+[Youtube](https://www.youtube.com/channel/UC9fkZSAEt3gNLhlHdGKBWzQ)
+
+[Facebook](https://www.facebook.com/pages/Contriboard/912688245420584?fref=ts)
+
+[Twitter](https://twitter.com/contriboard)
+
+
 ## About
 
 - [About production environment](about-production-environment)
