@@ -17,7 +17,9 @@ This is a proposed set of default background set for contriboard service
 
 ##  2. Idea Gathering
 
+![](http://www.theideacanvas.com/wp-content/uploads/IdeaCanvas.jpg)
 
+  * It could be more simple ?
 
 ## 3. Task board ( Simple Kanban)
 ## 4. SWOT (Example of process)
