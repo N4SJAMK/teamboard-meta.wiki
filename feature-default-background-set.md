@@ -3,7 +3,7 @@
 # Background set for Contriboard 
 
 
- 1. (Default) Welcome background
+## 1. (Default) Welcome background
 
 ![](https://upload.wikimedia.org/wikipedia/en/d/d1/Masswelcomemat.jpg)
 
@@ -11,10 +11,10 @@
   * I should be a default picture when you open empty workspace
   
 
- 2. Idea Gathering
+##  2. Idea Gathering
 
 
 
- 3. Task list ( Simple Kanban)
- 4. SWOT
- 5. GAME
+## 3. Task list ( Simple Kanban)
+## 4. SWOT
+## 5. GAME
