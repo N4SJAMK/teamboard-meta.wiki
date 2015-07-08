@@ -33,6 +33,8 @@ This is a proposed set of default background set for contriboard service
 ## 4. SWOT (Example of process)
 ## 5. Business Model Canvas (Example of Lean)
  
+![](https://www.google.fi/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0CAcQjRw&url=http%3A%2F%2Fdiytoolkit.org%2Ftools%2Fbusiness-model-canvas%2F&ei=J-mcVaPlBIKdsAG-4rCIDw&bvm=bv.96952980,d.bGg&psig=AFQjCNGk_E0VCbenKPdksyEoARkXKevOwQ&ust=1436433017489485)
+
 ## 5. GAME
 
    * Chess board ?
