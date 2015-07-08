@@ -20,7 +20,7 @@ This is a proposed set of default background set for contriboard service
 ![](http://bgfons.com/upload/leaves_texture1469.jpg)
 
   * We need to get default background which welcomes a new user.. I will also inform where you can find new backgrounds
-  * I should be a default picture when you open empty workspace
+  * It could be a default background for new board
   
 
 ##  2. Idea Gathering
