@@ -34,4 +34,8 @@ This is a proposed set of default background set for contriboard service
 
   * Board which can be used for voting for something?
 
+## 7. Animated gif board 
+
+  * ?
+
 
