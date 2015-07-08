@@ -4,12 +4,15 @@
 
 Contriboard production service configuration 8.7.2015
 
-  * client version 1.2.47 
-  * api version 0.4.23
-  * io version -
-  * img 0.1.7)
-
-
+> 
+####################
+# VERSIONS CONF
+####################
+api_version: v0.4.23
+io_version: v0.2.7
+client_version: v1.2.47
+img_version: v0.1.7
+<
 
 ### Status 8.7.2015
  
