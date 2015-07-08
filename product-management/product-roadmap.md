@@ -1,9 +1,6 @@
 # Release & Road Map 
 
-## Latest Release (after Upgrade!!!!)
-
-Contriboard production service configuration 8.7.2015
-
+## Latest Production Release - Contriboard production service configuration 8.7.2015
 > 
 ####################
 # VERSIONS CONF
@@ -20,7 +17,7 @@ img_version: v0.1.7
    
   
 
-### Implemened features in Sprint 11
+### Implemened & released features in Sprint 11
 
 
   * [Commenting System](feature-ticket-commenting-system)
