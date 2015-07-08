@@ -4,6 +4,12 @@
 
 This is a proposed set of default background set for contriboard service 
 
+  * Main purpose is to show what you can do with backgrounds
+  
+
+  * Blank image should be replaced with defautl welcome background 
+
+
 
 
 
