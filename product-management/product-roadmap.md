@@ -17,10 +17,12 @@ Contriboard week release (client version 1.2.47 api version 0.4.23, io version -
   * [Ticket commenting]()
   * [Online user list]()
   * [Register View](feature-register-view)
+  * [Profile dialog](feature-profile-dialog) *(proposal)*
 
 ### Implemened features in Sprint 10
 
-* [Board Image Export](feature-board-image-export) *(proposal)*
+  * [Board Image Export](feature-board-image-export) *(proposal)*
+  * [Ticket Export](feature-ticket-export-import) *(proposal)*
 
 ### Implemened features in Sprint 9
 
@@ -28,6 +30,7 @@ Contriboard week release (client version 1.2.47 api version 0.4.23, io version -
 
 ### Implemened features in Sprint 6
 
+  * [Guest Login View](feature-guest-login-view) (*proposal*)
   * [Board Sharing](feature-board-sharing) *(proposal)*
   * [Double Click Ticket Creation](feature-double-click-ticket-creation)
 
@@ -58,6 +61,7 @@ New UI under work!
 ### Implemented/accepted features in Sprint 2: 
 
   * [Landing Page](feature-landing-page)
+  * [Snap-to-grid](feature-snap-to-grid)
   * [Minimap](feature-minimap)  
   * [New Relic integration](feature-new-relic) 
 
@@ -69,16 +73,16 @@ New UI under work!
   * [Event Log](feature-event-log) *(proposal)*
   
   * [Workspace Search](feature-search) *(proposal)*
-  * [Profile Management](feature-profile-management) *(proposal)*
-  * [Snap-to-grid](feature-snap-to-grid)
+
+
   * [Ticket Life Cycle](feature-ticket-life-cycle) 
   
 
-  * [Guest Login View](feature-guest-login-view) (*proposal*)
+  
  
   * [Board Background Import](feature-board-background-import) *(proposal)*
   
-  * [Ticket Export](feature-ticket-export-import) *(proposal)*
+ 
 
 
 
