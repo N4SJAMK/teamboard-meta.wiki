@@ -1,8 +1,8 @@
 # Release & Road Map 
 
-## Releasess
+## Latest Release
 
-Contriboard week release (client version 1.2.47 api version 0.4.23, io version -, img 0.1.7)
+Contriboard release (client version 1.2.47 api version 0.4.23, io version -, img 0.1.7)
 
 
 
