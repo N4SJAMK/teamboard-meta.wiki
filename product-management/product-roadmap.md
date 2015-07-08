@@ -2,7 +2,7 @@
 
 ## Latest Release (after Upgrade!!!!)
 
-Contriboard service release 
+Contriboard production service configuration 8.7.2015
 
   * client version 1.2.47 
   * api version 0.4.23
