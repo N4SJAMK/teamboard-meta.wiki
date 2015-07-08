@@ -5,6 +5,8 @@
 This is a proposed set of default background set for contriboard service 
 
 
+
+
 ## 1. (Default) Welcome background
 
 ![](https://upload.wikimedia.org/wikipedia/en/d/d1/Masswelcomemat.jpg)
@@ -24,4 +26,10 @@ This is a proposed set of default background set for contriboard service
 ## 5. GAME
 
    * Chess board ?
+
+
+## 6. Voting board
+
+  * Board which can be used for voting for something?
+
 
