@@ -37,6 +37,14 @@ Contriboard production service configuration 8.7.2015
 
   * [Beginner tutorial](feature-tutorial)
 
+### Implemened features in Sprint 8
+
+  * No progress...
+
+### Implemened features in Sprint 7
+
+  * No progress...
+
 ### Implemened features in Sprint 6
 
   * [Guest Login View](feature-guest-login-view)
@@ -60,14 +68,7 @@ Contriboard production service configuration 8.7.2015
   * [New Relic integration](feature-new-relic) 
 
 
-
-
-
-### Status 18.2.2015
-
-New UI under work! 
-
-### Implemented/accepted features in Sprint 2: 
+### Implemented/accepted features in Sprint 2:  (18.2.2015
 
   * [Landing Page](feature-landing-page)
   * [Snap-to-grid](feature-snap-to-grid)
