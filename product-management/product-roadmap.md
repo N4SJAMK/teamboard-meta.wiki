@@ -1,12 +1,16 @@
 # Feature Road Map 
 
-## New Hope 2015
+## Releasess
 
 System release V 0.1 (client version xxxx. api version zzzz, io version yyyy)
 
-### Status 19.3.2015
+### Status 8.7.2015
 
-This is a targeted release for Q1 review
+  * [Localisation]()
+  * [Google login]()
+  * [About Box]()
+  * [Ticket commenting]()
+  * [Online user list]()
 
 ### Implemented features in Sprint 5: 
 
