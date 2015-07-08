@@ -2,6 +2,8 @@
 
 # Background set for Contriboard 
 
+This is a proposed set of default background set for contriboard service 
+
 
 ## 1. (Default) Welcome background
 
