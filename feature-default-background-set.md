@@ -7,7 +7,9 @@
 
 ![](https://upload.wikimedia.org/wikipedia/en/d/d1/Masswelcomemat.jpg)
 
-We need to get default background which welcomes a new user.. I will also inform where you can find new backgrounds
+  * We need to get default background which welcomes a new user.. I will also inform where you can find new backgrounds
+  * I should be a default picture when you open empty workspace
+  
 
  2. Idea Gathering
 
