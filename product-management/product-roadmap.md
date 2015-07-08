@@ -83,6 +83,7 @@ Contriboard production service configuration 8.7.2015
 
   
   * [Localization](feature-localization)
+  * [HTTPS enforcements]()
   * [Administration](feature-administration) *(proposal)*
   * [Event Log](feature-event-log) *(proposal)*
   * [Ticket Search](feature-search) *(proposal)*
