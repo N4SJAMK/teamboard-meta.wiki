@@ -22,9 +22,8 @@ img_version: v0.1.7
 
   * [Commenting System](feature-ticket-commenting-system)
   * [About Box]()
-  * [Ticket commenting]()
   * [Online user list]()
-  * [Register View](feature-register-view)
+  * [New Registration process](feature-register-process)
   * [Google login]()
   * [Profile dialog](feature-profile-dialog)
   * [Password Change](feature-password-changes)
