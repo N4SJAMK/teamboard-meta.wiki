@@ -2,7 +2,12 @@
 
 ## Latest Release (after Upgrade!!!!)
 
-Contriboard release (client version 1.2.47 api version 0.4.23, io version -, img 0.1.7)
+Contriboard service release 
+
+  * client version 1.2.47 
+  * api version 0.4.23
+  * io version -
+  * img 0.1.7)
 
 
 
