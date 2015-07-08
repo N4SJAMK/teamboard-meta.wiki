@@ -20,3 +20,6 @@ This is a proposed set of default background set for contriboard service
 ## 3. Task list ( Simple Kanban)
 ## 4. SWOT
 ## 5. GAME
+
+   * Chess board ?
+
