@@ -10,11 +10,17 @@ Contriboard week release (client version 1.2.47 api version 0.4.23, io version -
 
 ### Implemened features in Sprint 11
 
-  * [Localisation]()
+  * [Localization](feature-localization)
+  * [Commenting System](feature-ticket-commenting-system) *(proposal)*
   * [Google login]()
   * [About Box]()
   * [Ticket commenting]()
   * [Online user list]()
+
+### Implemened features in Sprint 9
+
+  * [Beginner tutorial](feature-tutorial)
+
 
 ### Implemented features in Sprint 5: 
 
@@ -48,16 +54,16 @@ New UI under work!
 
 ### Road Map for future: 
 
-  * [Localization](feature-localization) *(proposal)*
+  
   * [Administration](feature-administration) *(proposal)*
-  * [Beginner tutorial](feature-tutorial) *(proposal)*
+  
   * [Event Log](feature-event-log) *(proposal)*
   * [Board Sharing](feature-board-sharing) *(proposal)*
   * [Workspace Search](feature-search) *(proposal)*
   * [Profile Management](feature-profile-management) *(proposal)*
   * [Snap-to-grid](feature-snap-to-grid)
   * [Ticket Life Cycle](feature-ticket-life-cycle) 
-  * [Commenting System](feature-ticket-commenting-system) *(proposal)*
+  
   * [Double Click Ticket Creation](feature-double-click-ticket-creation) *(proposal)*
   * [Guest Login View](feature-guest-login-view) (*proposal*)
   * [Register View](feature-register-view)
