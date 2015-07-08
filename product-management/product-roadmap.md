@@ -27,6 +27,7 @@ Contriboard production service configuration 8.7.2015
   * [Google login]()
   * [Profile dialog](feature-profile-dialog)
   * [Password Change](feature-password-changes)
+  * [Markdown Support](feature-markdown-support)
 
 ### Implemened features in Sprint 10
 
