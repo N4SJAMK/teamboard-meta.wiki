@@ -82,7 +82,7 @@ Contriboard production service configuration 8.7.2015
 
 ### Road Map for future: 
 
-  
+  * [New Default Background set](feature-default-background-set)
   * [Localization](feature-localization)
   * [HTTPS enforcements]()
   * [Administration](feature-administration) *(proposal)*
