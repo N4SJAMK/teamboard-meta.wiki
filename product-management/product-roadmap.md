@@ -34,8 +34,8 @@ Contriboard week release (client version 1.2.47 api version 0.4.23, io version -
 
 ### Implemened features in Sprint 6
 
-  * [Guest Login View](feature-guest-login-view) (*proposal*)
-  * [Board Sharing](feature-board-sharing) *(proposal)*
+  * [Guest Login View](feature-guest-login-view)
+  * [Board Sharing](feature-board-sharing)
   * [Double Click Ticket Creation](feature-double-click-ticket-creation)
 
 ### Implemented features in Sprint 5: 
