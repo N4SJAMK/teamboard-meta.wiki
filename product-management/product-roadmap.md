@@ -7,17 +7,21 @@ Contriboard week release (client version 1.2.47 api version 0.4.23, io version -
 
 
 ### Status 8.7.2015
+ 
+  * Lot of new features waiting for release and backend upgrade. 
+   
 
 ### Implemened features in Sprint 11
 
   * [Localization](feature-localization)
-  * [Commenting System](feature-ticket-commenting-system) *(proposal)*
-  * [Google login]()
+  * [Commenting System](feature-ticket-commenting-system)
   * [About Box]()
   * [Ticket commenting]()
   * [Online user list]()
   * [Register View](feature-register-view)
-  * [Profile dialog](feature-profile-dialog) *(proposal)*
+  * [Google login]()
+  * [Profile dialog](feature-profile-dialog)
+  * [Password Change](feature-password-changes)
 
 ### Implemened features in Sprint 10
 
