@@ -31,6 +31,7 @@ Contriboard production service configuration 8.7.2015
   * [Markdown Support](feature-markdown-support)
   * [Avatar support](feature-user-avatar)
   * [Board Share 2.0](feature-board-share-2-0)
+  * [Mobile friendly help]()
 
 ### Implemened features in Sprint 10
 
