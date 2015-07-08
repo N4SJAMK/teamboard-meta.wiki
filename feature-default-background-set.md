@@ -17,8 +17,10 @@ This is a proposed set of default background set for contriboard service
 
 
 
-## 3. Task list ( Simple Kanban)
-## 4. SWOT
+## 3. Task board ( Simple Kanban)
+## 4. SWOT (Example of process)
+## 5. Business Model Canvas (Example of Lean)
+ 
 ## 5. GAME
 
    * Chess board ?
