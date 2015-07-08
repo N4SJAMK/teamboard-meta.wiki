@@ -15,10 +15,11 @@ Contriboard production service configuration 8.7.2015
  
   * Lot of new features waiting for release and backend upgrade. 
    
+  
 
 ### Implemened features in Sprint 11
 
-  * [Localization](feature-localization)
+
   * [Commenting System](feature-ticket-commenting-system)
   * [About Box]()
   * [Ticket commenting]()
@@ -79,22 +80,13 @@ Contriboard production service configuration 8.7.2015
 ### Road Map for future: 
 
   
+  * [Localization](feature-localization)
   * [Administration](feature-administration) *(proposal)*
-  
   * [Event Log](feature-event-log) *(proposal)*
-  
-  * [Workspace Search](feature-search) *(proposal)*
-
-
-  * [Ticket Life Cycle](feature-ticket-life-cycle) 
-  
-
-  
- 
+  * [Ticket Search](feature-search) *(proposal)*
   * [Board Background Import](feature-board-background-import) *(proposal)*
   
  
-
 
 
 
