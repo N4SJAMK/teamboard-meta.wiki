@@ -29,6 +29,8 @@ Contriboard production service configuration 8.7.2015
   * [Profile dialog](feature-profile-dialog)
   * [Password Change](feature-password-changes)
   * [Markdown Support](feature-markdown-support)
+  * [Avatar support](feature-user-avatar)
+  * [Board Share 2.0](feature-board-share-2-0)
 
 ### Implemened features in Sprint 10
 
