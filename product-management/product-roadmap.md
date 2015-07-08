@@ -4,7 +4,11 @@
 
 Contriboard week release (client version 1.2.47 api version 0.4.23, io version -, img 0.1.7)
 
+
+
 ### Status 8.7.2015
+
+### Implemened features in Sprint 11
 
   * [Localisation]()
   * [Google login]()
