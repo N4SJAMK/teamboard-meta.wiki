@@ -3,6 +3,7 @@
 IN DRAFT....
 
 1. INTRODUCTION	1
+This is the master test plan for a product called Contriboard.
 1. Project and project objective	1
 1. Objective of the master test plan	1
 1. Involved in creating the master test plan	1
