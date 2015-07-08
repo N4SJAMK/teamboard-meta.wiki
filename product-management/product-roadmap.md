@@ -30,8 +30,8 @@ Contriboard production service configuration 8.7.2015
 
 ### Implemened features in Sprint 10
 
-  * [Board Image Export](feature-board-image-export) *(proposal)*
-  * [Ticket Export](feature-ticket-export-import) *(proposal)*
+  * [Board Image Export](feature-board-image-export) 
+  * [Ticket Export](feature-ticket-export-import) 
 
 ### Implemened features in Sprint 9
 
