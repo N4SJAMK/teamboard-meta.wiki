@@ -6,30 +6,30 @@ This is the master test plan for a product called Contriboard.
 
 ### Objective of the master test plan
 
--The objective of the Master Test Plan is to inform all of the individuals involved in testing about the testing process approach, including the mutual relations and activities.
+The objective of the Master Test Plan is to inform all of the individuals involved in testing about the testing process approach, including the mutual relations and activities.
 This plan describes approach and activities.
 
 ### Involved in creating the master test plan
 
--This test plan is created by Mikko Kemppinen and Arttu Moto
+This test plan is created by Mikko Kemppinen and Arttu Moto
 
 ##  ASSIGNMENT FORMULATION
 
 
 ### Client
 
--Clients are normal people who are using Contriboard.
+Clients are normal people who are using Contriboard.
 
 ### Provider
 
--JAMK University of Applied Sciences provides Challenge Factory with workspace, skills, computers and techonolgy. Tekes
+JAMK University of Applied Sciences provides Challenge Factory with workspace, skills, computers and techonolgy. Tekes
 
 ### Assignment
 
 
 ### Scope
 
--Interface, stability and maintainability will be tested with every aspect possible.
+Interface, stability and maintainability will be tested with every aspect possible.
 
 ### Within scope
 
@@ -52,10 +52,10 @@ This plan describes approach and activities.
 ### Standards
 
 ### Test basis
--The product will be tested with FMBT, Robot framework, manual testcases, stability 
+The product will be tested with FMBT, Robot framework, manual testcases, stability 
 
 ##  TEST STRATEGY
--Interface is tested via Robot Framework, FMBT and manual testcases. The same tests also test the functionality of the product. Stability will be tested with looped automation test running Robot Framework tests. All the stats are saved for later inspecting and analyzing.
+Interface is tested via Robot Framework, FMBT and manual testcases. The same tests also test the functionality of the product. Stability will be tested with looped automation test running Robot Framework tests. All the stats are saved for later inspecting and analyzing.
 
 
 
@@ -68,7 +68,7 @@ This plan describes approach and activities.
 ### Evaluation
 
 ### Goal
--Perfect product and top quality
+Perfect product and top quality
 
 
 ### Short description
