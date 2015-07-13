@@ -2,6 +2,7 @@
 This is the master test plan for a product called Contriboard.
 
 ### Project and project objective
+-
 
 ### Objective of the master test plan
 
@@ -9,24 +10,36 @@ This is the master test plan for a product called Contriboard.
 This plan describes approach and activities.
 
 ### Involved in creating the master test plan
+
 -This test plan is created by Mikko Kemppinen and Arttu Moto
 
 ##  ASSIGNMENT FORMULATION
 
+-
+
 ### Client
-Clients are normal people who are using Contriboard.
+
+-Clients are normal people who are using Contriboard.
 
 ### Provider
-JAMK University of Applied Sciences provides Challenge Factory with workspace, skills, computers and techonolgy. Tekes
+
+-JAMK University of Applied Sciences provides Challenge Factory with workspace, skills, computers and techonolgy. Tekes
 
 ### Assignment
 
+-
+
 ### Scope
-Interface, stability and maintainability will be tested with every aspect possible.
+
+-Interface, stability and maintainability will be tested with every aspect possible.
 
 ### Within scope
 
+-
+
 ### Out of scope
+
+-
 
 ### Preconditions and assumptions
 
