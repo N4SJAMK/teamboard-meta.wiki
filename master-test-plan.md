@@ -1,4 +1,4 @@
-###  INTRODUCTION
+##  INTRODUCTION
 This is the master test plan for a product called Contriboard.
 
 ### Project and project objective
@@ -11,7 +11,7 @@ This plan describes approach and activities.
 ### Involved in creating the master test plan
 -This test plan is created by Mikko Kemppinen and Arttu Moto
 
-###  ASSIGNMENT FORMULATION
+##  ASSIGNMENT FORMULATION
 
 ### Client
 Clients are normal people who are using Contriboard.
