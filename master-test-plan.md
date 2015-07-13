@@ -2,7 +2,7 @@
 This is the master test plan for a product called Contriboard.
 
 ### Project and project objective
--
+
 
 ### Objective of the master test plan
 
