@@ -11,7 +11,7 @@ This plan describes approach and activities.
 Involved in creating the master test plan 1
 -This test plan is created by Mikko Kemppinen and Arttu Moto
 
-ASSIGNMENT FORMULATION 2
+##  ASSIGNMENT FORMULATION 2
 
 Client 2
 Clients are normal people who are using Contriboard.
@@ -36,7 +36,7 @@ Acceptants 4
 
 Acceptation criteria 4
 
-DOCUMENTATION 5
+##  DOCUMENTATION 5
 
 Basis for the master test plan 5
 
@@ -45,14 +45,14 @@ Standards 5
 Test basis 5
 -The product will be tested with FMBT, Robot framework, manual testcases, stability 
 
-TEST STRATEGY 6
+##  TEST STRATEGY 6
 -Interface is tested via Robot Framework, FMBT and manual testcases. The same tests also test the functionality of the product. Stability will be tested with looped automation test running Robot Framework tests. All the stats are saved for later inspecting and analyzing.
 
 
 
 Product risk analyses 6
 
-APPROACH 9
+##  APPROACH 9
 
 Test levels 9
 
@@ -92,7 +92,7 @@ Test tools 16
 
 Office setup 17
 
-MANAGEMENT 18
+##  MANAGEMENT 18
 
 Test process management 18
 
