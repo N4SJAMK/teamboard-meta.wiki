@@ -15,7 +15,6 @@ This plan describes approach and activities.
 
 ##  ASSIGNMENT FORMULATION
 
--
 
 ### Client
 
@@ -27,7 +26,6 @@ This plan describes approach and activities.
 
 ### Assignment
 
--
 
 ### Scope
 
@@ -35,11 +33,9 @@ This plan describes approach and activities.
 
 ### Within scope
 
--
 
 ### Out of scope
 
--
 
 ### Preconditions and assumptions
 
