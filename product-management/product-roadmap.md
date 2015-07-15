@@ -1,23 +1,38 @@
 # Release & Road Map 
 
-## Latest Production Release - Contriboard production service configuration 8.7.2015
-> 
-####################
-# VERSIONS CONF
-####################
-api_version: v0.4.23
-io_version: v0.2.7
-client_version: v1.2.47
-img_version: v0.1.7
+## Latest Production Release - Contriboard production service configuration 15.7.2015
 
-
-### Status 8.7.2015
+  
+  
+  
  
-  * Lot of new features waiting for release and backend upgrade. 
+  
+
+### Implemented & (released) features in Sprint 12
+
+  * [Accepted Pull Requests until now](https://github.com/N4SJAMK/teamboard-client-react/pulls?q=is%3Apr+is%3Aclosed)
+
+Latest Configuration
+
+  * Client version:	v1.2.70
+  * API version:	v0.4.28
+  * IMG version:	v0.1.9
+
+
+
+  * [Bug Fixes](https://github.com/N4SJAMK/teamboard-client-react/issues?utf8=%E2%9C%93&q=is%3Aclosed+label%3AVerified+)
+  * [Updated Help Layer]()
    
   
 
 ### Implemened & released features in Sprint 11
+ 
+  * Lot of new features waiting for release and backend upgrade. 
+  * api_version: v0.4.23
+  * io_version: v0.2.7
+  * client_version: v1.2.47
+  * img_version: v0.1.7
+
 
 
   * [Commenting System](feature-ticket-commenting-system)
