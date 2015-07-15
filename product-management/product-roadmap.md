@@ -24,6 +24,8 @@ Bug fixed waiting for acceptance
 
   * [Bug Fixes](https://github.com/N4SJAMK/teamboard-client-react/issues?utf8=%E2%9C%93&q=is%3Aclosed+label%3AVerified+)
 
+  * [Usability tunig]()
+  
 Features waiting for acceptance
 
   * [Updated Help Layer]()
