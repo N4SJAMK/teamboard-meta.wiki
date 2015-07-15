@@ -27,7 +27,7 @@ Bug fixed waiting for acceptance
 Features waiting for acceptance
 
   * [Updated Help Layer]()
-  * Other ?
+  * [Commenting System fixes](feature-ticket-commenting-system)
   
 
 ### Implemened & released features in Sprint 11
@@ -110,6 +110,5 @@ Features waiting for acceptance
   * [Board Background Import](feature-board-background-import) *(proposal)*
   
  
-
 
 
