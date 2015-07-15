@@ -22,7 +22,7 @@ Clients are normal people who are using Contriboard.
 
 ### Provider
 
-JAMK University of Applied Sciences provides Challenge Factory with workspace, skills, computers and techonolgy. Tekes
+JAMK University of Applied Sciences provides Challenge Factory with workspace, skills, computers and techonolgy.
 
 ### Assignment
 
@@ -48,6 +48,8 @@ Acceptance of tested functionality is based on the correct way of working for th
 
 ### Standards
 
+
+
 ### Test basis
 The product will be tested with FMBT, Robot framework, manual testcases, stability 
 
@@ -64,6 +66,8 @@ Interface is tested via Robot Framework, FMBT and manual testcases. The same tes
 
 ### Evaluation
 
+
+
 ### Goal
 Successful test management and documentation continuum over the project development phase. Perfect product and top quality are the top keys for a 10-star product.
 
@@ -76,6 +80,8 @@ Successful test management and documentation continuum over the project developm
 ### Phasing per test level 
 
 ### Test products
+
+
 
 ### Review plan
 
