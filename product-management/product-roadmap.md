@@ -22,10 +22,7 @@ Latest Configuration
   * [Bug Fixes](https://github.com/N4SJAMK/teamboard-client-react/issues?utf8=%E2%9C%93&q=is%3Aclosed+label%3AVerified+)
 
   * [Updated Help Layer]()
-  * [Updated Help Layer]()
-  * [Updated Help Layer]()
-  * [Updated Help Layer]()
-   
+  * What ?
   
 
 ### Implemened & released features in Sprint 11
