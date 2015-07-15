@@ -42,10 +42,6 @@ Interface, stability and maintainability will be tested with every aspect possib
 ### Acceptants and acceptance criteria
 Acceptance of tested functionality is based on the correct way of working for that specific functionality. Any function cannot overthrow the application. Serious errors can't exist in the compulsory functionalities of the application. Manual test cases are predetermined for passing or failing. 
 
-### Acceptants
-
-### Acceptation criteria
-
 ##  DOCUMENTATION
 
 ### Basis for the master test plan
@@ -69,8 +65,7 @@ Interface is tested via Robot Framework, FMBT and manual testcases. The same tes
 ### Evaluation
 
 ### Goal
-Perfect product and top quality
-
+Successful test management and documentation continuum over the project development phase. Perfect product and top quality are the top keys for a 10-star product.
 
 ### Short description
 
