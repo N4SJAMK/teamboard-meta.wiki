@@ -40,6 +40,7 @@ Interface, stability and maintainability will be tested with every aspect possib
 ### Preconditions and assumptions
 
 ### Acceptants and acceptance criteria
+Acceptance of tested functionality is based on the correct way of working for that specific functionality. Any function cannot overthrow the application. Serious errors can't exist in the compulsory functionalities of the application. Manual test cases are predetermined for passing or failing. 
 
 ### Acceptants
 
@@ -121,4 +122,3 @@ reporting 15 1.Completion 15 1.INFRASTRUCTURE
 ### Milestones
 
 GLOSSARY 2This is the master test plan for a product called Contriboard.
-
