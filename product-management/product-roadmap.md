@@ -11,18 +11,23 @@
 ### Implemented & (released) features in Sprint 12
 
 
-Latest Configuration
+Latest Sut Configuration 15.7.2015
 
   * Client version:	v1.2.70
   * API version:	v0.4.28
   * IMG version:	v0.1.9
 
 
-  * [Accepted Pull Requests until now](https://github.com/N4SJAMK/teamboard-client-react/pulls?q=is%3Apr+is%3Aclosed)
+  * [Accepted Pull Requests](https://github.com/N4SJAMK/teamboard-client-react/pulls?q=is%3Apr+is%3Aclosed)
+
+Bug fixed waiting for acceptance
+
   * [Bug Fixes](https://github.com/N4SJAMK/teamboard-client-react/issues?utf8=%E2%9C%93&q=is%3Aclosed+label%3AVerified+)
 
+Features waiting for acceptance
+
   * [Updated Help Layer]()
-  * What ?
+  * Other ?
   
 
 ### Implemened & released features in Sprint 11
