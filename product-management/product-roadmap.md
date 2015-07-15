@@ -8,8 +8,7 @@
  
   
 
-### Implemented & (released) features in Sprint 12
-
+### Implemented & fixed for Sprint 12
 
 Latest Sut Configuration 15.7.2015
 
@@ -18,14 +17,17 @@ Latest Sut Configuration 15.7.2015
   * IMG version:	v0.1.9
 
 
-  * [Accepted Pull Requests](https://github.com/N4SJAMK/teamboard-client-react/pulls?q=is%3Apr+is%3Aclosed)
 
-Fixes and features for release sprint 12
-
-  * [Bug Fixes](https://github.com/N4SJAMK/teamboard-client-react/issues?utf8=%E2%9C%93&q=is%3Aclosed+label%3AVerified+)
+  * [Verified Bug Fixes](https://github.com/N4SJAMK/teamboard-client-react/issues?utf8=%E2%9C%93&q=is%3Aclosed+label%3AVerified+)
   * [Usability tunings](), Commenting, Info Layer, Ticket creation
   * [Updated Help Layer]()
   * [Commenting System fixes](feature-ticket-commenting-system)
+
+Pull Requests until end of sprint
+
+  * [Accepted Pull Requests](https://github.com/N4SJAMK/teamboard-client-react/pulls?q=is%3Apr+is%3Aclosed)
+
+
   
 ## Old Sprints
 
