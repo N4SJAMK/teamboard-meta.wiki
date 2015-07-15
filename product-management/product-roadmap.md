@@ -20,14 +20,10 @@ Latest Sut Configuration 15.7.2015
 
   * [Accepted Pull Requests](https://github.com/N4SJAMK/teamboard-client-react/pulls?q=is%3Apr+is%3Aclosed)
 
-Bug fixed waiting for acceptance
+Fixes and features for release sprint 12
 
   * [Bug Fixes](https://github.com/N4SJAMK/teamboard-client-react/issues?utf8=%E2%9C%93&q=is%3Aclosed+label%3AVerified+)
-
-  * [Usability tunig]()
-  
-Features waiting for acceptance
-
+  * [Usability tunings](), Commenting, Info Layer, Ticket creation
   * [Updated Help Layer]()
   * [Commenting System fixes](feature-ticket-commenting-system)
   
