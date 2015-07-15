@@ -29,8 +29,7 @@ JAMK University of Applied Sciences provides Challenge Factory with workspace, s
 
 ### Scope
 
-Interface, stability and maintainability will be tested with every aspect possible.
-
+Application's testable functionalites are determined via use cases. Each use case is tested with correct and incorrect inputs for high coverage.
 ### Within scope
 
 
