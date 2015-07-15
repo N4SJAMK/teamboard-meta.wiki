@@ -20,6 +20,10 @@ Latest Configuration
 
   * [Accepted Pull Requests until now](https://github.com/N4SJAMK/teamboard-client-react/pulls?q=is%3Apr+is%3Aclosed)
   * [Bug Fixes](https://github.com/N4SJAMK/teamboard-client-react/issues?utf8=%E2%9C%93&q=is%3Aclosed+label%3AVerified+)
+
+  * [Updated Help Layer]()
+  * [Updated Help Layer]()
+  * [Updated Help Layer]()
   * [Updated Help Layer]()
    
   
