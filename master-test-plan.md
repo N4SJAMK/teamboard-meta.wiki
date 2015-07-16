@@ -68,7 +68,7 @@ Interface is tested via Robot Framework, FMBT and manual testcases. The same tes
 
 
 ### Goal
-Successful test management and documentation continuum over the project development phase. Perfect product and top quality are the top keys for a 10-star product.
+Our main goal is successful test management and documentation over the project development phase. Perfect product and top quality are the top keys for a 10-star product.
 
 ### Short description
 
