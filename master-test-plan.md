@@ -68,7 +68,7 @@ Interface is tested via Robot Framework, FMBT and manual testcases. Stability wi
 
 
 ### Goal
-Our main goal is successful test management and documentation over the project development phase. Perfect product and top quality are the top keys for a 10-star product.
+Our main goal is a successful test management and documentation over the project development phase.
 
 ### Short description
 
