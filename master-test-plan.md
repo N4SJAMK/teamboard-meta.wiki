@@ -50,7 +50,7 @@ Acceptance of tested functionality is based on the correct way of working for th
 
 
 ### Test basis
-The product will be tested with FMBT, Robot framework, manual testcases, stability 
+The product will be tested with FMBT, Robot framework, manual testcases, stability.
 
 ##  TEST STRATEGY
 Interface is tested via Robot Framework, FMBT and manual testcases. The same tests also test the functionality of the product. Stability will be tested with looped automation test running Robot Framework tests. All the stats are saved for later inspecting and analyzing.
