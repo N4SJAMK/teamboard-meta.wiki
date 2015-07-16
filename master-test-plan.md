@@ -59,10 +59,10 @@ Reliability and functionality is tested in addition.
   * regressio
 
 2. System intergration testing
-  *regressio
+  * regressio
 
 3. Acceptance testing
-
+  * (regressio)
 
 ### Evaluation
 
