@@ -13,9 +13,6 @@ This plan describes approach and activities.
 
 This test plan is created by Mikko Kemppinen and Arttu Moto
 
-##  ASSIGNMENT FORMULATION
-
-
 ### Client
 
 Clients are normal people who are using Contriboard.
@@ -24,14 +21,9 @@ Clients are normal people who are using Contriboard.
 
 JAMK University of Applied Sciences provides Challenge Factory with workspace, skills, computers and techonolgy.
 
-### Assignment
-
-
 ### Scope
 
 Application's testable functionalites are determined via use cases. Each use case is tested with correct and incorrect inputs for high coverage.
-### Within scope
-
 
 ### Out of scope
 
@@ -58,13 +50,19 @@ Stability will be tested with looped automation test running Robot Framework sce
 All the stability test stats are saved for later inspecting and analyzing. 
 Reliability and functionality is tested in addition.
 
-
-
 ### Product risk analyses
 
 ##  APPROACH
 
 ### Test levels
+1. Unit testing 
+  * regressio
+
+2. System intergration testing
+  *regressio
+
+3. Acceptance testing
+
 
 ### Evaluation
 
