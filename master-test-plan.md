@@ -99,7 +99,7 @@ reporting 15 1.Completion 15 1.INFRASTRUCTURE
 ### Test tools
 Robot framework with selenium2 library is used for automation tests. Use case scenarios are created by following imaginary stories about clients using the application. For effective automation testing the stories follow an common storyline for a normal user. 
 
-Testlink is used as an documentation tool for all the tests, including manual tests. Manual tests are executed and reported in Testlink for later inspection. 
+Testlink is used as an documentation tool for all the tests, including manual tests. Manual tests are executed and reported in Testlink for later inspection. This gives us the control to observe and manage result statistics during the testing phase.
 
 Same scenarios are used for stability tests...
 
