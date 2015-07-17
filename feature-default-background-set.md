@@ -19,6 +19,8 @@
 | 9 |  Business Model Canvas | Lean Canvas |
 | 10 | none | SVG demo ? |
 
+
+
 This is a proposed set of default background set for contriboard service 
 
   * Main purpose is to show what you can do with backgrounds
@@ -52,9 +54,7 @@ This is a proposed set of default background set for contriboard service
 
   * It could be more simple ?
 
-## 5. GAME
 
-   * Chess board ?
 
 
 
@@ -82,5 +82,4 @@ This is a proposed set of default background set for contriboard service
 ![](https://www.dropbox.com/s/rgbb07gwnb7rstq/leancanvas.ai?dl=1)
 
 
-## Changes
 
