@@ -70,12 +70,12 @@ This is a proposed set of default background set for contriboard service
 
 | ID | current | New |
 |:---:|:----:|:-----:|
-| 1 |  Blank | |
-| 2 |  Custom | |
-| 3 |  Play | |
-| 4 |  SWOT | |
-| 5 |  Scrum | |
-| 6 |  Kanban | |
-| 7 |  Keep, Drop Try | |
-| 8 |  Customer Journey Map | |
-| 9 |  Business Model Canvas | |
+| 1 |  Blank | Default |
+| 2 |  Custom | Custom |
+| 3 |  Play | Blank | 
+| 4 |  SWOT | New SWOT |
+| 5 |  Scrum | New Play |
+| 6 |  Kanban | New Kanban |
+| 7 |  Keep, Drop Try | New Keep, Drop Try |
+| 8 |  Customer Journey Map | ? |
+| 9 |  Business Model Canvas | Lean Canvas |
