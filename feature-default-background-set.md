@@ -8,7 +8,7 @@
 
 | ID | current | New |
 |:---:|:----:|:-----:|
-| 1 |  Blank | Default |
+| 1 |  Blank | [Default](https://www.dropbox.com/s/21f9g8dyqqam99n/default.png?dl=1) |
 | 2 |  Custom | Custom |
 | 3 |  Play | Blank | 
 | 4 |  SWOT | New SWOT |
@@ -53,21 +53,6 @@ This is a proposed set of default background set for contriboard service
 ![](http://www.theideacanvas.com/wp-content/uploads/IdeaCanvas.jpg)
 
   * It could be more simple ?
-
-
-
-
-
-## 5. Task board ( Simple Kanban)
-## 6. SWOT (Example of process)
-## 7. Business Model Canvas (Example of Lean)
- 
-![](http://diytoolkit.org/media/980x587xBusiness-Model-Canvasb.jpg.pagespeed.ic.LbsBzhh2XN.jpg)
-
-## 8. GAME
-
-   * Chess board ?
-
 
 ## 6. Voting board
 
