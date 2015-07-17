@@ -68,6 +68,7 @@ This is a proposed set of default background set for contriboard service
 ## Changes
 
 
+
 | ID | current | New |
 |:---:|:----:|:-----:|
 | 1 |  Blank | Default |
