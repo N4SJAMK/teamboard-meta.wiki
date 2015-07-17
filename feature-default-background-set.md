@@ -21,21 +21,33 @@ This is a proposed set of default background set for contriboard service
 
   * We need to get default background which welcomes a new user.. I will also inform where you can find new backgrounds
   * It could be a default background for new board
-  
 
-##  2. Idea Gathering
+
+## 2. Custom
+
+## 3. Blank 
+  
+## 4. Idea Gathering
+
+
 
 ![](http://www.theideacanvas.com/wp-content/uploads/IdeaCanvas.jpg)
 
   * It could be more simple ?
 
-## 3. Task board ( Simple Kanban)
-## 4. SWOT (Example of process)
-## 5. Business Model Canvas (Example of Lean)
+## 5. GAME
+
+   * Chess board ?
+
+
+
+## 5. Task board ( Simple Kanban)
+## 6. SWOT (Example of process)
+## 7. Business Model Canvas (Example of Lean)
  
 ![](http://diytoolkit.org/media/980x587xBusiness-Model-Canvasb.jpg.pagespeed.ic.LbsBzhh2XN.jpg)
 
-## 5. GAME
+## 8. GAME
 
    * Chess board ?
 
