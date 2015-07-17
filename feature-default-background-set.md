@@ -17,52 +17,20 @@
 | 7 |  Keep, Drop Try | [New Keep, Drop Try](https://www.dropbox.com/s/lgglie1dp7dqszu/keepdroptry.png?dl=1) | 
 | 8 |  Customer Journey Map | Smooth BrainStorming - Animated Gif? |
 | 9 |  Business Model Canvas | [Lean Canvas](https://www.dropbox.com/s/204bcatjf6pg5pq/leancanvas.png?dl=1) |
-| 10 | none | Idea gathering board - SVG demo ? |
+| 10 | none | MyIdeas - SVG demo ? |
 
 
 
 This is a proposed set of default background set for contriboard service 
 
   * Main purpose is to show what you can do with backgrounds
-  
-
   * Blank image should be replaced with defautl welcome background 
 
 
 
 
-
-## 1. (Default) Welcome background
-
-![](https://upload.wikimedia.org/wikipedia/en/d/d1/Masswelcomemat.jpg)
-
-![](http://bgfons.com/upload/leaves_texture1469.jpg)
-
-  * We need to get default background which welcomes a new user.. I will also inform where you can find new backgrounds
-  * It could be a default background for new board
-
-
-## 2. Custom
-
-## 3. Blank 
-  
-## 4. Idea Gathering
-
-
-
-![](http://www.theideacanvas.com/wp-content/uploads/IdeaCanvas.jpg)
-
-  * It could be more simple ?
-
-## 6. Voting board
-
-  * Board which can be used for voting for something?
-
 ## 7. Animated gif board 
 
   * ![](https://s-media-cache-ak0.pinimg.com/originals/21/f4/c7/21f4c752484ecfc057cd793f9758ed92.jpg)
 
-## 8. Kauppalista ?
-
-![](https://www.dropbox.com/s/rgbb07gwnb7rstq/leancanvas.ai?dl=1)
 
