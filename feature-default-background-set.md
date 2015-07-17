@@ -11,7 +11,7 @@
 | 1 |  Blank | [Default](https://www.dropbox.com/s/21f9g8dyqqam99n/default.png?dl=1) |
 | 2 |  Custom | Custom |
 | 3 |  Play | Blank | 
-| 4 |  SWOT | New SWOT |
+| 4 |  SWOT | [New SWOT](https://www.dropbox.com/s/vid3r27t3oyiiej/swot.png?dl=1) |
 | 5 |  Scrum | [New Play](https://www.dropbox.com/s/36v5dzfdmsk1rzk/play.png?dl=1)|
 | 6 |  Kanban | New Kanban |
 | 7 |  Keep, Drop Try | [New Keep, Drop Try](https://www.dropbox.com/s/lgglie1dp7dqszu/keepdroptry.png?dl=1) | 
@@ -65,5 +65,4 @@ This is a proposed set of default background set for contriboard service
 ## 8. Kauppalista ?
 
 ![](https://www.dropbox.com/s/rgbb07gwnb7rstq/leancanvas.ai?dl=1)
-
 
