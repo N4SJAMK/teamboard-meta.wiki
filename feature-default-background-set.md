@@ -12,11 +12,11 @@
 | 2 |  Custom | Custom |
 | 3 |  Play | Blank | 
 | 4 |  SWOT | New SWOT |
-| 5 |  Scrum | New Play |
+| 5 |  Scrum | [New Play](https://www.dropbox.com/s/36v5dzfdmsk1rzk/play.png?dl=1)|
 | 6 |  Kanban | New Kanban |
-| 7 |  Keep, Drop Try | [New Keep, Drop Try](https://fd-files-production.s3.amazonaws.com/110881/U1VXdhi1NKb4KN4oSh4-1Q?X-Amz-Expires=300&X-Amz-Date=20150717T062322Z&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIA2QBI5WP5HA3ZEA/20150717/us-east-1/s3/aws4_request&X-Amz-SignedHeaders=host&X-Amz-Signature=5103a88bc4125c660c8ab149718d196be0fe253fa3f3500274eb29cc7f9babfa) | 
+| 7 |  Keep, Drop Try | [New Keep, Drop Try](https://www.dropbox.com/s/lgglie1dp7dqszu/keepdroptry.png?dl=1) | 
 | 8 |  Customer Journey Map | Animated Gif? |
-| 9 |  Business Model Canvas | Lean Canvas |
+| 9 |  Business Model Canvas | [Lean Canvas](https://www.dropbox.com/s/204bcatjf6pg5pq/leancanvas.png?dl=1) |
 | 10 | none | SVG demo ? |
 
 
