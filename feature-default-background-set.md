@@ -15,7 +15,7 @@
 | 5 |  Scrum | [New Play](https://www.dropbox.com/s/36v5dzfdmsk1rzk/play.png?dl=1)|
 | 6 |  Kanban | [New Kanban](https://www.dropbox.com/s/72vsivrbn4jsp7y/kanban.png?dl=1) |
 | 7 |  Keep, Drop Try | [New Keep, Drop Try](https://www.dropbox.com/s/lgglie1dp7dqszu/keepdroptry.png?dl=1) | 
-| 8 |  Customer Journey Map | Smooth BrainStorming - Animated Gif? |
+| 8 |  Customer Journey Map | [Smooth BrainStorming](https://www.dropbox.com/s/owvbxdgj1ooyqq3/antimated-background.gif?dl=1) |
 | 9 |  Business Model Canvas | [Lean Canvas](https://www.dropbox.com/s/204bcatjf6pg5pq/leancanvas.png?dl=1) |
 | 10 | none | MyIdeas - SVG demo ? |
 
