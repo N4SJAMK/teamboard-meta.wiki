@@ -61,3 +61,5 @@ This is a proposed set of default background set for contriboard service
   * ![](https://s-media-cache-ak0.pinimg.com/originals/21/f4/c7/21f4c752484ecfc057cd793f9758ed92.jpg)
 
 ## 8. Kauppalista ?
+
+![](https://www.dropbox.com/s/rgbb07gwnb7rstq/leancanvas.ai?dl=1)
