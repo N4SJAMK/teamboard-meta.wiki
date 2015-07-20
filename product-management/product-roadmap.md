@@ -10,7 +10,7 @@
   * [New Default Background set](feature-default-background-set)
   * [Localization](feature-localization) (Finland, Sweden, Denmark, English, Japan)
   * [Ticket Clone](feature-ticket-cloning)
-  * [Simpler Color Change](feature-ticket-color-change)
+  * [Ticket Color Change](feature-ticket-color-change)
   * [Ticket indications](feature-ticket-indication) (Manipulation show)
 
 Misc
