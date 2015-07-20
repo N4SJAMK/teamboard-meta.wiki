@@ -60,7 +60,7 @@ Reliability and functionality is tested in addition.
   * functional testing
 
 2. System intergration testing
-  * Automated Robot Framework scenarios are performed in SUT(System under development) to find any new failures before integration.
+  * Automated Robot Framework scenarios are performed in SUT(System under test) to find any new failures before integration.
   * functional testing
   * non-functional testing
 
