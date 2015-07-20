@@ -13,6 +13,12 @@
   * [Ticket Color Change](feature-ticket-color-change)
   * [Ticket indications](feature-ticket-indication) (Manipulation show)
 
+Bug/Defect state:
+
+  * [All open client bugs](https://github.com/N4SJAMK/teamboard-client-react/issues?q=is%3Aopen+is%3Aissue)
+  * [All open client bugs](https://github.com/N4SJAMK/teamboard-io/issues?q=is%3Aopen+is%3Aissue)
+  * [All open client bugs](https://github.com/N4SJAMK/teamboard-api/issues?q=is%3Aopen+is%3Aissue)
+
 Misc
 
   * [Master Test Plan]()
