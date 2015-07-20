@@ -1,6 +1,4 @@
-
-
-# Background set for Contriboard 
+# Feature -  New Background set for Contriboard 
 
 ## Changes
 
@@ -20,17 +18,10 @@
 | 10 | none | MyIdeas - SVG demo ? |
 
 
-
 This is a proposed set of default background set for contriboard service 
 
   * Main purpose is to show what you can do with backgrounds
   * Blank image should be replaced with defautl welcome background 
 
-
-
-
-## 7. Animated gif board 
-
-  * ![](https://s-media-cache-ak0.pinimg.com/originals/21/f4/c7/21f4c752484ecfc057cd793f9758ed92.jpg)
 
 
