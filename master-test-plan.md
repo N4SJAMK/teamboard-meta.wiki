@@ -56,7 +56,7 @@ Reliability and functionality is tested in addition.
 
 ### Test levels
 1. Unit testing 
-  * regressio
+  * regressio testing is appre
   * functional testing
 
 2. System intergration testing
