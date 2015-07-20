@@ -6,16 +6,16 @@
 
 ### Implemented & fixed for Sprint 13 (IN PROGRESS)
 
-
-  
-  * Localization (Finland, Sweden, Denmark, English, Japan)
+ 
   * [New Default Background set](feature-default-background-set)
-  * [Localization](feature-localization)
+  * [Localization](feature-localization) (Finland, Sweden, Denmark, English, Japan)
   * [Ticket Clone](feature-ticket-cloning)
   * [Simpler Color Change](feature-ticket-color-change)
   * [Ticket indications](feature-ticket-indication) (Manipulation show)
-  * 
- 
+
+  * [Master Test Plan]()
+  * [Performance Testing]()
+    
   
 
 ### Implemented & fixed for Sprint 12
