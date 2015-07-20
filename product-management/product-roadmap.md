@@ -3,8 +3,18 @@
 ## Latest Production Release - Contriboard production service configuration 15.7.2015
 
   
+
+### Implemented & fixed for Sprint 13 (IN PROGRESS)
+
+
   
-  
+  * Localization (Finland, Sweden, Denmark, English, Japan)
+  * [New Default Background set](feature-default-background-set)
+  * [Localization](feature-localization)
+  * [Ticket Clone](feature-ticket-cloning)
+  * [Simpler Color Change](feature-ticket-color-change)
+  * [Ticket indications](feature-ticket-indication) (Manipulation show)
+  * 
  
   
 
