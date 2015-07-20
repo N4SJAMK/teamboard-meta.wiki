@@ -67,6 +67,8 @@ Reliability and functionality is tested in addition.
 3. Acceptance testing
   * (regressio)
 
+4. Performance testing
+  * Locust is used as a tool for performance testing.
 ### Evaluation
 
 
