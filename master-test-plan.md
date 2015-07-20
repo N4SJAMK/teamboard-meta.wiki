@@ -60,7 +60,7 @@ Reliability and functionality is tested in addition.
   * functional testing
 
 2. System intergration testing
-  * regressio
+  * regressio Automated Robot Framework scenarios are ran in SUT to find any new failures before integration.
   * functional testing
   * non-functional testing
 
