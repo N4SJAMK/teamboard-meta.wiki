@@ -70,10 +70,12 @@ Non-functional testing
 
   * Stability will be tested with looped automation test running Robot Framework [scenario](https://github.com/N4SJAMK/teamboard-test/tree/master/robot-framework/ContriboardTestScenarios/ScenarioTests) tests. All the stability test stats are saved for later inspecting and analyzing. Reliability and functionality is tested in addition. 
   * For performance testing Locust is used as a tool for performance testing. Application is stressed with enough users and then tested how much the system can handle.
+
 Result: Automated test scenario loop, Locust
 
 ### 3. Acceptance testing
   * Automated Robot Framework [scenarios](https://github.com/N4SJAMK/teamboard-test/tree/master/robot-framework/ContriboardTestScenarios/ScenarioTests) are again performed in SUT(System under test) to find any new failures before acceptance(regressio). This is also the smoke test phase.
+
 Result: Automated test scenario loop
 
 
