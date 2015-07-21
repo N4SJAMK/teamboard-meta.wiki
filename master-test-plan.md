@@ -51,7 +51,7 @@ Each test [scenarios](https://github.com/N4SJAMK/teamboard-test/tree/master/robo
 
 
 
-## Test levels
+## TEST LEVELS
 ### 1. Unit testing 
   * The programmer creates functional tests during the coding phase. Created test can be found [here](https://github.com/N4SJAMK/teamboard-client-react/tree/master/test)(functional testing).
 
@@ -73,7 +73,7 @@ Non-functional testing
   * Automated Robot Framework [scenarios](https://github.com/N4SJAMK/teamboard-test/tree/master/robot-framework/ContriboardTestScenarios/ScenarioTests) are again performed in SUT(System under test) to find any new failures before acceptance(regressio). This is also the smoke test phase.
 
 
-## Test environments 
+## TEST ENVIRONMENT
 
 ### Test tools
 Robot framework with selenium2 library is used for automation tests.
@@ -108,4 +108,3 @@ Computers & stuff..
 
 ## Goal
 Our main goal is a successful test management and documentation over the project development phase.
-
