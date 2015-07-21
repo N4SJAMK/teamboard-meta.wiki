@@ -72,7 +72,7 @@ Non-functional testing
   * For performance testing Locust is used as a tool for performance testing. Application is stressed with enough users and then tested how much the system can handle.
 
 ### 3. Acceptance testing
-  * Automated Robot Framework scenarios are again performed in SUT(System under test) to find any new failures before acceptance(regressio). This is also the smoke test phase.
+  * Automated Robot Framework [scenarios](https://github.com/N4SJAMK/teamboard-test/tree/master/robot-framework/ContriboardTestScenarios/ScenarioTests) are again performed in SUT(System under test) to find any new failures before acceptance(regressio). This is also the smoke test phase.
 
 
 
