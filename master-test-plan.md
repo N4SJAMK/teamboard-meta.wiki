@@ -59,20 +59,16 @@ Reliability and functionality is tested in addition.
   * regressio testing
   * The programmer creates functional tests during the coding phase. Created test can be found [here](https://github.com/N4SJAMK/teamboard-client-react/tree/master/test)(functional testing).
 
-2. System intergration testing
+2. System testing
   * Automated Robot Framework scenarios are performed in SUT(System under test) to find any new failures before integration(regressio).
   * functional testing
-  * non-functional testing
+  * Stability will be tested with looped automation test running Robot Framework [scenario](https://github.com/N4SJAMK/teamboard-test/tree/master/robot-framework/ContriboardTestScenarios/ScenarioTests) tests. All the stability test stats are saved for later inspecting and analyzing. Reliability and functionality is tested in addition. 
+  * For performance testing Locust is used as a tool for performance testing. Application is stressed with enough users and then tested how much the system can handle.
 
 3. Acceptance testing
   * Automated Robot Framework scenarios are again performed in SUT(System under test) to find any new failures before acceptance(regressio). This is also the smoke test phase.
 
 
-4. Performance testing
-  * Locust is used as a tool for performance testing. Application is stressed with enough users and then tested how much the system can handle.
-
-5. Stability testing
-  * Stability will be tested with looped automation test running Robot Framework [scenario](https://github.com/N4SJAMK/teamboard-test/tree/master/robot-framework/ContriboardTestScenarios/ScenarioTests) tests. All the stability test stats are saved for later inspecting and analyzing. Reliability and functionality is tested in addition. 
 
 ### Evaluation
 
