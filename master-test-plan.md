@@ -64,7 +64,7 @@ Functional testing
   * Explorative testing is done during the development phase.
   * Regressio testing methods are [fMBT](https://github.com/N4SJAMK/teamboard-test/tree/master/fmbt). "linkki mallipohjaiseen kuvaan"
 
-Results: Manual testcases, Robot framework, fMBT
+Results: [Manual testcases](http://st2015.n4sjamk.org/Testlink1911/lib/results/resultsTC.php?format=0&tplan_id=20540), Robot framework, fMBT
 
 Non-functional testing
 
