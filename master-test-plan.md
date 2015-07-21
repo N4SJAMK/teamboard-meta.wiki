@@ -56,13 +56,12 @@ Reliability and functionality is tested in addition.
 
 ### Test levels
 1. Unit testing 
-  * regressio testing
   * The programmer creates functional tests during the coding phase. Created test can be found [here](https://github.com/N4SJAMK/teamboard-client-react/tree/master/test)(functional testing).
 
 2. System testing - Functional testing 
  
   * Automated Robot Framework scenarios are performed in SUT(System under test) to find any new failures before integration(regressio).
-  * Manual testing 
+  * Manual test case pool is also executed and can be found [here](http://st2015.n4sjamk.org/Testlink1911/index.php?caller=login)
   * Explorative testing is done during the development phase.
 
 3. System testing - Non-functional testing 
