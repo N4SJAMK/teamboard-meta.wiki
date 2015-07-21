@@ -12,6 +12,8 @@
   * [Ticket Clone](feature-ticket-cloning)
   * [Ticket Color Change](feature-ticket-color-change)
   * [Ticket indications](feature-ticket-indication) (Manipulation show)
+  * [Facebook Login](feature-facebook-login)
+  * [Google Login](feature-google-login)
 
 Bug/Defect state:
 
