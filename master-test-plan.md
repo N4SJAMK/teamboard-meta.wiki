@@ -65,11 +65,14 @@ Reliability and functionality is tested in addition.
   * non-functional testing
 
 3. Acceptance testing
-  * Automated Robot Framework scenarios are again performed in SUT(System under test) to find any new failures before acceptance(regressio).
+  * Automated Robot Framework scenarios are again performed in SUT(System under test) to find any new failures before acceptance(regressio). This is also the smoke test phase.
+
 
 
 4. Performance testing
   * Locust is used as a tool for performance testing. Application is stressed with enough users and then tested how much the system can handle.
+
+5. Stability testing
 
 ### Evaluation
 
