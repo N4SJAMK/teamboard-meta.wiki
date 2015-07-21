@@ -39,11 +39,6 @@ Acceptance of tested functionality is based on the correct way of working for th
 
 ### Standards
 
-
-
-### Test basis
-The product will be tested with FMBT, Robot framework, manual testcases, stability.
-
 ##  TEST STRATEGY
 Interface is tested via Robot Framework, FMBT and manual testcases. 
 Stability will be tested with looped automation test running Robot Framework scenario tests. 
@@ -53,6 +48,10 @@ Reliability and functionality is tested in addition.
 ### Product risk analyses
 
 ##  APPROACH
+
+Each test [scenarios](https://github.com/N4SJAMK/teamboard-test/tree/master/robot-framework/ContriboardTestScenarios/ScenarioTests) are created by following imaginary stories about clients using the application. For effective automation testing the stories follow an common storyline for a normal user. 
+
+
 
 ## Test levels
 ### 1. Unit testing 
@@ -111,7 +110,7 @@ reporting 15 1.Completion 15 1.INFRASTRUCTURE
 ### Test environments 
 
 ### Test tools
-Robot framework with selenium2 library is used for automation tests. Use case scenarios are created by following imaginary stories about clients using the application. For effective automation testing the stories follow an common storyline for a normal user. 
+Robot framework with selenium2 library is used for automation tests.
 
 Testlink is used as an documentation tool for all the tests, including manual tests. Manual tests are executed and reported in Testlink for later inspection. This gives us the control to observe and manage result statistics during the testing phase.
 
