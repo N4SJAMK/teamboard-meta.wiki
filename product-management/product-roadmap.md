@@ -1,6 +1,6 @@
 # Release & Road Map 
 
-## Latest Production Release - Contriboard production service configuration 15.7.2015
+## Next Planned Production upgrade -  28.7.2015
 
   
 
