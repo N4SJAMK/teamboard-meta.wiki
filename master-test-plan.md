@@ -54,24 +54,24 @@ Reliability and functionality is tested in addition.
 
 ##  APPROACH
 
-### Test levels
-1. Unit testing 
+## Test levels
+### 1. Unit testing 
   * The programmer creates functional tests during the coding phase. Created test can be found [here](https://github.com/N4SJAMK/teamboard-client-react/tree/master/test)(functional testing).
 
-2. System testing
+### 2. System testing
 
-### Functional testing 
+Functional testing 
  
   * Automated Robot Framework scenarios are performed in SUT(System under test) to find any new failures before integration(regressio).
   * Manual test case pool is also executed and can be found [here](http://st2015.n4sjamk.org/Testlink1911/index.php?caller=login)
   * Explorative testing is done during the development phase.
 
-### Non-functional testing 
+Non-functional testing 
 
   * Stability will be tested with looped automation test running Robot Framework [scenario](https://github.com/N4SJAMK/teamboard-test/tree/master/robot-framework/ContriboardTestScenarios/ScenarioTests) tests. All the stability test stats are saved for later inspecting and analyzing. Reliability and functionality is tested in addition. 
   * For performance testing Locust is used as a tool for performance testing. Application is stressed with enough users and then tested how much the system can handle.
 
-3. Acceptance testing
+### 3. Acceptance testing
   * Automated Robot Framework scenarios are again performed in SUT(System under test) to find any new failures before acceptance(regressio). This is also the smoke test phase.
 
 
