@@ -45,8 +45,6 @@ Stability will be tested with looped automation test running Robot Framework sce
 All the stability test stats are saved for later inspecting and analyzing. 
 Reliability and functionality is tested in addition.
 
-### Product risk analyses
-
 ##  APPROACH
 
 Each test [scenarios](https://github.com/N4SJAMK/teamboard-test/tree/master/robot-framework/ContriboardTestScenarios/ScenarioTests) are created by following imaginary stories about clients using the application. For effective automation testing the stories follow an common storyline for a normal user. 
@@ -74,10 +72,8 @@ Non-functional testing
 ### 3. Acceptance testing
   * Automated Robot Framework [scenarios](https://github.com/N4SJAMK/teamboard-test/tree/master/robot-framework/ContriboardTestScenarios/ScenarioTests) are again performed in SUT(System under test) to find any new failures before acceptance(regressio). This is also the smoke test phase.
 
-## Goal
-Our main goal is a successful test management and documentation over the project development phase.
 
-## Test environments 
+### Test environments 
 
 ## Test tools
 Robot framework with selenium2 library is used for automation tests.
@@ -94,7 +90,6 @@ FMBT...
 
 ### Test process
 
-
 ### Test infrastructure management
 
 ### Test product management
@@ -108,3 +103,7 @@ FMBT...
 ### Planning
 
 ### Milestones
+
+## Goal
+Our main goal is a successful test management and documentation over the project development phase.
+
