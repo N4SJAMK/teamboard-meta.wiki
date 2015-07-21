@@ -73,9 +73,9 @@ Non-functional testing
   * Automated Robot Framework [scenarios](https://github.com/N4SJAMK/teamboard-test/tree/master/robot-framework/ContriboardTestScenarios/ScenarioTests) are again performed in SUT(System under test) to find any new failures before acceptance(regressio). This is also the smoke test phase.
 
 
-### Test environments 
+## Test environments 
 
-## Test tools
+### Test tools
 Robot framework with selenium2 library is used for automation tests.
 
 Testlink is used as an documentation tool for all the tests, including manual tests. Manual tests are executed and reported in Testlink for later inspection. This gives us the control to observe and manage result statistics during the testing phase.
@@ -85,6 +85,8 @@ Same scenarios are used for stability tests...
 FMBT...
 
 ### Office setup
+
+Computers & stuff..
 
 ##  MANAGEMENT
 
