@@ -14,7 +14,9 @@
   * [Ticket indications](feature-ticket-indication) (Manipulation show)
   * [Facebook Login](feature-facebook-login)
   * [Google Login](feature-google-login)
-  * Plenty of Bug fixes:
+
+**Plenty of Bug fixes:**
+
 
   * [All open client bugs](https://github.com/N4SJAMK/teamboard-client-react/issues?q=is%3Aopen+is%3Aissue)
   * [All open client bugs](https://github.com/N4SJAMK/teamboard-io/issues?q=is%3Aopen+is%3Aissue)
@@ -131,5 +133,4 @@ Pull Requests until end of sprint
   * [Board Background Import](feature-board-background-import) *(proposal)*
   
  
-
 
