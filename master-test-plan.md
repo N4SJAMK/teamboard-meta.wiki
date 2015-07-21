@@ -74,36 +74,12 @@ Non-functional testing
 ### 3. Acceptance testing
   * Automated Robot Framework [scenarios](https://github.com/N4SJAMK/teamboard-test/tree/master/robot-framework/ContriboardTestScenarios/ScenarioTests) are again performed in SUT(System under test) to find any new failures before acceptance(regressio). This is also the smoke test phase.
 
-### Goal
+## Goal
 Our main goal is a successful test management and documentation over the project development phase.
 
-### Short description
+## Test environments 
 
-### Responsible
-
-<< Optional: test environment to be used >> 
-
-### Phasing per test level 
-
-### Test products
-
-
-
-### Review plan
-
-Entrance and exit criteria for each test level
-
-Optional: Functional Acceptance Test
-
-Optional: User Acceptance Test 1.Go/No go 12 1.ORGANIZATION 14 1.Organization structure 14 1.Roles, tasks and 
-
-responsibilities 14 1.<< Optional: Trainings- and coaching’s necessity >> 14 1.Structure of meetings 14 1.Structure of 
-
-reporting 15 1.Completion 15 1.INFRASTRUCTURE 
-
-### Test environments 
-
-### Test tools
+## Test tools
 Robot framework with selenium2 library is used for automation tests.
 
 Testlink is used as an documentation tool for all the tests, including manual tests. Manual tests are executed and reported in Testlink for later inspection. This gives us the control to observe and manage result statistics during the testing phase.
@@ -127,12 +103,8 @@ FMBT...
 
 ### TEST PROCESS RISKS AND COUNTERMEASURES
 
-## GLOBAL ESTIMATION & PLANNING
-
 ### Estimation
 
 ### Planning
 
 ### Milestones
-
-GLOSSARY 2This is the master test plan for a product called Contriboard.
