@@ -23,7 +23,7 @@ JAMK University of Applied Sciences provides Challenge Factory with workspace, s
 
 ### Scope
 
-Application's testable functionalites are determined via use cases. Each use case is tested with correct and incorrect inputs for high coverage.
+New upcoming testable features can be found in [Roadmap](https://github.com/N4SJAMK/teamboard-meta/wiki/product-roadmap). Application's testable functionalites are determined via use cases. Each use case is tested with correct and incorrect inputs for high coverage. 
 
 ### Out of scope
 
