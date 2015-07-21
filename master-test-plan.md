@@ -56,19 +56,21 @@ Reliability and functionality is tested in addition.
 
 ### Test levels
 1. Unit testing 
-  * regressio testing is appre
+  * regressio testing
   * functional testing
 
 2. System intergration testing
-  * Automated Robot Framework scenarios are performed in SUT(System under test) to find any new failures before integration.
+  * Automated Robot Framework scenarios are performed in SUT(System under test) to find any new failures before integration(regressio).
   * functional testing
   * non-functional testing
 
 3. Acceptance testing
-  * (regressio)
+  * Automated Robot Framework scenarios are again performed in SUT(System under test) to find any new failures before acceptance(regressio).
+
 
 4. Performance testing
-  * Locust is used as a tool for performance testing.
+  * Locust is used as a tool for performance testing. Application is stressed with enough users and then tested how much the system can handle.
+
 ### Evaluation
 
 
