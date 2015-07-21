@@ -59,7 +59,7 @@ Each test [scenarios](https://github.com/N4SJAMK/teamboard-test/tree/master/robo
 
 Functional testing
  
-  * Automated Robot Framework scenarios are performed in SUT(System under test) to find any new failures before integration(regressio). 
+  * Automated Robot Framework [scenarios](https://github.com/N4SJAMK/teamboard-test/tree/master/robot-framework/ContriboardTestScenarios/ScenarioTests) are performed in SUT(System under test) to find any new failures before integration(regressio). 
   * Manual test case pool is also created, executed and can be found [here](http://st2015.n4sjamk.org/Testlink1911/index.php?caller=login).
   * Explorative testing is done during the development phase.
   * Regressio testing methods are [fMBT](https://github.com/N4SJAMK/teamboard-test/tree/master/fmbt). "linkki mallipohjaiseen kuvaan"
