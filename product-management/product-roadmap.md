@@ -18,9 +18,9 @@
 **Plenty of Bug fixes:**
 
 
-  * [All open client bugs](https://github.com/N4SJAMK/teamboard-client-react/issues?q=is%3Aclosed+is%3Aissue)
-  * [All open client bugs](https://github.com/N4SJAMK/teamboard-io/issues?q=is%3Aopen+is%3Aissue)
-  * [All open client bugs](https://github.com/N4SJAMK/teamboard-api/issues?q=is%3Aopen+is%3Aissue)
+  * [All open client bugs](https://github.com/N4SJAMK/teamboard-client-react/issues?q=is%3Aissue+is%3Aclosed)
+  * [All open io component bugs](https://github.com/N4SJAMK/teamboard-io/issues?q=is%3Aissue+is%3Aclosed)
+  * [All open api compoment bugs](https://github.com/N4SJAMK/teamboard-api/issues?q=is%3Aissue+is%3Aclosed)
 
 Misc
 
