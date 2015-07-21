@@ -65,6 +65,7 @@ Functional testing
   * Automated Robot Framework scenarios are performed in SUT(System under test) to find any new failures before integration(regressio).
   * Manual test case pool is also executed and can be found [here](http://st2015.n4sjamk.org/Testlink1911/index.php?caller=login)
   * Explorative testing is done during the development phase.
+  * Regressio testing methods are [fMBT](https://github.com/N4SJAMK/teamboard-test/tree/master/fmbt)
 
 Non-functional testing 
 
