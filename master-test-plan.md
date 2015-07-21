@@ -1,4 +1,8 @@
 ##  INTRODUCTION
+
+![](https://openclipart.org/image/800px/svg_to_png/19381/johnny-automatic-lynx.png)
+
+
 This is the master test plan for a product called Contriboard.
 
 ### Project and project objective
