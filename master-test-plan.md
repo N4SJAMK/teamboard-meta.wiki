@@ -125,7 +125,7 @@ Kuinka eri testitapahtumat etenee
 
 Test product environment called "Foreman" is created and split on a multiple computers to reduce the load. This test environment is used to run tests during the development continuum. This test environment is created for stability and performance testing purpose, it simulates the actual product environment.
 
-We also have an additional test product environment called ["SUT(System under test)"](http://sut-cb.n4sjamk.org/). This environment runs on one computer, and it cannot simulate the actual product. Functional tests can be run on this platform.
+We also have an additional test product environment called ["SUT(System under test)"](http://sut-cb.n4sjamk.org/). This environment runs on one computer, and it cannot simulate the actual product. Functional and stablility tests can be run on this platform.
 
 ### Test product management
 Sut ja foremanin versiovalinta tapahtuu tagien avulla.
