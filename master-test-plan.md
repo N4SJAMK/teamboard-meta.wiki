@@ -5,7 +5,7 @@
 
 This is the master test plan for a product called Contriboard.
 
-### Project and project objective
+## Project and project objective
 
 
 ### Objective of the master test plan
@@ -27,7 +27,7 @@ JAMK University of Applied Sciences provides Challenge Factory with workspace, s
 
 ### Scope
 
-New upcoming testable features can be found in [Roadmap](https://github.com/N4SJAMK/teamboard-meta/wiki/product-roadmap). Application's testable functionalites are determined via use cases. Each use case is tested with correct and incorrect inputs for high coverage. 
+New upcoming testable features can be found in [Roadmap](https://github.com/N4SJAMK/teamboard-meta/wiki/product-roadmap). Application's testable functionalites are determined via use cases. Each use case is tested with correct and incorrect inputs for high coverage. Stability, scalability and performance are also in the scope range.
 
 ### Out of scope
 
@@ -44,7 +44,7 @@ Acceptance of tested functionality is based on the correct way of working for th
 ### Standards
 
 ##  TEST STRATEGY
-Interface is tested via Robot Framework, FMBT and manual testcases. 
+Main functionalities are tested via Robot Framework, FMBT and manual testcases. 
 Stability will be tested with looped automation test running Robot Framework scenario tests. 
 All the stability test stats are saved for later inspecting and analyzing. 
 Reliability and functionality is tested in addition.
