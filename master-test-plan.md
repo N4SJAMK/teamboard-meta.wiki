@@ -45,9 +45,6 @@ Acceptance of tested functionality is based on the correct way of working for th
 
 ##  TEST STRATEGY
 Main functionalities are tested via Robot Framework, FMBT and manual testcases. 
-Stability will be tested with looped automation test running Robot Framework scenario tests. 
-All the stability test stats are saved for later inspecting and analyzing. 
-Reliability and functionality is tested in addition.
 
 ##  APPROACH
 
