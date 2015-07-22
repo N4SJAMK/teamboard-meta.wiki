@@ -76,6 +76,8 @@ Results: [Manual testcases](http://st2015.n4sjamk.org/Testlink1911/lib/results/r
 
 Result: Automated test scenario loop, Locust
 
+**Security testing**
+
 ### 3. Acceptance testing
   * Automated Robot Framework [scenarios](https://github.com/N4SJAMK/teamboard-test/tree/master/robot-framework/ContriboardTestScenarios/ScenarioTests) are again performed in SUT(System under test) or in "Foreman" environments to find any new failures before acceptance(regressio). This is also the smoke test phase.
 
@@ -108,7 +110,7 @@ Computers & stuff..
 ##  MANAGEMENT
 
 ### Test process
-
+Kuinka eri testitapahtumat etenee
 
 ### Test infrastructure management
 
@@ -117,8 +119,11 @@ Test product environment called "Foreman" is created and split on a multiple com
 We also have an additional test product environment called ["SUT(System under test)"](http://sut-cb.n4sjamk.org/). This environment runs on one computer, and it cannot simulate the actual product. Functional tests can be run on this platform.
 
 ### Test product management
+Sut ja foremanin versiovalinta tapahtuu tagien avulla.
 
-### Defects procedure
+
+
+### Defects procedure / Error management
 
 All defects and enhancement proposals should be reported using [GitHub issue tracking](https://github.com/N4SJAMK/teamboard-client-react/issues), to address and debug defects. Defects and enhancement proposals are classified by different labels. In addition customer can report defects or propose enhancements using [UserVoice](https://www.uservoice.com/) feature in the product.
 
