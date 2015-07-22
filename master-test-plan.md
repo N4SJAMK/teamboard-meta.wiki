@@ -122,15 +122,10 @@ We also have an additional test product environment called "SUT(System under tes
 
 ### Defects procedure
 
-All defects and enhancements should be reported using GitHub issue tracking, to address and debug defects. Defects and enhancements are classified by different labels. In addition customer can report defects using "Feedback" feature in the product.
-
-### TEST PROCESS RISKS AND COUNTERMEASURES
-
-### Estimation
-
-### Planning
+All defects and enhancement proposals should be reported using [GitHub issue tracking](https://github.com/N4SJAMK/teamboard-client-react/issues), to address and debug defects. Defects and enhancement proposals are classified by different labels. In addition customer can report defects or propose enhancements using [UserVoice](https://www.uservoice.com/) feature in the product.
 
 ### Milestones
+Challenge factory is using scrum. Every sprint is a milestone for testing.
 
 ## Goal
 Our main goal is a successful test management and documentation over the project development phase.
