@@ -64,7 +64,6 @@ Each test [scenarios](https://github.com/N4SJAMK/teamboard-test/tree/master/robo
 
   * Regressio testing methods are [fMBT](https://github.com/N4SJAMK/teamboard-test/tree/master/fmbt). Model based testing formula can be found [here](https://github.com/N4SJAMK/teamboard-test/blob/master/fmbt/Contriboard/test.aal.states.png) 
 
-Results: [Manual testcases](http://st2015.n4sjamk.org/Testlink1911/lib/results/resultsTC.php?format=0&tplan_id=20540), Robot framework, fMBT
 
 **Non-functional testing**
 
@@ -72,7 +71,6 @@ Results: [Manual testcases](http://st2015.n4sjamk.org/Testlink1911/lib/results/r
 
   * For performance testing Locust is used as a tool for performance testing. Application is stressed with enough users and then tested how much the system can handle. This testing is done in Foreman test environment for realistic results.
 
-Result: Automated test scenario loop, Locust
 
 **Security testing**
   * LiirumLaarum DooliemKooeldm
@@ -80,7 +78,6 @@ Result: Automated test scenario loop, Locust
 ### 3. Acceptance testing
   * Automated Robot Framework [scenarios](https://github.com/N4SJAMK/teamboard-test/tree/master/robot-framework/ContriboardTestScenarios/ScenarioTests) are again performed in SUT(System under test) or in "Foreman" environments to find any new failures before acceptance(regressio). This is also the smoke test phase.
 
-Result: Automated test scenario loop
 
 
 ## TEST ENVIRONMENT
@@ -139,3 +136,17 @@ Challenge factory is using scrum. Every sprint is a milestone for testing.
 
 ## Goal
 Our main goal is a successful test management and documentation over the project development phase.
+
+## Results
+
+  * [fMBT](https://github.com/N4SJAMK/teamboard-test/wiki/contriboard-fmbt-regression-test-results)
+ 
+  * [Robot framework regressio](https://github.com/N4SJAMK/teamboard-test/wiki/contriboard-robot-framework-regression-test-results)
+  
+  * Performance Locust
+  
+  * [Manual test case](http://st2015.n4sjamk.org/Testlink1911/lib/results/resultsTC.php?format=0&tplan_id=20540)
+  
+  * [Stability](https://github.com/N4SJAMK/teamboard-test/wiki/contriboard-stability-test-results)
+  
+  * [Stability with noise](https://github.com/N4SJAMK/teamboard-test/wiki/contriboard-stability-with-noise-test-results)
