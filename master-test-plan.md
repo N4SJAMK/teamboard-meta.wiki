@@ -107,6 +107,8 @@ Computers & stuff..
 
 ### Defects procedure
 
+All defects and enhancements should be logged using github issue tracking, to address and debug defects. Defects and enhancements are classified by different labels. In addition customer can report defects using "Feedback" feature in the product.
+
 ### TEST PROCESS RISKS AND COUNTERMEASURES
 
 ### Estimation
