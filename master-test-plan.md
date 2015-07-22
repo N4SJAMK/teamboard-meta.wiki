@@ -91,7 +91,7 @@ Robot framework with selenium2 library is used for automation tests.
 
 Same scenarios are used for stability tests...
 
-Following configuration is recommended for testing environment:
+Following configuration is recommended when executing tests locally:
 
 - Ubuntu 14.04
 - Robot Framework
