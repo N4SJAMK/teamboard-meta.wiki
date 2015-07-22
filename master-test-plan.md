@@ -97,6 +97,9 @@ Following configuration is recommended when executing tests locally:
 - Selenium2 library
 - Virtualbox + Vagrant (setting up services for testing environment)
 - fMBT
+- Jenkins
+- Locust
+- Graphana
 
 
 ### Hardware
