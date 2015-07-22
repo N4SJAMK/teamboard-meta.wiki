@@ -23,7 +23,7 @@ Clients are normal people who are using Contriboard.
 
 ### Provider
 
-JAMK University of Applied Sciences provides Challenge Factory with workspace, skills, computers and techonolgy.
+JAMK University of Applied Sciences provides Challenge Factory with workspace, skills, computers and technology.
 
 ### Scope
 
@@ -51,13 +51,11 @@ Main functionalities are tested via Robot Framework, FMBT and manual testcases.
 Each test [scenarios](https://github.com/N4SJAMK/teamboard-test/tree/master/robot-framework/ContriboardTestScenarios/ScenarioTests) are created by following imaginary stories about clients using the application. For effective automation testing the stories follow an common storyline for a normal user. 
 
 
-
 ## TEST LEVELS
 ### 1. Unit testing 
   * The programmer creates functional tests during the coding phase with Karma. Created test can be found [here](https://github.com/N4SJAMK/teamboard-client-react/tree/master/test)(functional testing).
 
 ### 2. System testing
-
 **Functional testing**
  
   * Automated Robot Framework [scenarios](https://github.com/N4SJAMK/teamboard-test/tree/master/robot-framework/ContriboardTestScenarios/ScenarioTests) are performed in "SUT(System under test)" or "Foreman" to find any new failures before integration(regressio). 
