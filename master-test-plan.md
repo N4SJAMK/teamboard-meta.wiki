@@ -114,6 +114,13 @@ Computers & stuff..
 Kuinka eri testitapahtumat etenee
   * Manual test cases are executed in [TestLink](http://st2015.n4sjamk.org/Testlink1911/login.php).  Tester follows the test case steps and executes the test in SUT.
 
+  * [Stability Test Enviroment](https://github.com/N4SJAMK/contriboard_test_automation_envs/tree/master/stability_test_env)
+
+  * [NoiseGenerator](https://github.com/N4SJAMK/contriboard-noise-tester)
+
+  * [Performance](https://github.com/N4SJAMK/locust-contriboard)
+
+
 ### Test infrastructure management
 
 Test product environment called "Foreman" is created and split on a multiple computers to reduce the load. This test environment is used to run tests during the development continuum. This test environment is created for stability and performance testing purpose, it simulates the actual product environment.
