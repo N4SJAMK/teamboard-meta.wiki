@@ -106,7 +106,7 @@ Following configuration is recommended when executing tests locally:
 
 ### Hardware
 
-Computers & stuff..
+Workstations for local testing
 
 ##  MANAGEMENT
 
