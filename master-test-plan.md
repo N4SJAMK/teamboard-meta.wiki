@@ -129,7 +129,7 @@ We also have an additional test product environment called ["SUT(System under te
 
 ### Test product management
 Sut ja foremanin versiovalinta tapahtuu tagien avulla.
-
+Test environment version is selected by using github tags for version controlling. These can also be found in contriboard's profile -> "about"-dialog.
 
 
 ### Defects procedure / Error management
