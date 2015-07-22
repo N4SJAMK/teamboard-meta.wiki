@@ -112,6 +112,7 @@ Computers & stuff..
 
 ### Test process
 Kuinka eri testitapahtumat etenee
+  * Manual test cases are executed in [TestLink](http://st2015.n4sjamk.org/Testlink1911/login.php).  Tester follows the test case steps and executes the test in SUT.
 
 ### Test infrastructure management
 
