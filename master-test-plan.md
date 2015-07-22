@@ -82,16 +82,24 @@ Result: Automated test scenario loop
 
 ## TEST ENVIRONMENT
 
-### Test tools
+### Software
 Robot framework with selenium2 library is used for automation tests.
 
 Testlink is used as an documentation tool for all the tests, including manual tests. Manual tests are executed and reported in Testlink for later inspection. This gives us the control to observe and manage result statistics during the testing phase.
 
 Same scenarios are used for stability tests...
 
+Following configuration is recommended for testing environment:
+
+- Ubuntu 14.04
+- Robot Framework
+- RIDE (Robot Framework IDE)
+- Selenium2 library
+- Virtualbox + Vagrant (setting up services for testing environment)
+
 FMBT...
 
-### Office setup
+### Hardware
 
 Computers & stuff..
 
