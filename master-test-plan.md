@@ -29,17 +29,10 @@ New upcoming testable features can be found in [Roadmap](https://github.com/N4SJ
 
 ### Out of scope
 
-
-### Preconditions and assumptions
-
 ### Acceptants and acceptance criteria
 Acceptance of tested functionality is based on the correct way of working for that specific functionality. Any function cannot overthrow the application. Serious errors can't exist in the compulsory functionalities of the application. Manual test cases are predetermined for passing or failing. 
 
 ##  DOCUMENTATION
-
-### Basis for the master test plan
-
-### Standards
 
 ##  TEST STRATEGY
 Main functionalities are tested via Robot Framework, FMBT and manual testcases. 
@@ -78,8 +71,6 @@ Each test [scenarios](https://github.com/N4SJAMK/teamboard-test/tree/master/robo
 ### 3. Acceptance testing
   * Automated Robot Framework [scenarios](https://github.com/N4SJAMK/teamboard-test/tree/master/robot-framework/ContriboardTestScenarios/ScenarioTests) are again performed in SUT(System under test) or in "Foreman" environments to find any new failures before acceptance(regressio). This is also the smoke test phase.
 
-
-
 ## TEST ENVIRONMENT
 
 ### Testing tools
@@ -89,7 +80,7 @@ Each test [scenarios](https://github.com/N4SJAMK/teamboard-test/tree/master/robo
 
 Same scenarios are used for stability tests...
 
-Following configuration is recommended when executing tests locally:
+Tools used in testing process:
 
 - Ubuntu 14.04
 - Robot Framework
@@ -100,6 +91,7 @@ Following configuration is recommended when executing tests locally:
 - Jenkins
 - Locust
 - Graphana
+- Jarmo
 
 
 ### Hardware
