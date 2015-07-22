@@ -79,14 +79,14 @@ Results: [Manual testcases](http://st2015.n4sjamk.org/Testlink1911/lib/results/r
 Result: Automated test scenario loop, Locust
 
 ### 3. Acceptance testing
-  * Automated Robot Framework [scenarios](https://github.com/N4SJAMK/teamboard-test/tree/master/robot-framework/ContriboardTestScenarios/ScenarioTests) are again performed in SUT(System under test) to find any new failures before acceptance(regressio). This is also the smoke test phase.
+  * Automated Robot Framework [scenarios](https://github.com/N4SJAMK/teamboard-test/tree/master/robot-framework/ContriboardTestScenarios/ScenarioTests) are again performed in SUT(System under test) or in "Foreman" environments to find any new failures before acceptance(regressio). This is also the smoke test phase.
 
 Result: Automated test scenario loop
 
 
 ## TEST ENVIRONMENT
 
-### Software
+### Testing tools
 Robot framework with selenium2 library is used for automation tests.
 
 Testlink is used as an documentation tool for all the tests, including manual tests. Manual tests are executed and reported in Testlink for later inspection. This gives us the control to observe and manage result statistics during the testing phase.
@@ -100,8 +100,8 @@ Following configuration is recommended for testing environment:
 - RIDE (Robot Framework IDE)
 - Selenium2 library
 - Virtualbox + Vagrant (setting up services for testing environment)
+- fMBT
 
-FMBT...
 
 ### Hardware
 
@@ -111,16 +111,18 @@ Computers & stuff..
 
 ### Test process
 
+
 ### Test infrastructure management
 
 Test product environment called "Foreman" is created and split on a multiple computers to reduce the load. This test environment is used to run tests during the development continuum. This test environment is created for stability and performance testing purpose, it simulates the actual product environment.
 
 We also have an additional test product environment called "SUT(System under test)". This environment runs on one computer, and it cannot simulate the actual product. Functional tests can be run on this platform.
+
 ### Test product management
 
 ### Defects procedure
 
-All defects and enhancements should be logged using github issue tracking, to address and debug defects. Defects and enhancements are classified by different labels. In addition customer can report defects using "Feedback" feature in the product.
+All defects and enhancements should be reported using GitHub issue tracking, to address and debug defects. Defects and enhancements are classified by different labels. In addition customer can report defects using "Feedback" feature in the product.
 
 ### TEST PROCESS RISKS AND COUNTERMEASURES
 
