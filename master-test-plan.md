@@ -70,7 +70,7 @@ Results: [Manual testcases](http://st2015.n4sjamk.org/Testlink1911/lib/results/r
 
 **Non-functional testing**
 
-  * Stability will be tested with looped automation test running Robot Framework [scenario](https://github.com/N4SJAMK/teamboard-test/tree/master/robot-framework/ContriboardTestScenarios/ScenarioTests) tests. All the stability test stats are saved for later inspecting and analyzing. Reliability and functionality is tested in addition. 
+  * Stability will be tested with looped automation test running Robot Framework [scenario](https://github.com/N4SJAMK/teamboard-test/tree/master/robot-framework/ContriboardTestScenarios/ScenarioTests) tests. These tests are run in "SUT". All the stability test stats are saved for later inspecting and analyzing. Reliability and functionality is tested in addition. 
 
   * For performance testing Locust is used as a tool for performance testing. Application is stressed with enough users and then tested how much the system can handle. This testing is done in Foreman test environment for realistic results.
 
