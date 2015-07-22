@@ -64,7 +64,7 @@ Each test [scenarios](https://github.com/N4SJAMK/teamboard-test/tree/master/robo
 
   * Explorative testing is done during the development phase.
 
-  * Regressio testing methods are [fMBT](https://github.com/N4SJAMK/teamboard-test/tree/master/fmbt). "linkki mallipohjaiseen kuvaan"
+  * Regressio testing methods are [fMBT](https://github.com/N4SJAMK/teamboard-test/tree/master/fmbt). Model based testing formula can be found [here](https://github.com/N4SJAMK/teamboard-test/blob/master/fmbt/Contriboard/test.aal.states.png) 
 
 Results: [Manual testcases](http://st2015.n4sjamk.org/Testlink1911/lib/results/resultsTC.php?format=0&tplan_id=20540), Robot framework, fMBT
 
