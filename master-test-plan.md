@@ -60,9 +60,12 @@ Each test [scenarios](https://github.com/N4SJAMK/teamboard-test/tree/master/robo
 
 Functional testing
  
-  * Automated Robot Framework [scenarios](https://github.com/N4SJAMK/teamboard-test/tree/master/robot-framework/ContriboardTestScenarios/ScenarioTests) are performed in SUT(System under test) to find any new failures before integration(regressio). 
+  * Automated Robot Framework [scenarios](https://github.com/N4SJAMK/teamboard-test/tree/master/robot-framework/ContriboardTestScenarios/ScenarioTests) are performed in "SUT(System under test)" or "Foreman" to find any new failures before integration(regressio). 
+
   * Manual test case pool is also created, executed and can be found [here](http://st2015.n4sjamk.org/Testlink1911/index.php?caller=login).
+
   * Explorative testing is done during the development phase.
+
   * Regressio testing methods are [fMBT](https://github.com/N4SJAMK/teamboard-test/tree/master/fmbt). "linkki mallipohjaiseen kuvaan"
 
 Results: [Manual testcases](http://st2015.n4sjamk.org/Testlink1911/lib/results/resultsTC.php?format=0&tplan_id=20540), Robot framework, fMBT
@@ -70,7 +73,8 @@ Results: [Manual testcases](http://st2015.n4sjamk.org/Testlink1911/lib/results/r
 Non-functional testing
 
   * Stability will be tested with looped automation test running Robot Framework [scenario](https://github.com/N4SJAMK/teamboard-test/tree/master/robot-framework/ContriboardTestScenarios/ScenarioTests) tests. All the stability test stats are saved for later inspecting and analyzing. Reliability and functionality is tested in addition. 
-  * For performance testing Locust is used as a tool for performance testing. Application is stressed with enough users and then tested how much the system can handle.
+
+  * For performance testing Locust is used as a tool for performance testing. Application is stressed with enough users and then tested how much the system can handle. This testing is done in Foreman test environment for realistic results.
 
 Result: Automated test scenario loop, Locust
 
