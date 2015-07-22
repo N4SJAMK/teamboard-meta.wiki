@@ -58,7 +58,7 @@ Each test [scenarios](https://github.com/N4SJAMK/teamboard-test/tree/master/robo
 ### 2. System testing
 **Functional testing**
  
-  * Automated Robot Framework [scenarios](https://github.com/N4SJAMK/teamboard-test/tree/master/robot-framework/ContriboardTestScenarios/ScenarioTests) are performed in "SUT(System under test)" or "Foreman" to find any new failures before integration(regressio). 
+  * Automated Robot Framework [scenarios](https://github.com/N4SJAMK/teamboard-test/tree/master/robot-framework/ContriboardTestScenarios/ScenarioTests) are performed in "SUT(System under test)" to find any new failures before integration(regressio). 
 
   * Manual test case pool is also created, executed and can be found [here](http://st2015.n4sjamk.org/Testlink1911/index.php?caller=login).
 
@@ -77,6 +77,7 @@ Results: [Manual testcases](http://st2015.n4sjamk.org/Testlink1911/lib/results/r
 Result: Automated test scenario loop, Locust
 
 **Security testing**
+  * LiirumLaarum DooliemKooeldm
 
 ### 3. Acceptance testing
   * Automated Robot Framework [scenarios](https://github.com/N4SJAMK/teamboard-test/tree/master/robot-framework/ContriboardTestScenarios/ScenarioTests) are again performed in SUT(System under test) or in "Foreman" environments to find any new failures before acceptance(regressio). This is also the smoke test phase.
