@@ -81,9 +81,6 @@ Result: Automated test scenario loop
 
 
 ## TEST ENVIRONMENT
-Test product environment called "Foreman" is created and split on a multiple computers to reduce the load. This test environment is used to run tests during the development continuum. This test environment is created for stability and performance testing purpose, it simulates the actual product environment.
-
-We also have an additional test product environment called "SUT(System under test)". This environment runs on one computer, and it cannot simulate the actual product. Functional tests can be run on this platform.
 
 ### Software
 Robot framework with selenium2 library is used for automation tests.
@@ -110,10 +107,11 @@ Computers & stuff..
 
 ### Test process
 
-
-
 ### Test infrastructure management
 
+Test product environment called "Foreman" is created and split on a multiple computers to reduce the load. This test environment is used to run tests during the development continuum. This test environment is created for stability and performance testing purpose, it simulates the actual product environment.
+
+We also have an additional test product environment called "SUT(System under test)". This environment runs on one computer, and it cannot simulate the actual product. Functional tests can be run on this platform.
 ### Test product management
 
 ### Defects procedure
