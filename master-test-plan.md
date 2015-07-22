@@ -86,7 +86,7 @@ Result: Automated test scenario loop
 ## TEST ENVIRONMENT
 
 ### Testing tools
-Robot framework with selenium2 library is used for automation tests.
+[Robot Framework](https://github.com/N4SJAMK/teamboard-test/tree/master/robot-framework) with selenium2 library is used for automation tests.
 
 [Testlink](http://st2015.n4sjamk.org/Testlink1911/login.php) is used as an documentation tool for all the tests, including manual tests. Manual tests are executed and reported in Testlink for later inspection. This gives us the control to observe and manage result statistics during the testing phase.
 
