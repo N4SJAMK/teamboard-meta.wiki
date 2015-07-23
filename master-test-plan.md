@@ -110,6 +110,8 @@ Kuinka eri testitapahtumat etenee
   * [NoiseGenerator](https://github.com/N4SJAMK/contriboard-noise-tester)
 
   * [Performance](https://github.com/N4SJAMK/locust-contriboard)
+ 
+  * [Foreman](https://github.com/N4SJAMK/documentation/wiki/Building-up-testing-environment)
 
 
 ### Test infrastructure management
