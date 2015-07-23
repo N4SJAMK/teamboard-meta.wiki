@@ -124,7 +124,7 @@ Testing process for different tests:
 ### Test product management
 Test environment version is selected by using GitHub tags for version controlling. These can also be found in contriboard's profile -> "about"-dialog. This helps us to determine what version we are testing.
 
-Tags can be found under the "master:branch"-button:
+Tags can be found under the "branch:master"-button:
 
 
 ![](http://i.imgur.com/Uj2nw3h.png)
