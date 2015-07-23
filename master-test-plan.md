@@ -105,13 +105,11 @@ Kuinka eri testitapahtumat etenee
 
   * [Robot Framework](https://github.com/N4SJAMK/teamboard-test/tree/master/robot-framework) with selenium2 library is used for automation tests.
 
-  * [Stability Test Enviroment](https://github.com/N4SJAMK/contriboard_test_automation_envs/tree/master/stability_test_env)
+  * [Stability Test Enviroment](https://github.com/N4SJAMK/contriboard_test_automation_envs/tree/master/stability_test_env) is created on a local client and run for long period of times. Stats and version tags are connected for later analysing.
 
-  * [NoiseGenerator](https://github.com/N4SJAMK/contriboard-noise-tester)
-
-  * [Performance](https://github.com/N4SJAMK/locust-contriboard)
+  * [NoiseGenerator](https://github.com/N4SJAMK/contriboard-noise-tester) is used to create realistic environment for the application. NoiseGenerator creates delay/lag for the application. 
  
-  * [Foreman](https://github.com/N4SJAMK/documentation/wiki/Building-up-testing-environment)
+  * Performance is tested with Foreman, build instructions can be found [here](https://github.com/N4SJAMK/documentation/wiki/Building-up-testing-environment).
 
 
 ### Test infrastructure management
