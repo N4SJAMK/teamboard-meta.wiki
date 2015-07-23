@@ -117,7 +117,7 @@ Testing process for different tests:
 
   * Test product environment called "Foreman" is created and split on a multiple computers to reduce the load. This test environment is used to run tests during the development continuum. This environment is created for performance testing purpose, it simulates the actual product environment. Build instructions can be found [here](https://github.com/N4SJAMK/documentation/wiki/Building-up-testing-environment).
 
-  * We also have an additional test product environment called ["SUT(System under test)"](http://sut-cb.n4sjamk.org/). This environment runs on one computer, and it cannot simulate the actual product. Functional and stablility tests can be run on this platform. Multiple users can join this platform. Build process can be found NOWHERE??
+  * We also have an additional test product environment called ["SUT(System under test)"](http://sut-cb.n4sjamk.org/). This environment runs on one computer, and it cannot simulate the actual product. Functional and stablility tests can be run on this platform. Multiple users can join this platform. Build process can be found [here](https://github.com/N4SJAMK/documentation/wiki/Building-up-SUT-CB%28System-under-testing%29).
 
   * [Robot Framework](https://github.com/N4SJAMK/teamboard-test/tree/master/robot-framework) with selenium2 library is used for automation tests. Only one user can be on the board because this test environment is runned locally. Test client is installed after cloning the github [repository](https://github.com/N4SJAMK/contriboard_test_automation_envs/tree/master/stability_test_env). README file tells everything you need to know. 
 
