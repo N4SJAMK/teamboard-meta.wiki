@@ -103,20 +103,22 @@ Kuinka eri testitapahtumat etenee
 
   * [Testlink](http://st2015.n4sjamk.org/Testlink1911/login.php) is used as an documentation tool for all the tests, including manual tests. Manual tests are executed and reported in Testlink for later inspection. This gives us the control to observe and manage result statistics during the testing phase.
 
-  * [Robot Framework](https://github.com/N4SJAMK/teamboard-test/tree/master/robot-framework) with selenium2 library is used for automation tests.
+  * [Robot Framework](https://github.com/N4SJAMK/teamboard-test/tree/master/robot-framework) with selenium2 library is used for automation tests. Scenarios are created in Robot Framework and ran with different versions of the application.
 
-  * [Stability Test Enviroment](https://github.com/N4SJAMK/contriboard_test_automation_envs/tree/master/stability_test_env) is created on a local client and run for long period of times. Stats and version tags are connected for later analysing.
+  * [Stability Tests](https://github.com/N4SJAMK/contriboard_test_automation_envs/tree/master/stability_test_env) are run on a local client and executed for long period of times. Stats and version tags are connected for later analyzing.
 
-  * [NoiseGenerator](https://github.com/N4SJAMK/contriboard-noise-tester) is used to create realistic environment for the application. NoiseGenerator creates delay/lag for the application. 
+  * [NoiseGenerator](https://github.com/N4SJAMK/contriboard-noise-tester) is used to create realistic environment for the application. NoiseGenerator creates network delay. 
  
-  * Performance is tested with Foreman, build instructions can be found [here](https://github.com/N4SJAMK/documentation/wiki/Building-up-testing-environment).
+  * Performance is tested with Foreman and locust.
 
 
 ### Test infrastructure management
 
-Test product environment called "Foreman" is created and split on a multiple computers to reduce the load. This test environment is used to run tests during the development continuum. This test environment is created for stability and performance testing purpose, it simulates the actual product environment.
+  * Test product environment called "Foreman" is created and split on a multiple computers to reduce the load. This test environment is used to run tests during the development continuum. This test environment is created for stability and performance testing purpose, it simulates the actual product environment. build instructions can be found [here](https://github.com/N4SJAMK/documentation/wiki/Building-up-testing-environment).
 
-We also have an additional test product environment called ["SUT(System under test)"](http://sut-cb.n4sjamk.org/). This environment runs on one computer, and it cannot simulate the actual product. Functional and stablility tests can be run on this platform. Build process can be found [here](https://github.com/N4SJAMK/documentation/wiki/Contriboard-Build-Process).
+  * We also have an additional test product environment called ["SUT(System under test)"](http://sut-cb.n4sjamk.org/). This environment runs on one computer, and it cannot simulate the actual product. Functional and stablility tests can be run on this platform. Build process can be found [here](https://github.com/N4SJAMK/documentation/wiki/Contriboard-Build-Process).
+
+  * [Robot Framework](https://github.com/N4SJAMK/teamboard-test/tree/master/robot-framework) with selenium2 library is used for automation tests. 
 
 ### Test product management
 Sut ja foremanin versiovalinta tapahtuu tagien avulla.
