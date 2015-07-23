@@ -82,7 +82,7 @@ Tools used in testing process:
 - Ubuntu 14.04
 - [Robot Framework](http://robotframework.org/)
 - [RIDE (Robot Framework IDE)](https://github.com/robotframework/ride)
-- Selenium2 library
+- [Selenium2 library](https://seleniumhq.wordpress.com/2011/07/08/selenium-2-0/)
 - Virtualbox + Vagrant (setting up services for testing environment)
 - [fMBT](https://01.org/fmbt/)
 - [Jenkins](https://jenkins-ci.org/)
@@ -98,7 +98,8 @@ Workstations for local testing
 ##  MANAGEMENT
 
 ### Test process
-Kuinka eri testitapahtumat etenee
+Testing process for different tests:
+
   * Manual test cases are executed in [TestLink](http://st2015.n4sjamk.org/Testlink1911/login.php).  Tester follows the test case steps and executes the test in SUT.
 
   * [Testlink](http://st2015.n4sjamk.org/Testlink1911/login.php) is used as an documentation tool for all the tests, including manual tests. Manual tests are executed and reported in Testlink for later inspection. This gives us the control to observe and manage result statistics during the testing phase.
