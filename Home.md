@@ -28,7 +28,7 @@ _See tutorials, like us, and follow us!_
 - [About feedback process](feedback-process)
 - [About the team behind Contriboard](about-n4sjamk-team)
 - [Master Test Plan for Contriboard](master-test-plan)
-- [System Testing Results](about-system-testing)
+- [System Testing Results](about-system-testing-results)
 - [About Competitors](about-contriboard-competitors)
 
 ## Issue Status:
