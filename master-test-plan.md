@@ -116,13 +116,12 @@ Kuinka eri testitapahtumat etenee
 
   * Test product environment called "Foreman" is created and split on a multiple computers to reduce the load. This test environment is used to run tests during the development continuum. This test environment is created for stability and performance testing purpose, it simulates the actual product environment. build instructions can be found [here](https://github.com/N4SJAMK/documentation/wiki/Building-up-testing-environment).
 
-  * We also have an additional test product environment called ["SUT(System under test)"](http://sut-cb.n4sjamk.org/). This environment runs on one computer, and it cannot simulate the actual product. Functional and stablility tests can be run on this platform. Build process can be found [here](https://github.com/N4SJAMK/documentation/wiki/Contriboard-Build-Process).
+  * We also have an additional test product environment called ["SUT(System under test)"](http://sut-cb.n4sjamk.org/). This environment runs on one computer, and it cannot simulate the actual product. Functional and stablility tests can be run on this platform. Build process can be found NOWHERE??
 
-  * [Robot Framework](https://github.com/N4SJAMK/teamboard-test/tree/master/robot-framework) with selenium2 library is used for automation tests. 
+  * [Robot Framework](https://github.com/N4SJAMK/teamboard-test/tree/master/robot-framework) with selenium2 library is used for automation tests. Test client is installed after cloning the github [repository](https://github.com/N4SJAMK/contriboard_test_automation_envs/tree/master/stability_test_env). README file tells everything you need to know. 
 
 ### Test product management
-Sut ja foremanin versiovalinta tapahtuu tagien avulla.
-Test environment version is selected by using github tags for version controlling. These can also be found in contriboard's profile -> "about"-dialog.
+Test environment version is selected by using github tags for version controlling. These can also be found in contriboard's profile -> "about"-dialog. This helps us to determine what version we are testing.
 
 
 ### Defects procedure / Error management
