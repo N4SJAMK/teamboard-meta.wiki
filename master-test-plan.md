@@ -74,9 +74,6 @@ Each test [scenarios](https://github.com/N4SJAMK/teamboard-test/tree/master/robo
 ## TEST ENVIRONMENT
 
 ### Testing tools
-[Robot Framework](https://github.com/N4SJAMK/teamboard-test/tree/master/robot-framework) with selenium2 library is used for automation tests.
-
-[Testlink](http://st2015.n4sjamk.org/Testlink1911/login.php) is used as an documentation tool for all the tests, including manual tests. Manual tests are executed and reported in Testlink for later inspection. This gives us the control to observe and manage result statistics during the testing phase.
 
 Same scenarios are used for stability tests...
 
@@ -103,6 +100,10 @@ Workstations for local testing
 ### Test process
 Kuinka eri testitapahtumat etenee
   * Manual test cases are executed in [TestLink](http://st2015.n4sjamk.org/Testlink1911/login.php).  Tester follows the test case steps and executes the test in SUT.
+
+  * [Testlink](http://st2015.n4sjamk.org/Testlink1911/login.php) is used as an documentation tool for all the tests, including manual tests. Manual tests are executed and reported in Testlink for later inspection. This gives us the control to observe and manage result statistics during the testing phase.
+
+  * [Robot Framework](https://github.com/N4SJAMK/teamboard-test/tree/master/robot-framework) with selenium2 library is used for automation tests.
 
   * [Stability Test Enviroment](https://github.com/N4SJAMK/contriboard_test_automation_envs/tree/master/stability_test_env)
 
