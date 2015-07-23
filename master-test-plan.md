@@ -80,15 +80,15 @@ Same scenarios are used for stability tests...
 Tools used in testing process:
 
 - Ubuntu 14.04
-- (Robot Framework)[http://robotframework.org/]
-- (RIDE (Robot Framework IDE))[https://github.com/robotframework/ride]
+- [Robot Framework](http://robotframework.org/)
+- [RIDE (Robot Framework IDE)](https://github.com/robotframework/ride)
 - Selenium2 library
 - Virtualbox + Vagrant (setting up services for testing environment)
-- (fMBT)[https://01.org/fmbt/]
-- (Jenkins)[https://jenkins-ci.org/]
+- [fMBT](https://01.org/fmbt/)
+- [Jenkins](https://jenkins-ci.org/)
 - [Locust](https://github.com/locustio/locust)
-- (Grafana)[http://grafana.org/]
-- (Jarmo)[https://github.com/N4SJAMK/jarmo]
+- [Grafana](http://grafana.org/)
+- [Jarmo](https://github.com/N4SJAMK/jarmo)
 
 
 ### Hardware
