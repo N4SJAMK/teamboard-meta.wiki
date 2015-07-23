@@ -125,7 +125,7 @@ Testing process for different tests:
 Test environment version is selected by using GitHub tags for version controlling. These can also be found in contriboard's profile -> "about"-dialog. This helps us to determine what version we are testing.
 
 Tags can be found here:
-![](http://imgur.com/Uj2nw3h)
+![](http://i.imgur.com/Uj2nw3h.png)
 
   * [Client](https://github.com/N4SJAMK/teamboard-client-react)
   * [API](https://github.com/N4SJAMK/teamboard-api)
