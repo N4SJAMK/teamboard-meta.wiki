@@ -53,16 +53,16 @@ Each test [scenarios](https://github.com/N4SJAMK/teamboard-test/tree/master/robo
 
   * Manual test case pool is also created, executed and can be found [here](http://st2015.n4sjamk.org/Testlink1911/index.php?caller=login).
 
-  * Explorative testing is done during the development phase.
+  * Explorative testing is done during the development phase by programmers.
 
   * Regressio testing methods are [fMBT](https://github.com/N4SJAMK/teamboard-test/tree/master/fmbt). Model based testing formula can be found [here](https://github.com/N4SJAMK/teamboard-test/blob/master/fmbt/Contriboard/test.aal.states.png) 
 
 
 **Non-functional testing**
 
-  * Stability will be tested with looped automation test running Robot Framework [scenario](https://github.com/N4SJAMK/teamboard-test/tree/master/robot-framework/ContriboardTestScenarios/ScenarioTests) tests. These tests are run in "SUT". All the stability test stats are saved for later inspecting and analyzing. Reliability and functionality is tested in addition. 
+  * Stability will be tested with looped automation test running Robot Framework [scenario](https://github.com/N4SJAMK/teamboard-test/tree/master/robot-framework/ContriboardTestScenarios/ScenarioTests) tests. These tests are run in local [client](https://github.com/N4SJAMK/contriboard_test_automation_envs/tree/master/stability_test_env). All the stability test stats are saved for later inspecting and analyzing. Reliability and functionality is tested in addition. 
 
-  * For performance testing Locust is used as a tool for performance testing. Application is stressed with enough users and then tested how much the system can handle. This testing is done in Foreman test environment for realistic results.
+  * [Locust](https://github.com/locustio/locust) is used to test performance. Application is stressed with users and then tested how much the system can handle. This testing is done in Foreman test environment for realistic results.
 
 
 **Security testing**
@@ -80,15 +80,15 @@ Same scenarios are used for stability tests...
 Tools used in testing process:
 
 - Ubuntu 14.04
-- Robot Framework
-- RIDE (Robot Framework IDE)
+- (Robot Framework)[http://robotframework.org/]
+- (RIDE (Robot Framework IDE))[https://github.com/robotframework/ride]
 - Selenium2 library
 - Virtualbox + Vagrant (setting up services for testing environment)
-- fMBT
-- Jenkins
-- Locust
-- Graphana
-- Jarmo
+- (fMBT)[https://01.org/fmbt/]
+- (Jenkins)[https://jenkins-ci.org/]
+- [Locust](https://github.com/locustio/locust)
+- (Grafana)[http://grafana.org/]
+- (Jarmo)[https://github.com/N4SJAMK/jarmo]
 
 
 ### Hardware
