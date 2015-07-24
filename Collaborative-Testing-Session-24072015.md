@@ -64,7 +64,7 @@ esim. "MasaMies (1kpl Chrome Ubuntu + 1 kpl OSX Safari)"
 
 
 
-### Näitä käytettiin aiemmin
+### Näitä käytettiin aiemmin 9.7.2015
  
   * Heli (1 kpl OS X Yosemite Safari Version 8.0.6 (10600.6.3))
   * Matti (1kpl Chrome Ubuntu + OSX Safari)
