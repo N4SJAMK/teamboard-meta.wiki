@@ -72,7 +72,7 @@ Nimi + ( n kpl Käyttis + Selain, n kpl käyttis + selain)
 esim. "MasaMies (1kpl Chrome Ubuntu + 1 kpl OSX Safari)"
 
 
-
+  * Jarmo ubuntu 14.04 Firefox 38.0
   * Taneli OSX Yosemite Version 8.0.5 (10600.5.17)
   * Janne ubuntu 14.04 Firefox 38.0
   * Petri Ubuntu 14.04 Chromium 43.0.2357.130
@@ -80,6 +80,8 @@ esim. "MasaMies (1kpl Chrome Ubuntu + 1 kpl OSX Safari)"
   * Arttu (1 kpl win7 chrome 43, 1kpl win 7 firefox 38.0.5)
   * Jani: (1kpl Ubuntu 14.04 Firefox 40.0)
   * ArttuI: (1kpl win7 Opera 12.17, 1kpl win7 firefox 38.0.5)
+  * Heli (1 kpl iPad iOS 8.3 (12F69) Safari)
+  * Aatu:(1kpl win7 chrome 43, 1kpl win7 firefox 38.0.5) 
 
  
 
