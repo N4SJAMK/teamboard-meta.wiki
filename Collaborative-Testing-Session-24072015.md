@@ -4,7 +4,7 @@
 
   * Pidetään 24.7.2015 "Collaborative Testing Session" (eräänlainen Acceptance Testing)
   * Etsitään tilat ja asemat klo 9:30 mennessä ja aloitetaan heti kun kaikille sopii!
-  * Testikohteena (test target) on FOREMAN.n4sjamk.org
+  * Testikohteena (test target) on http://foreman.n4sjamk.org
   * Tarkemmat taulut ilmoitetaan flowdockissa
   
 (SUT) Softaversiot: (Muista lisätä Github issueen)
