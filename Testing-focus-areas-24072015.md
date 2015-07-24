@@ -1,8 +1,8 @@
 ## This is list which we should check
 
 
-- Invitation others  ?
-- Several invited boards from one user (Workspace)
+- Invitation process 
+- Several invited boards from one user point of view (Workspace)
 - Slowdown
 - User load
 - Commenting problems
