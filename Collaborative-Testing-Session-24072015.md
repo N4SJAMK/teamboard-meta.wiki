@@ -2,13 +2,37 @@
 
   * Pidetään 24.7.2015 "Collaborative Testing Session" (eräänlainen Acceptance Testing)
   * Etsitään tilat ja asemat klo 9:30 mennessä ja aloitetaan heti kun kaikille sopii!
+  * Testikohteena (test target) on FOREMAN.n4sjamk.org
+  * Tarkemmat taulut ilmoitetaan flowdockissa
   
+Softaversiot: (raportoin Github issuessa)
+
+Client version	v1.2.100
+API version	v0.4.38
+IMG version	v0.1.10
 
 ##Tavoite:
 
   * Päätavoite käyttää mahdollisimman erilaisia ympäristöjä testin aikana (kirjataan ne alla olevaan listaan)
   * Kerätään kaikki huomiot talteen ja sitten kirjoitetaan ne Github Issueiden muotoon! (jokainen huolehtii omansa)
   * Tutkia myös miten performanssi muuttuu kuormituksen myötä
+
+
+## Strategia:
+
+  * Pyritään alussa luomaan yksittäisiin tauluihin liikennettä, testitauluissa ei saa tehdä ominpäin juttuja vaan seurata mitä Flodocissa pyydetään...
+  * Omilla tauluilla voi kikkailla enemmän..
+  * Kokeillaan Luoda Locust skripteillä hieman pohja liikennettä palveluun..
+
+
+  
+
+
+
+
+
+
+
 
 ##Miten:
  
