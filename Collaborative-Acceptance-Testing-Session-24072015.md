@@ -1,28 +1,25 @@
-#Yhteiskäyttökokeilu
+#Yhteiskäyttötesti (Collaborative Testing Session)
 
-  * Pidetään 9.7.2015 aamupäivän aikana vielä yhteiskäyttökokeilu! 
+  * Pidetään 24.7.2015 "Collaborative Testing Session" (eräänlainen Acceptance Testing)
   * Etsitään tilat ja asemat klo 9:30 mennessä ja aloitetaan heti kun kaikille sopii!
   
 
 ##Tavoite:
 
-  * Kerätään kaikki huomiot yhdessä eri ympäristöistä (Windows / ipad / Android etc..)
-  * Mahdollisimman monta käyttäjää ja eri ympäristöä.
-  * Pädit mukaa ehdottomasti
+  * Päätavoite käyttää mahdollisimman erilaisia ympäristöjä testin aikana (kirjataan ne alla olevaan listaan)
+  * Kerätään kaikki huomiot talteen ja sitten kirjoitetaan ne Github Issueiden muotoon! (jokainen huolehtii omansa)
+  * Tutkia myös miten performanssi muuttuu kuormituksen myötä
 
 ##Miten:
  
   * Eli jakaannutaan eri luokkiin, joista löytyy eri koneita.
   * Ilmoittakaa Flowdockissa, jos oletta valmiina ja missä mahdollisesti toimitte.
   * Tulen tarvittaessa avaamaan ovia (Narsu)  
-  * Pyrkikää seuraamaan testiä myös puhelimelta / pad laitteilta
   * Tiimissä >2 jäsentä, niin ainakin toinen voi kommentoida samaan aikaan (Flowdockissa) jos tilanne sitä vaatii
 
 ##Mitä tehdään.
 
   * Käydään saman tyyppinen sessio läpi, mutta vielä organisoidummin!
-
-  * Voit ehdottaa testauskohteita ja lisätä ne tälle laudalle http://contriboard.n4sjamk.org/boards/559e0964d2f46e2200dbb734/access/7cc25c5a
 
 ##Koordinointi & välineet
 
@@ -30,11 +27,19 @@
 
 ##Tulokset
 
-  * Kaikki esilletulleet huomiot kirjataan tänne contriboard.n4sjamk.org/boards/559cfbbed2f46e2200db810e/access/bc640b1e
+
+## Testiympäristöt
+
+Eli lähetä minulle tieto FlowDock kanavassa testiympäristöstäsi: Muodossa
+
+Nimi + ( n kpl Käyttis + Selain, n kpl käyttis + selain) 
+
+esim. "MasaMies (1kpl Chrome Ubuntu + 1 kpl OSX Safari)"
 
 
-## Testikohteet
 
+### Näitä käytettiin aiemmin
+ 
   * Heli (1 kpl OS X Yosemite Safari Version 8.0.6 (10600.6.3))
   * Matti (1kpl Chrome Ubuntu + OSX Safari)
   * Niko (1kpl Windows Chrome Version 43.0.2357.130 m + Windows Opera 30.0.1835.88)
