@@ -7,11 +7,11 @@
   * Testikohteena (test target) on FOREMAN.n4sjamk.org
   * Tarkemmat taulut ilmoitetaan flowdockissa
   
-Softaversiot: (Muista lisätä Github issueen)
+(SUT) Softaversiot: (Muista lisätä Github issueen)
 
-Client version	v1.2.100
-API version	v0.4.38
-IMG version	v0.1.10
+  * Client version	v1.2.100
+  * API version	v0.4.38
+  * IMG version	v0.1.10
 
 ##Tavoite:
 
