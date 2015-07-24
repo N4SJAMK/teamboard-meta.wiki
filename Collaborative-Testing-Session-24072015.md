@@ -15,6 +15,7 @@
   * Client version	v1.2.100
   * API version	v0.4.38
   * IMG version	v0.1.10
+  * IO version v0.2.9
 
 ##Tavoite:
 
@@ -76,6 +77,7 @@ esim. "MasaMies (1kpl Chrome Ubuntu + 1 kpl OSX Safari)"
   * Janne ubuntu 14.04 Firefox 38.0
   * Petri Ubuntu 14.04 Chromium 43.0.2357.130
   * Janne: (1kpl Ubuntu 14.04 Firefox 39.0)
+  * Arttu (1 kpl win7 chrome 43, 1kpl win 7 firefox 38.0.5)
 
 ### Näitä käytettiin aiemmin 9.7.2015
  
