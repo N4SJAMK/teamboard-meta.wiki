@@ -1,5 +1,7 @@
 #Yhteiskäyttötesti (Collaborative Testing Session)
 
+![](http://i.dailymail.co.uk/i/pix/2014/04/28/article-0-1D6A431C00000578-979_634x471.jpg)
+
   * Pidetään 24.7.2015 "Collaborative Testing Session" (eräänlainen Acceptance Testing)
   * Etsitään tilat ja asemat klo 9:30 mennessä ja aloitetaan heti kun kaikille sopii!
   * Testikohteena (test target) on FOREMAN.n4sjamk.org
