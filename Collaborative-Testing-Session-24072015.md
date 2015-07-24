@@ -6,7 +6,7 @@
   * Pidämme ohjauskeskustelun 9:15 ja sitten jalkaudutaan koneille...
   * Pyritään siihen, että jokaisella olisi käytössään testin aikana useampi kone kuin vain yksi!   
   * Jokainen testaaja valitsee yhden käyttis + selain yhdistelmän ja keskittyy testaamaan sitä, mutta samalla seuraa muita (jos vain mahdollista)
-   * Etsitään tilat ja asemat klo 9:45 mennessä ja aloitetaan heti kun kaikille sopii!
+  * Etsitään tilat ja asemat klo 9:45 mennessä ja aloitetaan heti kun kaikille sopii!
   * Testikohteena (test target) on http://foreman.n4sjamk.org
   * Tarkemmat taulut ilmoitetaan flowdockissa
   
