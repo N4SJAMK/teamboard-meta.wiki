@@ -81,7 +81,9 @@ esim. "MasaMies (1kpl Chrome Ubuntu + 1 kpl OSX Safari)"
   * Jani: (1kpl Ubuntu 14.04 Firefox 40.0)
   * ArttuI: (1kpl win7 Opera 12.17, 1kpl win7 firefox 38.0.5)
   * Heli (1 kpl iPad iOS 8.3 (12F69) Safari)
-  * Aatu:(1kpl win7 chrome 43, 1kpl win7 firefox 38.0.5) 
+  * Aatu:(1kpl win7 chrome 43, 1kpl win7 firefox 38.0.5)
+  * JanneK: (1kpl Google Chrome 44.0.2403.89 m, 1kpl Mozilla Firefox 38.0.5, 1kpl Internet Ecplorer 11)
+  * Narsu (1 Kpl Win 11 IE + Ubuntu 14.04 Chrome, Android 10.1 + Chrome, JAMK IE 11) 
 
  
 
