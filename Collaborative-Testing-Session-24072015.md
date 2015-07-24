@@ -3,6 +3,8 @@
 ![](http://i.dailymail.co.uk/i/pix/2014/04/28/article-0-1D6A431C00000578-979_634x471.jpg)
 
   * Pidetään 24.7.2015 "Collaborative Testing Session" (eräänlainen Acceptance Testing)
+  * Pidämme ohjauskeskustelun 9:15 ja sitten jalkaudutaan koneille...
+  * Pyritään siihen, että jokaisella olisi käytössään testin aikana useampi kone kuin vain yksi!   
   * Etsitään tilat ja asemat klo 9:45 mennessä ja aloitetaan heti kun kaikille sopii!
   * Testikohteena (test target) on http://foreman.n4sjamk.org
   * Tarkemmat taulut ilmoitetaan flowdockissa
