@@ -87,6 +87,7 @@ esim. "MasaMies (1kpl Chrome Ubuntu + 1 kpl OSX Safari)"
   * Lasse: (1kpl Windows 7,  Firefox 38.0.5, IE 11)
   * Santtu (2kpl win7 chrome 43 2kpl win7 firefox 38.0.5)
   * Teemu: (Ubuntu 14.04, Chrome 42.0.2311, Ubuntu 14.04 Firefox 39.0, ubuntu 14.04 Opera 30.0)
+  * Mikko:(1KPL WIN 8.1 +IE11) 
 
  
 
