@@ -72,6 +72,11 @@ esim. "MasaMies (1kpl Chrome Ubuntu + 1 kpl OSX Safari)"
 
 
 
+  * Taneli OSX Yosemite Version 8.0.5 (10600.5.17)
+  * Janne ubuntu 14.04 Firefox 38.0
+  * Petri Ubuntu 14.04 Chromium 43.0.2357.130
+  * Janne: (1kpl Ubuntu 14.04 Firefox 39.0)
+
 ### Näitä käytettiin aiemmin 9.7.2015
  
   * Heli (1 kpl OS X Yosemite Safari Version 8.0.6 (10600.6.3))
