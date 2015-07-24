@@ -78,6 +78,10 @@ esim. "MasaMies (1kpl Chrome Ubuntu + 1 kpl OSX Safari)"
   * Petri Ubuntu 14.04 Chromium 43.0.2357.130
   * Janne: (1kpl Ubuntu 14.04 Firefox 39.0)
   * Arttu (1 kpl win7 chrome 43, 1kpl win 7 firefox 38.0.5)
+  * Jani: (1kpl Ubuntu 14.04 Firefox 40.0)
+  * ArttuI: (1kpl win7 Opera 12.17, 1kpl win7 firefox 38.0.5)
+
+ 
 
 ### Näitä käytettiin aiemmin 9.7.2015
  
