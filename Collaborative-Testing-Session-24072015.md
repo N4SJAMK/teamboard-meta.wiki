@@ -22,6 +22,11 @@
   * Kerätään kaikki huomiot talteen ja sitten kirjoitetaan ne Github Issueiden muotoon! (jokainen huolehtii omansa)
   * Tutkia myös miten performanssi muuttuu kuormituksen myötä
 
+## Hyvä tietää ?
+
+  * tiedossa olevat viat ? [Katso täältä](https://github.com/N4SJAMK/teamboard-client-react/issues)
+  * Onko jotain mitä pitää vältää ?
+  * Mikä vaatii erityisesti huomiota
 
 ## Strategia:
 
