@@ -69,6 +69,8 @@ Each test [scenarios](https://github.com/N4SJAMK/teamboard-test/tree/master/robo
   * LiirumLaarum DooliemKooeldm
 
 ### 3. Acceptance testing
+
+  * [Collaborative Testing Sessions](Collaborative-Testing-Session-24072015) are used to validate product quality before moving it in production mode.
   * Automated Robot Framework [scenarios](https://github.com/N4SJAMK/teamboard-test/tree/master/robot-framework/ContriboardTestScenarios/ScenarioTests) are again performed in SUT(System under test) or in "Foreman" environments to find any new failures before acceptance(regressio). This is also the smoke test phase.
 
 ## TEST ENVIRONMENT
