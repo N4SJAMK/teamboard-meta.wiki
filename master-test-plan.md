@@ -154,7 +154,7 @@ Our main goal is a successful test management and documentation over the project
   
   * [Performance Locust](https://github.com/N4SJAMK/locust-contriboard/wiki/contriboard-performance-test-results)
   
-  * [Manual test case](http://st2015.n4sjamk.org/Testlink1911/lib/results/resultsTC.php?format=0&tplan_id=20540)
+  * [Manual test case](https://github.com/N4SJAMK/teamboard-test/wiki/contriboard-manual-test-cases)
   
   * [Stability](https://github.com/N4SJAMK/teamboard-test/wiki/contriboard-stability-test-results)
   
