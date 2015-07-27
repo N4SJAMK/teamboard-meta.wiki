@@ -13,7 +13,7 @@ This plan describes approach and activities.
 
 ### Involved in creating the master test plan
 
-This test plan is created by Mikko Kemppinen and Arttu Moto
+This test plan is created by Mikko Kemppinen and Arttu Henell.
 
 ### Client
 
