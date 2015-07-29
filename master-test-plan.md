@@ -66,7 +66,7 @@ Each test [scenarios](https://github.com/N4SJAMK/teamboard-test/tree/master/robo
 
 
 **Security testing**
-  * LiirumLaarum DooliemKooeldm
+  * [Security](https://www.theseus.fi/handle/10024/89236)
 
 ### 3. Acceptance testing
 
