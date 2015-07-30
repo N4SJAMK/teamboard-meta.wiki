@@ -1,28 +1,31 @@
 # Release & Road Map 
 
-## Next Planned Production upgrade -  28.7.2015
+## Latest production update 29.7.2015
 
-  
+  * Client version	v1.2.129
+  * API version	v0.4.44
+  * IMG version	v0.1.10
 
-### Implemented & fixed for Sprint 13 (IN PROGRESS)
+[Link to production environment](http://contriboard.n4sjamk.org/login)
 
+
+### Implemented & fixed for Sprint 13 (DONE)
  
   * [New Default Background set](feature-default-background-set)
   * [Localization](feature-localization) (Finland, Sweden, Denmark, English, Japan)
   * [Ticket Clone](feature-ticket-cloning)
-  * [Ticket Color Change](feature-ticket-color-change)
-  * [Ticket indications](feature-ticket-indication) (Manipulation show)
+  * [Ticket Color Changes](feature-ticket-color-change)
+  * [User Presence Indications](feature-ticket-indication) (Manipulation show)
   * [Facebook Login](feature-facebook-login)
   * [Google Login](feature-google-login)
 
 **Plenty of Bug fixes:**
 
-
   * [All open client bugs](https://github.com/N4SJAMK/teamboard-client-react/issues?q=is%3Aissue+is%3Aclosed)
   * [All open io component bugs](https://github.com/N4SJAMK/teamboard-io/issues?q=is%3Aissue+is%3Aclosed)
   * [All open api compoment bugs](https://github.com/N4SJAMK/teamboard-api/issues?q=is%3Aissue+is%3Aclosed)
 
-Misc
+Misc Info
 
   * [Master Test Plan](master-test-plan)
   * [Test Resulst]()
