@@ -7,7 +7,7 @@
   * IMG version	v0.1.10
 
   * [Link to production environment](http://contriboard.n4sjamk.org/login)
-  * [Test Results]()
+  * [Test Results](https://github.com/N4SJAMK/teamboard-test/wiki)
 
 
 
