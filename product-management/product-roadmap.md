@@ -6,7 +6,9 @@
   * API version	v0.4.44
   * IMG version	v0.1.10
 
-[Link to production environment](http://contriboard.n4sjamk.org/login)
+  * [Link to production environment](http://contriboard.n4sjamk.org/login)
+  * [Test Results]()
+
 
 
 ### Implemented & fixed for Sprint 13 (DONE)
@@ -28,8 +30,6 @@
 Misc Info
 
   * [Master Test Plan](master-test-plan)
-  * [Test Resulst]()
-  
   * [Performance Testing]()
     
   
