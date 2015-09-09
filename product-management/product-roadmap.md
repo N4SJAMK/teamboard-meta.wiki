@@ -2,7 +2,7 @@
 
 ## Latest production update 29.7.2015
 
-  * Client version	v1.2.129
+  * Client version v1.2.129
   * API version	v0.4.44
   * IMG version	v0.1.10
 
