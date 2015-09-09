@@ -32,7 +32,8 @@ Misc Info
   * [Master Test Plan](master-test-plan)
   * [Performance Testing]()
     
-  
+## Old Sprints  
+
 
 ### Implemented & fixed for Sprint 12
 
@@ -53,10 +54,7 @@ Pull Requests until end of sprint
 
   * [Accepted Pull Requests](https://github.com/N4SJAMK/teamboard-client-react/pulls?q=is%3Apr+is%3Aclosed)
 
-
-  
-## Old Sprints
-
+ 
 
 ### Implemened & released features in Sprint 11
  
