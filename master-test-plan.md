@@ -1,5 +1,6 @@
 ##  INTRODUCTION
 
+![](https://openclipart.org/image/300px/svg_to_png/192389/manwithbread.png&disposition=attachment)
 
 This is the master test plan for a product called Contriboard.
 
