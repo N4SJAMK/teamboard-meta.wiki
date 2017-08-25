@@ -1,6 +1,6 @@
 # Release & Road Map 
 
-## Latest production update 29.7.2015
+## Latest production update REL 1 - 3.8.2015 (29.8.2017
 
   * Client version v1.2.129
   * API version	v0.4.44
