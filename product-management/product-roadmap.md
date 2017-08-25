@@ -1,6 +1,6 @@
 # Release & Road Map 
 
-## Latest production update REL 1 - 3.8.2015 (29.8.2017
+## Latest production update REL 1 - 3.8.2015 (29.7.2015)
 
   * Client version v1.2.129
   * API version	v0.4.44
@@ -11,7 +11,7 @@
 
 
 
-### Implemented & fixed for Sprint 13 (DONE)
+### Implemented & fixed for Sprint 13 (DONE) (REL 0.9)
  
   * [New Default Background set](feature-default-background-set)
   * [Localization](feature-localization) (Finland, Sweden, Denmark, English, Japan)
